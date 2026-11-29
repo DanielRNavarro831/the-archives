@@ -461,7 +461,12 @@ def load_playtest(cards, path=None):
                  for r in src.get("rules", [])]
     print(f"Playtest: {len(out_cards)} cards, {len(out_rulings)} rulings, {len(out_rules)} rule pages "
           f"({sum(1 for x in out_cards + out_rulings if x.get('sample'))} samples)")
-    return {"cards": out_cards, "rulings": out_rulings, "rules": out_rules}
+    # playtest bans: {card id: [{format, where, note}]}, shown on the card page tagged Playtest
+    bans = {k: v for k, v in src.get("bans", {}).items() if not k.startswith("_")}
+    for k in bans:
+        if k not in known:
+            print(f"WARNING: playtest ban names unknown card {k}")
+    return {"cards": out_cards, "rulings": out_rulings, "rules": out_rules, "bans": bans}
 
 
 def add_unprinted_cards(cards, sources, rules):

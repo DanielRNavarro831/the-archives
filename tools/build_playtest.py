@@ -110,8 +110,8 @@ def build(pw):
         pt = build_data.load_playtest(cards, PRIVATE)
     else:
         print(f"No {PRIVATE.relative_to(ROOT)} yet: the playtest site will have no playtest cards or rulings.")
-        pt = {"cards": [], "rulings": [], "rules": []}
-    pt = {k: [x for x in v if not x.get("sample")] for k, v in pt.items()}
+        pt = {"cards": [], "rulings": [], "rules": [], "bans": {}}
+    pt = {k: ([x for x in v if not x.get("sample")] if isinstance(v, list) else v) for k, v in pt.items()}
     d["playtest"] = pt
     d["meta"]["site"] = "playtest"
 

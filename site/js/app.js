@@ -30,6 +30,10 @@
     DB.rules = [...DB.rules, ...(DB.playtest.rules || []).filter(keep).map((r) => ({ ...r, playtest: true, epic: true }))];
     const byCard = Object.fromEntries(DB.cards.map((c) => [c.id, c]));
     rulings.forEach((r) => r.cards.forEach((id) => { if (byCard[id]) byCard[id].rulings = [r.id, ...byCard[id].rulings]; }));
+    // playtest bans (e.g. cards banned in a playtest scenario), tagged Playtest
+    Object.entries(DB.playtest.bans || {}).forEach(([id, bans]) => {
+      if (byCard[id]) byCard[id].bans = [...(byCard[id].bans || []), ...bans.map((b) => ({ ...b, playtest: true }))];
+    });
   }
 
   // ---------- Standard / Epic mode ----------
@@ -289,14 +293,19 @@
 
   /** Bans that apply here (entries marked stagingTest only show on the staging site). */
   const activeBans = (c) => (c && c.bans ? c.bans.filter((b) => !b.stagingTest || STAGING) : []);
-  const banWhere = (b) => (b.where === "all" ? "Banned in all scenarios" : `Banned in: ${b.where.join(", ")}`);
+  // a scenario name links to its rule page when there is one (e.g. the playtest scenarios)
+  const scenarioLink = (name) => {
+    const id = RULE_BY_TITLE[name.toLowerCase()];
+    return id && RULES[id] && RULES[id].kind === "scenario" ? `<a href="#/rule/${id}">${esc(name)}</a>` : esc(name);
+  };
+  const banWhere = (b) => (b.where === "all" ? "Banned in all scenarios" : `Banned in: ${b.where.map(scenarioLink).join(", ")}`);
 
   function banHtml(c) {
     const bans = activeBans(c);
     if (!bans.length) return "";
     return `<div class="ban-note" role="note">${bans.map((b) => `
-      <div class="ban-line"><span class="ban-tag">Banned</span>
-        <span><b>${esc(b.format)}</b> — ${esc(banWhere(b))}${b.since ? ` <span class="muted">(since ${esc(b.since)})</span>` : ""}
+      <div class="ban-line"><span class="ban-tag">Banned</span>${b.playtest ? ` <span class="pt-tag">Playtest</span>` : ""}
+        <span><b>${esc(b.format)}</b> — ${banWhere(b)}${b.since ? ` <span class="muted">(since ${esc(b.since)})</span>` : ""}
         ${b.note ? `<span class="ban-extra">${fmt(b.note)}</span>` : ""}</span></div>`).join("")}</div>`;
   }
 
