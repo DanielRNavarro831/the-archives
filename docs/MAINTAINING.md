@@ -41,6 +41,21 @@ This also fixes cards a document **misnames**. For example, the FAQ says "Admira
 wrong name becomes an alias: it links to the real card and search finds it. A card with no text and no
 stats on the site is usually one of these.
 
+### Pilot captions
+
+The line printed under a named pilot's name ("Red Five") isn't in YASB, so it comes from xwing-data2
+(MIT licence) into `data/pilot-captions.json`:
+
+```
+git clone --depth 1 https://github.com/guidokessels/xwing-data2.git <somewhere>
+python tools/import_captions.py <somewhere>
+python tools/build_data.py
+```
+
+Named pilots it can't match are listed under `"missing"`. Add or correct a caption by hand under `"manual"`
+(card id → caption); hand-written ones win and survive a re-import. Playtest pilots get theirs as `"caption"`
+in `data/playtest-private.json`.
+
 ## Updating to a new version of a document
 
 1. Put the new PDF in the `pdfs/` folder (e.g. `rules-reference-v1.5.0.pdf`). This folder is **not** published; the site only cites the documents.

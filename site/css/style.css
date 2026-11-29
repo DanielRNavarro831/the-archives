@@ -142,6 +142,8 @@ main { flex: 1; width: 100%; max-width: 1180px; margin: 0 auto; padding: 24px 16
 .card-face header { padding: 18px 20px 12px; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--accent) 10%, transparent); }
 .card-face h1 { font-size: 1.6rem; margin: 0; }
 .card-face .typeline { color: var(--muted); font-size: .95rem; margin-top: 4px; }
+/* pilot caption, printed under the name on the card (e.g. "Red Five") */
+.card-face .caption { font-style: italic; font-size: 1.02rem; margin-top: 2px; }
 .card-face .body { padding: 16px 20px; }
 .card-face dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; margin: 0 0 14px; font-size: .95rem; }
 .card-face dt { color: var(--muted); }
@@ -316,7 +318,7 @@ mark { background: color-mix(in srgb, var(--accent) 35%, transparent); color: in
 .card-face header { position: relative; }
 .ship-art { position: absolute; right: 14px; top: 10px; font-size: 64px; color: var(--accent); opacity: .22; pointer-events: none; }
 .ship-art .xs { display: block; }
-.card-face h1, .card-face .typeline { position: relative; padding-right: 64px; }
+.card-face h1, .card-face .caption, .card-face .typeline { position: relative; padding-right: 64px; }
 .cardrow { position: relative; }
 .row-ship { position: absolute; right: 12px; top: 10px; font-size: 30px; color: var(--muted); opacity: .55; }
 .cardrow b, .cardrow small { padding-right: 38px; }

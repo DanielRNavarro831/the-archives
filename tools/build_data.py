@@ -878,6 +878,16 @@ def main():
     rulings = rulings + load_team_rulings(cards)
     errata = errata + load_team_errata(cards)
 
+    # pilot captions (data/pilot-captions.json, from tools/import_captions.py; "manual" entries win)
+    cap_path = ROOT / "data" / "pilot-captions.json"
+    if cap_path.exists():
+        caps = json.loads(cap_path.read_text(encoding="utf-8"))
+        for cid, cap in {**caps.get("fromXwingData2", {}), **caps.get("manual", {})}.items():
+            if cid in cards:
+                cards[cid]["caption"] = cap
+            else:
+                print(f"WARNING: pilot-captions.json names unknown card {cid}")
+
     # banned cards (data/banned-cards.json): per card, a list of {format, where, note, since, stagingTest}
     ban_path = ROOT / "data" / "banned-cards.json"
     bans = json.loads(ban_path.read_text(encoding="utf-8")).get("cards", {}) if ban_path.exists() else {}

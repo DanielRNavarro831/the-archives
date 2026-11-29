@@ -530,6 +530,7 @@
           <header>
             ${c.type === "Pilot" && c.ship ? `<div class="ship-art">${shipGlyph(c.ship)}</div>` : ""}
             <h1>${c.limited ? `<span class="dots" title="Limited: max ${c.limited} per squad">${"•".repeat(c.limited)}</span>` : ""}${esc(c.name)}</h1>
+            ${c.caption ? `<div class="caption">${esc(c.caption)}</div>` : ""}
             <div class="typeline">${c.slot ? c.slot.map((s) => iconHtml(SLOT_KEY[s] || s.toLowerCase())).join("") + " " : ""}${esc(cardTypeLine(c))}</div>
             ${c.factions.length ? `<div class="typeline factions">${c.factions.map(factionHtml).join("")}</div>` : ""}
           </header>
