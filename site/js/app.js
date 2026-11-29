@@ -26,6 +26,8 @@
     DB.cards = [...DB.cards, ...cards].sort((a, b) => a.name.replace(/^"/, "").toLowerCase()
       .localeCompare(b.name.replace(/^"/, "").toLowerCase()));
     DB.rulings = [...rulings, ...DB.rulings];               // playtest rulings first on the FAQ page
+    // playtest scenarios (Epic, work in progress) are rule pages of their own
+    DB.rules = [...DB.rules, ...(DB.playtest.rules || []).filter(keep).map((r) => ({ ...r, playtest: true, epic: true }))];
     const byCard = Object.fromEntries(DB.cards.map((c) => [c.id, c]));
     rulings.forEach((r) => r.cards.forEach((id) => { if (byCard[id]) byCard[id].rulings = [r.id, ...byCard[id].rulings]; }));
   }
@@ -193,7 +195,7 @@
   const verLabel = (s) => (/^\d/.test(s.version || "") ? `v${s.version}` : s.version || "");
   function sourceLabel(item) {
     if (item.source === "forum") return `XWA Rules Forum, ${shortDate(item.date)}`;
-    if (item.source === "playtest") return `Playtest ruling, ${shortDate(item.date)}`;
+    if (item.source === "playtest") return item.blocks ? `Playtest ${item.kind || "scenario"}${item.date ? `, ${shortDate(item.date)}` : ""} · work in progress` : `Playtest ruling, ${shortDate(item.date)}`;
     if (item.source === "team") return item.via ? `${item.via}, ${shortDate(item.date)}` : `${item.team || "XWA team"} ${item.names ? "errata" : "ruling"}, ${shortDate(item.date)}`;
     const s = SOURCES[item.source];
     if (!s) return "";
@@ -667,7 +669,7 @@
         <div class="letters">${Object.keys(letters).map((L) => `<a href="#/rules" data-jump="L-${L}">${L}</a>`).join("")}</div>
         <div class="az">${Object.entries(letters).map(([L, rs]) => `<h3 id="L-${L}">${L}</h3>${rs.map((r) => `<a href="#/rule/${r.id}">${esc(r.title)}</a>`).join("")}`).join("")}</div>
       </section>
-      ${others.map((s, i) => `<h2 class="section-title" id="sec-${i}">${esc(s.name)}${s.source === "rb" ? " <span class='muted'>· Rulebook</span>" : ""}${isEpic(s) ? ` <span class='muted'>· ${esc((SOURCES[s.source] || {}).title || "")}${SOURCES[s.source] ? " " + esc(verLabel(SOURCES[s.source])) : ""}</span> ${epicTag({ epic: true })}` : ""}</h2>
+      ${others.map((s, i) => `<h2 class="section-title" id="sec-${i}">${esc(s.name)}${s.source === "rb" ? " <span class='muted'>· Rulebook</span>" : ""}${isEpic(s) ? `${SOURCES[s.source] ? ` <span class='muted'>· ${esc(SOURCES[s.source].title)} ${esc(verLabel(SOURCES[s.source]))}</span>` : ""} ${epicTag({ epic: true })}` : ""}${s.items.some((r) => r.playtest) ? ` <span class="pt-tag">Playtest</span>` : ""}</h2>
         <div class="az">${s.items.map((r) => `<a href="#/rule/${r.id}"${outdated(r) ? ` class="is-outdated" title="Outdated"` : ""}>${esc(r.title)}</a>`).join("")}</div>`).join("")}`;
   }
 
@@ -717,6 +719,8 @@
       ${EPIC && !r.epic && EPIC_BY_TITLE[r.title.toLowerCase()] ? `<div class="epic-note" role="note">${epicTag({ epic: true })}
         <span>The Epic rules also cover <a href="#/rule/${EPIC_BY_TITLE[r.title.toLowerCase()]}">${esc(r.title)}</a>. In an Epic game, check that rule too: it adds to or changes this one where it applies.</span></div>` : ""}
       ${outdated(r) ? outdatedBanner(r, outdated(r)) : ""}
+      ${r.playtest ? `<div class="pt-note" role="note"><span class="pt-tag">Playtest</span>
+        <span>This ${esc(r.kind || "scenario")} is a work in progress. Its rules are subject to change.</span></div>` : ""}
       <div class="page-head"><div>
         <h1>${esc(r.title)} ${r.icons.map((i) => iconHtml(i.slice(1, -1))).join(" ")} ${epicTag(r)}</h1>
         <p class="muted">${refFor(r.id + "#0") ? `${refLink(refFor(r.id + "#0").split(".")[0])} in the Compendium · ` : ""}${sourceLink(r)} · ${copyButton("#/rule/" + r.id)} · ${reportLink(`Rule: ${r.title} (${sourceLabel(r)})`, "#/rule/" + r.id)}</p></div></div>

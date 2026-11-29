@@ -455,9 +455,13 @@ def load_playtest(cards, path=None):
             print(f"WARNING: playtest ruling {r['id']} names unknown cards {bad}")
         out_rulings.append(dict(r, source="playtest", section="Playtest", topic=r.get("topic", "Playtest"),
                                 cards=[i for i in r.get("cards", []) if i in known]))
-    print(f"Playtest: {len(out_cards)} cards, {len(out_rulings)} rulings "
+    # playtest scenarios and other rule pages (Epic, work in progress): shown under Rules, tagged Playtest
+    out_rules = [dict(r, source="playtest", epic=True, icons=r.get("icons", []),
+                      section=r.get("section", "Playtest Scenarios"), sectionId=r.get("sectionId", "playtest-scenarios"))
+                 for r in src.get("rules", [])]
+    print(f"Playtest: {len(out_cards)} cards, {len(out_rulings)} rulings, {len(out_rules)} rule pages "
           f"({sum(1 for x in out_cards + out_rulings if x.get('sample'))} samples)")
-    return {"cards": out_cards, "rulings": out_rulings}
+    return {"cards": out_cards, "rulings": out_rulings, "rules": out_rules}
 
 
 def add_unprinted_cards(cards, sources, rules):

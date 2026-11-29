@@ -110,7 +110,7 @@ def build(pw):
         pt = build_data.load_playtest(cards, PRIVATE)
     else:
         print(f"No {PRIVATE.relative_to(ROOT)} yet: the playtest site will have no playtest cards or rulings.")
-        pt = {"cards": [], "rulings": []}
+        pt = {"cards": [], "rulings": [], "rules": []}
     pt = {k: [x for x in v if not x.get("sample")] for k, v in pt.items()}
     d["playtest"] = pt
     d["meta"]["site"] = "playtest"
@@ -147,6 +147,7 @@ def build(pw):
     public = (SITE / "data" / "archives.js").read_text(encoding="utf-8")
     secrets = [x[k] for x in pt["cards"] + pt["rulings"] for k in ("name", "q", "text") if isinstance(x.get(k), str) and len(x[k]) > 6]
     secrets += [a for x in pt["rulings"] for a in x.get("a", []) if len(a) > 20]
+    secrets += [b["t"] for x in pt.get("rules", []) for b in x.get("blocks", []) if len(b.get("t", "")) > 20]
     secrets = [t for t in secrets if t not in public]
     for f in OUT.rglob("*"):
         if f.is_file() and f.suffix in (".html", ".js", ".txt", ".css", ".json"):
