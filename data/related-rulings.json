@@ -60,18 +60,57 @@
    ]
   },
   "rr-101": {
-   "onHold": "Waiting on the rules team (Nov 21, 2026): nothing here is linked until they answer.",
    "mechanic": "\"While you perform an attack\" effects end when the attack ends: the Aftermath step isn't part of the attack, so a bonus attack made then isn't affected by them.",
    "groups": [
-    {"why": "Has an effect that lasts \"during this attack\"", "strength": "strong",
-     "cards": ["4-lom-crew", "moff-gideon-tie-ln-fighter", "os-1-arsenal-loadout-configuration"]},
-    {"why": "Gives a bonus attack after an attack or after defending (in the Aftermath step)", "strength": "strong",
-     "cards": ["wrath-tie-wi-whisper-modified-interceptor", "advanced-fire-control", "tie-defender-elite-configuration", "bistan-gunner", "boba-fett-firespray-class-patrol-craft-aad",
-               "bossk-gunner", "captain-yorr-tie-d-defender-boe", "darth-maul-sith-infiltrator", "dedicated-gunners-gunner-eod", "dengar-jumpmaster-5000", "dengar-jumpmaster-5000-aad",
-               "ezra-bridger-gunner", "ghost-company-crew", "ig-88b-aggressor-assault-fighter", "locked-and-loaded", "major-vynder-alpha-class-star-wing-ssl", "migs-mayfeld-gunner",
-               "mist-hunter-title-aad", "special-forces-gunner-gunner", "stabilized-s-foils-configuration", "stealth-gambit-talent-sl", "veteran-tail-gunner-gunner",
-               "veteran-turret-gunner-gunner", "double-edge-tie-ag-aggressor", "airen-cracken-gunner-boe", "bodica-venj-fang-fighter", "cluster-missiles-missile",
-               "flight-leader-ubbel-tie-rb-heavy", "nien-nunb-command-epic", "saturation-rockets-missile-sl", "tor-phun-fang-fighter", "youd-better-mean-business"]}
+    {
+     "why": "Has an effect that lasts \"during this attack\"",
+     "strength": "strong",
+     "cards": [
+      "4-lom-crew",
+      "moff-gideon-tie-ln-fighter",
+      "os-1-arsenal-loadout-configuration"
+     ],
+     "status": "approved"
+    },
+    {
+     "why": "Gives a bonus attack after an attack or after defending (in the Aftermath step)",
+     "strength": "strong",
+     "cards": [
+      "wrath-tie-wi-whisper-modified-interceptor",
+      "advanced-fire-control",
+      "tie-defender-elite-configuration",
+      "bistan-gunner",
+      "boba-fett-firespray-class-patrol-craft-aad",
+      "bossk-gunner",
+      "captain-yorr-tie-d-defender-boe",
+      "darth-maul-sith-infiltrator",
+      "dedicated-gunners-gunner-eod",
+      "dengar-jumpmaster-5000",
+      "dengar-jumpmaster-5000-aad",
+      "ezra-bridger-gunner",
+      "ghost-company-crew",
+      "ig-88b-aggressor-assault-fighter",
+      "locked-and-loaded",
+      "major-vynder-alpha-class-star-wing-ssl",
+      "migs-mayfeld-gunner",
+      "mist-hunter-title-aad",
+      "special-forces-gunner-gunner",
+      "stabilized-s-foils-configuration",
+      "stealth-gambit-talent-sl",
+      "veteran-tail-gunner-gunner",
+      "veteran-turret-gunner-gunner",
+      "double-edge-tie-ag-aggressor",
+      "airen-cracken-gunner-boe",
+      "bodica-venj-fang-fighter",
+      "cluster-missiles-missile",
+      "flight-leader-ubbel-tie-rb-heavy",
+      "nien-nunb-command-epic",
+      "saturation-rockets-missile-sl",
+      "tor-phun-fang-fighter",
+      "youd-better-mean-business"
+     ],
+     "status": "approved"
+    }
    ]
   },
   "rr-87": {
