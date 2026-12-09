@@ -716,6 +716,10 @@
       <p><button type="button" class="quiz-next" data-mode="epic">Switch to Epic</button></p></section>`;
   }
 
+  // playtest rule drafts that update a section of the current rules ("updates": [section names])
+  const PT_UPDATES = {};
+  DB.rules.filter((r) => r.playtest && r.updates).forEach((r) => r.updates.forEach((s) => { PT_UPDATES[s] = r; }));
+
   function viewRule(id) {
     const r = RULES[id];
     if (!r && EPIC_TOGGLE && EPIC_IDS.has(id)) return viewEpicOnly();
@@ -731,6 +735,8 @@
       ${outdated(r) ? outdatedBanner(r, outdated(r)) : ""}
       ${r.playtest ? `<div class="pt-note" role="note"><span class="pt-tag">Playtest</span>
         <span>This ${esc(r.kind || "scenario")} is a work in progress. Its rules are subject to change.</span></div>` : ""}
+      ${!r.playtest && r.epic && PT_UPDATES[r.section] ? `<div class="pt-note" role="note"><span class="pt-tag">Playtest</span>
+        <span>These rules have an updated draft being playtested: <a href="#/rule/${PT_UPDATES[r.section].id}">${esc(PT_UPDATES[r.section].title)}</a>.</span></div>` : ""}
       <div class="page-head"><div>
         <h1>${esc(r.title)} ${r.icons.map((i) => iconHtml(i.slice(1, -1))).join(" ")} ${epicTag(r)}</h1>
         <p class="muted">${refFor(r.id + "#0") ? `${refLink(refFor(r.id + "#0").split(".")[0])} in the Compendium · ` : ""}${sourceLink(r)} · ${copyButton("#/rule/" + r.id)} · ${reportLink(`Rule: ${r.title} (${sourceLabel(r)})`, "#/rule/" + r.id)}</p></div></div>
