@@ -751,7 +751,7 @@
  },
  {
   "kind": "p",
-  "text": "During the Place Forces step of setup, the entire wing is placed immediately after the wing leader is placed at their initiative. Ships that are part of a wing cannot be docked unless a specific scenario dictates it. Each wing must be placed in its wing position according to its ID number. Wing leaders are placed first as normal, and then each ship in the wing is placed in ascending order according to its ID number. Any ship that cannot be placed is put into reserve until it is able to be placed in the formation.",
+  "text": "During the Place Forces step of setup, the entire wing is placed immediately after the wing leader is placed at their initiative. Ships that are part of a wing cannot be docked except as described in Docking With Wings. Each wing must be placed in its wing position according to its ID number. Wing leaders are placed first as normal, and then each ship in the wing is placed in ascending order according to its ID number. Any ship that cannot be placed is put into reserve until it is able to be placed in the formation.",
   "page": 12
  },
  {
