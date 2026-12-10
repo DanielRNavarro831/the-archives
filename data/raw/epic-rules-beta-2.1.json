@@ -111,7 +111,7 @@
  },
  {
   "kind": "p",
-  "text": "Some cards come pre-equipped with upgrades. These are known as Standard Loadout cards. The upgrades on them cannot be swapped out and no other upgrades can be added with the exception of command upgrades, however they behave similarly to customizable ships in every other aspect.",
+  "text": "Some ship cards are standard loadouts. Standard loadout cards are larger than normal ship cards and list all the ship’s equipped upgrades. Some standard loadouts have unique ship abilities, upgrade abilities, and action bars. Standard loadout ships cannot equip any additional upgrades with the exception of command upgrades.",
   "page": 3
  },
  {
@@ -316,7 +316,7 @@
  },
  {
   "kind": "p",
-  "text": "While a ship defends, if the attack is range 4-5, and the attack does not have the ordnance icon, the defender rolls two additional defense dice. Reinforce tokens can be used by defenders at attack range 4–5, even if a ship’s full front arc or full rear arc normally does not extend to range 4–5.",
+  "text": "While a ship defends at attack range 4–5, it applies a range bonus: it rolls 2 additional defense dice. As with other range bonuses, this is not applied to attacks with the ordnance icon. Reinforce tokens can be used by defenders at attack range 4–5, even if a ship's full front arc or full rear arc normally does not extend to range 4–5.",
   "page": 6
  },
  {
@@ -336,7 +336,7 @@
  },
  {
   "kind": "p",
-  "text": "Huge ships have unique rules for overlapping that expand upon the rules presented in the X-Wing core rulebook.",
+  "text": "Huge ships have unique rules for moving through and overlapping that overwrite the rules presented in the X-Wing core rulebook.",
   "page": 6
  },
  {
@@ -521,7 +521,7 @@
  },
  {
   "kind": "p",
-  "text": "If it has zero energy and is stressed, it executes a white 2 straight maneuver instead of the maneuver on its dial.",
+  "text": "• If it has zero energy and is stressed, it executes a white 2 straight maneuver instead of the maneuver on its dial.",
   "page": 9
  },
  {
@@ -531,17 +531,7 @@
  },
  {
   "kind": "p",
-  "text": "Some upgrades allow non-huge ships to dock with huge ships. While a docked ship deploys, it may execute its maneuver from the front or rear guides or by aligning the center of its maneuver template to the huge ship’s center line.",
-  "page": 9
- },
- {
-  "kind": "p",
-  "text": "During the System Phase, any number of ships docked to a huge ship may deploy from it. If a ship cannot be placed while being deployed, it is destroyed.",
-  "page": 9
- },
- {
-  "kind": "p",
-  "text": "During the System Phase, one or more non-huge ships may dock with a huge ship carrier at range 0-1.",
+  "text": "Some upgrades allow standard ships to dock with huge ships. During the System Phase, one or more standard ships may dock with a huge ship carrier at range 0-1 or deploy from it. While a docked ship deploys, it may execute its maneuver from the front or rear guides or by aligning the center of its maneuver template to the huge ship’s center line. If a ship cannot be placed while being deployed because it cannot fit anywhere along the template used, it is destroyed.",
   "page": 9
  },
  {
@@ -551,7 +541,7 @@
  },
  {
   "kind": "p",
-  "text": "A huge ship is ionized while it has six or more ion tokens. While a huge ship is ionized, it behaves similarly to a non-huge ship when ionized.",
+  "text": "A huge ship is ionized while it has six or more ion tokens. While a huge ship is ionized, it behaves similarly to a non-huge ship when ionized with a few exceptions:",
   "page": 9
  },
  {
@@ -567,6 +557,16 @@
  {
   "kind": "p",
   "text": "• The only action it can perform is a focus action. It is important to note that due to the action limitation imposed on a huge ship while ionized, it cannot perform a second action because it cannot perform the same action twice.",
+  "page": 9
+ },
+ {
+  "kind": "p",
+  "text": "• Its active energy is reduced to 0.",
+  "page": 9
+ },
+ {
+  "kind": "p",
+  "text": "• Its energy and shield icons lose the recurring icon while ionized.",
   "page": 9
  },
  {
@@ -591,7 +591,7 @@
  },
  {
   "kind": "p",
-  "text": "While a huge ship obstructs an attack, the defender rolls one additional defense die. If the attacker is a friendly ship, the attack is still considered obstructed by the huge ship.",
+  "text": "While a huge ship obstructs an attack, the defender rolls one additional defense die.",
   "page": 10
  },
  {
@@ -601,7 +601,22 @@
  },
  {
   "kind": "p",
-  "text": "If another card’s effect instructs the huge ship to move or rotate its base, it does not move or rotate. This includes any effects that instruct it to perform an action that would move it (boost, barrel roll, slam, cloak/decloak, etc.).",
+  "text": "A huge ship's base only moves when it executes a maneuver using the huge ship maneuver tool. If any other effect would move or rotate a huge ship's base, it does not move or rotate.",
+  "page": 10
+ },
+ {
+  "kind": "p",
+  "text": "• A huge ship cannot boost, barrel roll, or slam, and it does not move when it decloaks.",
+  "page": 10
+ },
+ {
+  "kind": "p",
+  "text": "• An effect that allows a huge ship to execute an additional maneuver that is not an action and is not considered a slam is resolved normally.",
+  "page": 10
+ },
+ {
+  "kind": "p",
+  "text": "• This does not prevent a huge ship from rotating its turret arc indicators, such as with a rotate action.",
   "page": 10
  },
  {
@@ -1001,7 +1016,32 @@
  },
  {
   "kind": "p",
-  "text": "Wing Leaders and Wingmates cannot dock.",
+  "text": "A wing can dock with a friendly huge ship only if that ship has enough open docking spaces for every ship in the wing, including the wing leader. Only the wing leader can dock or deploy. When it does, the entire wing docks or deploys with it.",
+  "page": 16
+ },
+ {
+  "kind": "p",
+  "text": "• Setup: During the Place Forces step, a wing may start the game docked to a friendly huge ship that has enough open docking spaces for every ship in the wing.",
+  "page": 16
+ },
+ {
+  "kind": "p",
+  "text": "• Docking: During the System Phase, if the wing leader is at range 0–1 of a friendly huge ship, the wing may dock with it. If the huge ship does not have enough open docking spaces for every ship in the wing, the wing cannot dock.",
+  "page": 16
+ },
+ {
+  "kind": "p",
+  "text": "◊ For example, a huge ship that can dock 2 ships cannot dock a wing of 3 ships. If 1 of that wing's wingmates is destroyed, the remaining 2 ships can dock with it.",
+  "page": 16
+ },
+ {
+  "kind": "p",
+  "text": "• Deploying: During the System Phase, the wing leader deploys following the normal rules for deploying from a huge ship. Then its wingmates are placed in formation following the normal rules for placing wingmates. Any wingmate that cannot be placed is put into reserve. If the wing leader cannot be placed while deploying, the entire wing is destroyed.",
+  "page": 16
+ },
+ {
+  "kind": "p",
+  "text": "• Some scenarios do not allow wings to dock, such as Hidden Agenda. When a scenario's rules say wings cannot dock, the scenario's rules take precedence, including during setup.",
   "page": 16
  },
  {
