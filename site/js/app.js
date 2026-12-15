@@ -705,7 +705,8 @@
     const title = rule.title.replace(/s$/i, "");
     if (title.length < 4) return [];
     const re = new RegExp(`\\b${title.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i");
-    return DB.rulings.filter((r) => re.test(r.topic) || re.test(plainIcons(r.q))).slice(0, 12);
+    const hide = new Set(((DB.meta.ruleRulingsHide || {})[rule.id]) || []);   // data/sources.json "ruleRulingsHide"
+    return DB.rulings.filter((r) => !hide.has(r.id) && (re.test(r.topic) || re.test(plainIcons(r.q)))).slice(0, 12);
   }
 
   function viewEpicOnly(what = "rule") {

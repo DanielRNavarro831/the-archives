@@ -5,6 +5,8 @@
  "epicToggle": "staging",
  "quizLive": true,
  "quizSkip": ["forum-32"],
+ "_ruleRulingsHide": "ruleRulingsHide: rule id -> ruling ids left out of that rule page's automatic 'Related rulings' list (they still show on their cards' pages).",
+ "ruleRulingsHide": {"measuring-range": ["rr-33"]},
  "epic": {
   "_note": "What 'hideEpic' hides: whole Rules Reference sections, forum threads, and errata entries that only apply to huge ships / the Epic format.",
   "sections": [

@@ -985,6 +985,7 @@ def main():
                  "epicToggle": sources.get("epicToggle") or None,
                  "quizLive": bool(sources.get("quizLive")),
                  "quizSkip": sources.get("quizSkip", []),
+                 "ruleRulingsHide": sources.get("ruleRulingsHide") or None,
                  "cardRedirects": card_redirects or None,
                  "documentsPage": sources.get("documentsPage") or None,
                  "reportForm": sources.get("reportForm") or None,

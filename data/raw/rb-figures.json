@@ -1,0 +1,32 @@
+[
+ {
+  "file": "rb-p3-1.webp",
+  "page": 3,
+  "bbox": [
+   29,
+   60,
+   210,
+   204
+  ],
+  "col": 0,
+  "fullWidth": false,
+  "caption": "The X-wing is at range 0 of the closer TIE fighter because their bases are touching. The X-wing and the farther TIE fighter are at range 2 of each other because the closest point of that TIE fighter is inside the “2” range band.",
+  "w": 378,
+  "h": 300
+ },
+ {
+  "file": "rb-p3-2.webp",
+  "page": 3,
+  "bbox": [
+   29,
+   283,
+   210,
+   436
+  ],
+  "col": 0,
+  "fullWidth": false,
+  "caption": "The TIE fighter is **beyond** range 1 and **at** range 2 of the X-wing. The asteroid is **beyond** range 1, **beyond** range 2, and **at** range 3 of the X-wing.",
+  "w": 378,
+  "h": 320
+ }
+]
