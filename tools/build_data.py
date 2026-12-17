@@ -876,6 +876,17 @@ def main():
 
     # 6a. rulings given directly by an XWA team (data/team-rulings.json), e.g. the Epic team
     rulings = rulings + load_team_rulings(cards)
+    # cards a question names by a nickname, shown with it in the Judge Quiz (data/sources.json "quizCards")
+    by_rid = {r["id"]: r for r in rulings}
+    for rid, ids in json.loads((ROOT / "data" / "sources.json").read_text(encoding="utf-8")).get("quizCards", {}).items():
+        if rid not in by_rid:
+            print(f"WARNING: quizCards names unknown ruling {rid}")
+            continue
+        bad = [i for i in ids if i not in cards]
+        if bad:
+            print(f"WARNING: quizCards for {rid} names unknown cards: {bad}")
+        qc = by_rid[rid].setdefault("questionCards", [])
+        qc.extend(i for i in ids if i in cards and i not in qc)
     errata = errata + load_team_errata(cards)
 
     # pilot captions (data/pilot-captions.json, from tools/import_captions.py; "manual" entries win)

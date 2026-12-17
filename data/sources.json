@@ -7,6 +7,16 @@
  "quizSkip": ["forum-32"],
  "_ruleRulingsHide": "ruleRulingsHide: rule id -> ruling ids left out of that rule page's automatic 'Related rulings' list (they still show on their cards' pages).",
  "ruleRulingsHide": {"measuring-range": ["rr-33"]},
+ "_quizCards": "quizCards: ruling id -> card ids the Judge Quiz shows with that question, for cards the question names by a nickname or short name (e.g. BLT for Burst Laser Turret). Cards named in full are found automatically.",
+ "quizCards": {
+  "forum-48": ["burst-laser-turret-turret"],
+  "forum-57": ["tycho-celchu-rz-1-a-wing"],
+  "forum-59": ["grappling-struts-configuration", "landing-struts-configuration", "seismic-charges-payload"],
+  "forum-70": ["ronith-blario-rz-2-a-wing-eod"],
+  "forum-80": ["captain-seevor-modified-tie-ln-fighter"],
+  "forum-103": ["mining-guild-sentry-modified-tie-ln-fighter", "notched-stabilizers"],
+  "rr-51": ["heightened-perception-force-power"]
+ },
  "epic": {
   "_note": "What 'hideEpic' hides: whole Rules Reference sections, forum threads, and errata entries that only apply to huge ships / the Epic format.",
   "sections": [
