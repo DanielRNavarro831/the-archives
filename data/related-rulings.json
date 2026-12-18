@@ -1,6 +1,127 @@
 {
  "_readme": "Rulings that may also apply to cards they don't name. Only groups with \"status\": \"approved\" are shown on the site (on card pages, under 'Rulings that may also apply'); \"rejected\" groups stay here so they aren't suggested again; groups with no status are still waiting for review. Each entry: a ruling id, the mechanic it covers, and groups of cards (strong = clearly the same mechanic, possible = worth a look). A group can also have \"match\": {\"pilotPrimaryArcsOnly\": [arcs]} to add every pilot whose primary attacks all use those arcs (at least one besides the bullseye arc), or \"match\": {\"upgradeWithTypes\": 2, \"excludeTypes\": [types]} for every upgrade with two or more types (leaving out the listed types), or \"match\": {\"cardType\": \"Remote\"} for every card of a type, or \"match\": {\"pilotLinkedAfter\": \"focus\"} for pilots with a linked action after that one, or \"match\": {\"pilotAgility\": 0} for every pilot with that agility, or \"match\": {\"pilotBaseSize\": \"Huge\"} for every pilot of that base size. See docs/related-rulings-review.md.",
  "rulings": {
+  "forum-109": {
+   "mechanic": "Remotes can be deployed onto obstacles: remotes and obstacles don't interact.",
+   "groups": [
+    {
+     "why": "Is a remote",
+     "strength": "strong",
+     "status": "approved",
+     "cards": [
+      "buzz-droid-swarm",
+      "sensor-buoy",
+      "drk-1-probe-droid",
+      "tracking-torpedoes"
+     ]
+    },
+    {
+     "why": "Puts a remote into the play area",
+     "strength": "strong",
+     "status": "approved",
+     "cards": [
+      "clan-wren-commandos-crew",
+      "death-watch-commandos-crew",
+      "imperial-super-commandos-crew",
+      "mandalorian-super-commandos-crew",
+      "nite-owl-commandos-crew",
+      "discord-missiles-missile",
+      "drk-1-probe-droids-payload",
+      "sensor-buoy-suite-tech"
+     ]
+    },
+    {
+     "why": "Changes how a remote is dropped",
+     "strength": "possible",
+     "status": "approved",
+     "cards": [
+      "drop-seat-bay-modification",
+      "combat-boarding-tube-command"
+     ]
+    }
+   ]
+  },
+  "forum-111": {
+   "mechanic": "Removing a fused device removes the device: the fuse only matters when the device would detonate.",
+   "groups": [
+    {
+     "why": "Puts fuse markers on devices",
+     "strength": "strong",
+     "status": "approved",
+     "cards": [
+      "delayed-fuses-modification",
+      "electro-proton-bomb-payload",
+      "electro-chaff-missiles-missile"
+     ]
+    }
+   ]
+  },
+  "forum-113": {
+   "mechanic": "A ship that ends its maneuver overlapping an obstacle still skips its Perform Action step, even if an ability moves it off the obstacle first.",
+   "groups": [
+    {
+     "why": "Moves or turns after executing a maneuver, before the Perform Action step",
+     "strength": "strong",
+     "status": "approved",
+     "cards": [
+      "fine-tuned-controls",
+      "computer-assisted-handling-modification-boe",
+      "stygium-reserve-modification-sl",
+      "coaxium-injectors",
+      "ion-limiter-override-talent",
+      "sigma-6-tie-in-interceptor-boy",
+      "temmin-wexley-t-70-x-wing",
+      "q9-0-st-70-assault-ship"
+     ]
+    },
+    {
+     "why": "Rotates after executing a maneuver",
+     "strength": "possible",
+     "status": "approved",
+     "cards": [
+      "pinpoint-tractor-array"
+     ]
+    },
+    {
+     "why": "Performs an action while executing a red maneuver (covered by forum-22)",
+     "strength": "possible",
+     "status": "rejected",
+     "cards": [
+      "pattern-analyzer-tech"
+     ]
+    }
+   ]
+  },
+  "forum-116": {
+   "mechanic": "Dead to Rights stops any dice modification that spends green tokens, including through abilities that spend another ship's tokens.",
+   "groups": [
+    {
+     "why": "Modifies dice by spending green tokens through an ability",
+     "strength": "strong",
+     "status": "approved",
+     "cards": [
+      "networked-calculations",
+      "born-for-this",
+      "esege-tuketu-btl-s8-k-wing"
+     ]
+    }
+   ]
+  },
+  "forum-117": {
+   "mechanic": "An upgrade that requires a lock action can be equipped by a ship with a white, red or purple lock on its action bar.",
+   "groups": [
+    {
+     "why": "Also requires a lock action",
+     "strength": "possible",
+     "status": "approved",
+     "cards": [
+      "biohexacrypt-codes-tech",
+      "grand-moff-tarkin-crew",
+      "targeting-synchronizer-tech"
+     ]
+    }
+   ]
+  },
   "rr-1": {
    "mechanic": "A {frontarc} attack is one that uses the {frontarc} icon on the ship card. Ships with only {singleturretarc} or {fullfrontarc} attacks can't use effects that need one; that's different from checking whether the defender is in your {frontarc}.",
    "groups": [

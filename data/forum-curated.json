@@ -3,7 +3,8 @@
  "skipThreads": {
   "19": "pinned forum instructions, not a ruling",
   "26": "question about a future CORP update, not a rules question",
-  "97": "about squad points for quick builds; the Archives does not track points"
+  "97": "about squad points for quick builds; the Archives does not track points",
+  "110": "on hold until Hype Fazon is released and added to the card data (expected around Dec 20, 2026)"
  },
  "addCards": {
   "106": ["torkil-mux-hwk-290-light-freighter", "corran-horn-e-wing"],
@@ -27,6 +28,9 @@
   "7": ["hera-syndulla-vcx-100-light-freighter-lar"]
  },
  "removeCards": {
+  "117": ["expert-handling-talent"],
+  "116": ["lando-calrissian-crew"],
+  "111": ["r2-astromech-astromech"],
   "94": ["dbs-32c-hyena-class-droid-bomber-soc"],
   "85": ["fine-tuned-controls"],
   "75": ["echo-tie-ph-phantom"],

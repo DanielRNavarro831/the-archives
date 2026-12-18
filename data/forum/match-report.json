@@ -1,4 +1,41 @@
 {
+ "forum-117": {
+  "topic": "Synchronized Console Target Lock requirement",
+  "cards": [
+   "Synchronized Console — synchronized-console-modification"
+  ]
+ },
+ "forum-116": {
+  "topic": "Dead to Rights and Lando Scum Crew",
+  "cards": [
+   "Durge — durge-rogue-class-starfighter",
+   "Lando Calrissian — lando-calrissian-crew-scum",
+   "Dead to Rights — dead-to-rights"
+  ]
+ },
+ "forum-113": {
+  "topic": "Perform action step after reposition from r0 obstacle",
+  "cards": [
+   "Afterburners — afterburners-modification"
+  ]
+ },
+ "forum-111": {
+  "topic": "Republic R2 and Fuses",
+  "cards": [
+   "R2-D2 — r2-d2-astromech-republic"
+  ]
+ },
+ "forum-109": {
+  "topic": "Deploying Remotes on Obstacles",
+  "cards": []
+ },
+ "forum-108": {
+  "topic": "Defender Vader and Palpatine crew",
+  "cards": [
+   "Darth Vader — darth-vader-tie-d-defender-tie-defender",
+   "Emperor Palpatine — emperor-palpatine-crew"
+  ]
+ },
  "forum-106": {
   "topic": "Torkil Mux sending Corran Horn to Initiative 0.",
   "cards": [

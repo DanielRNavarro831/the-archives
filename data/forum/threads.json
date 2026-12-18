@@ -1,6 +1,6 @@
 {
  "source": "https://www.xwing.life/forum/rules-questions",
- "fetched": "2026-11-18",
+ "fetched": "2026-12-18",
  "threads": [
   {
    "id": 19,
@@ -22,6 +22,211 @@
    ]
   },
   {
+   "id": 117,
+   "url": "https://www.xwing.life/forum/rules-questions/117",
+   "title": "Synchronized Console Target Lock requirement",
+   "posts": [
+    {
+     "id": "post-287",
+     "author": null,
+     "badges": [
+      "OP"
+     ],
+     "date": "Dec 11, 2026, 4:20 PM",
+     "deleted": false,
+     "cards": [],
+     "text": "Is it an intended change that the XWA points doc specifically lists \"white\" target lock as a requirement for the Synchronized Console modification? That is not on the card, in contrast to, say, Expert Handling's specification of a red barrel roll. Yet Another Squad Builder permits an Actis to equip Synchronized Console because the card does not specify a color for target lock."
+    },
+    {
+     "id": "post-291",
+     "author": "Hansi",
+     "badges": [
+      "RULES"
+     ],
+     "date": "Dec 14, 2026, 10:09 AM",
+     "deleted": false,
+     "cards": [],
+     "text": "Thank you for the feedback, there is an error in XWA Points document that will be fixed with the next release. You can equip Synchronized Console on any ship with a white, red or purple lock on its actions bar."
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "url": "https://www.xwing.life/forum/rules-questions/116",
+   "title": "Dead to Rights and Lando Scum Crew",
+   "posts": [
+    {
+     "id": "post-286",
+     "author": null,
+     "badges": [
+      "OP"
+     ],
+     "date": "Dec 7, 2026, 2:29 AM",
+     "deleted": false,
+     "cards": [
+      {
+       "alt": "Durge — Hard to Kill",
+       "src": "https://infinitearenas.com/xw2/images/pilots/durge.png"
+      },
+      {
+       "alt": "Lando Calrissian",
+       "src": "https://infinitearenas.com/xw2/images/upgrades/landocalrissian-crew.png"
+      }
+     ],
+     "text": "Does dead to rights stop Lando scum crew from spending the green token?"
+    },
+    {
+     "id": "post-290",
+     "author": "Hansi",
+     "badges": [
+      "RULES"
+     ],
+     "date": "Dec 13, 2026, 10:27 AM",
+     "deleted": false,
+     "cards": [],
+     "text": "Yes, Dead to Rights denies any dice modification spending green tokens, even through an effect different from base ones like Lando's ability."
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "url": "https://www.xwing.life/forum/rules-questions/118",
+   "title": "Aces High and Saw Gerrera",
+   "posts": [
+    {
+     "id": "post-289",
+     "author": null,
+     "badges": [
+      "OP"
+     ],
+     "date": "Dec 13, 2026, 6:36 AM",
+     "deleted": false,
+     "cards": [
+      {
+       "alt": "Saw Gerrera",
+       "src": "https://infinitearenas.com/xw2/images/upgrades/sawgerrera.png"
+      }
+     ],
+     "text": "In XWA Aces High, if a ship kills itself with Saw crew, does the attack finish out or is the ship removed right then?\nFollow-up questions, would a bonus attack triggering after that attack be granted in this situation?"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "url": "https://www.xwing.life/forum/rules-questions/115",
+   "title": "Broken Trust + Captain Nym",
+   "posts": [
+    {
+     "id": "post-285",
+     "author": null,
+     "badges": [
+      "OP"
+     ],
+     "date": "Dec 5, 2026, 9:08 AM",
+     "deleted": false,
+     "cards": [],
+     "text": "Nym : Before a friendly bomb or mine would detonate, you may spend 1 charge to prevent it from detonating.\nBroken Trust : Treat friendly ships as allied.\nNon-enemy ships treat you as allied.\nQuestion.\nSo Broken Trust is on Captain Nym.\nIf Nym of any other ship in the Scum list drops a bomb/mine.\nAre they considered allied as Nym sees all those ships as allies rather than Friendly?\nOr are the bombs/mines friendly?\nAllied section of the rules.\nSome ships/devices controlled by the same player are allied to each other instead of being friendly. Allied ships are use by their player much like friendly ships, but do not interact with effects that affect \"friendly ships.\"\n• Ships cannot perform attacks against allied ships, unless specified otherwise.\n• A ship is not friendly to its allied ships, and abilities that affect \"friendly ships\" do not affect allied ships.\n• A ship is not \"allied\" with itself, and so abilities that affect \"allied ships\" do not affect the ship that produces them.\nFriendly section\nAll ships/devices controlled by the same player are friendly to each other unless a card, game mode, scenario, or other effect states otherwise. Any dice rolled by that player are friendly to those ships. This is in contrast with enemy and allied.\n• Ships cannot perform attacks against friendly ships, unless specified otherwise.\n• A ship is friendly to itself and can affect itself with any of its abilities that affect friendly ships, unless those abilities explicitly refer to “other” friendly ships."
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "url": "https://www.xwing.life/forum/rules-questions/113",
+   "title": "Perform action step after reposition from r0 obstacle",
+   "posts": [
+    {
+     "id": "post-281",
+     "author": null,
+     "badges": [
+      "OP"
+     ],
+     "date": "Dec 2, 2026, 11:00 AM",
+     "deleted": false,
+     "cards": [
+      {
+       "alt": "Afterburners",
+       "src": "https://infinitearenas.com/xw2/images/upgrades/afterburners.png"
+      }
+     ],
+     "text": "Following situation:\nThe ship ends it maneuver on an obstacle. Then has the ability via afterburner or similar timed abilities to move off the obstacle.\nDoes the ship still skip it perform action step when it is not r0 to the obstacle?"
+    },
+    {
+     "id": "post-284",
+     "author": "Hansi",
+     "badges": [
+      "RULES"
+     ],
+     "date": "Dec 4, 2026, 6:09 PM",
+     "deleted": false,
+     "cards": [],
+     "text": "No, when a ship ends a maneuver overlapping an obstacle it automatically skips its perform action step, even if the ship repositions with an ability."
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "url": "https://www.xwing.life/forum/rules-questions/111",
+   "title": "Republic R2 and Fuses",
+   "posts": [
+    {
+     "id": "post-276",
+     "author": null,
+     "badges": [
+      "OP"
+     ],
+     "date": "Nov 23, 2026, 9:27 PM",
+     "deleted": false,
+     "cards": [
+      {
+       "alt": "R2-D2",
+       "src": "https://infinitearenas.com/xw2/images/upgrades/r2d2-republic.png"
+      }
+     ],
+     "text": "Does republic R2 astromech remove the fuse or the device, if the device is fused?"
+    },
+    {
+     "id": "post-280",
+     "author": "Hansi",
+     "badges": [
+      "RULES"
+     ],
+     "date": "Nov 29, 2026, 10:33 AM",
+     "deleted": false,
+     "cards": [],
+     "text": "R2-D2 removes the device because fuse triggers only when the device detonates."
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "url": "https://www.xwing.life/forum/rules-questions/110",
+   "title": "Hype Fazon charge",
+   "posts": [
+    {
+     "id": "post-275",
+     "author": null,
+     "badges": [
+      "OP"
+     ],
+     "date": "Nov 23, 2026, 9:11 PM",
+     "deleted": false,
+     "cards": [],
+     "text": "It is not clear to me by the way the ability is worded. Can he fail a boost or barrel roll and still spend his charge? Or does failing an action count as not performing an action?"
+    },
+    {
+     "id": "post-278",
+     "author": "Hansi",
+     "badges": [
+      "RULES"
+     ],
+     "date": "Nov 24, 2026, 7:17 AM",
+     "deleted": false,
+     "cards": [],
+     "text": "Second point under Fail in the RRG clearly explain it:\n\"An effect that fails does not trigger any effects that would occur after a ship resolves that effect.\"\nIf Hype fails the boost or barrel roll, he cannot spend his s charge."
+    }
+   ]
+  },
+  {
    "id": 109,
    "url": "https://www.xwing.life/forum/rules-questions/109",
    "title": "Deploying Remotes on Obstacles",
@@ -36,6 +241,46 @@
      "deleted": false,
      "cards": [],
      "text": "Can you deploy remotes, like buzz droids, sensor buoys, or mando commandos, onto obstacles?"
+    },
+    {
+     "id": "post-277",
+     "author": "Hansi",
+     "badges": [
+      "RULES"
+     ],
+     "date": "Nov 24, 2026, 6:45 AM",
+     "deleted": false,
+     "cards": [],
+     "text": "You can deploy remotes on obstacles, remotes and obstacles don't interact."
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "url": "https://www.xwing.life/forum/rules-questions/107",
+   "title": "Organized Play Ruling for when time of the round ends",
+   "posts": [
+    {
+     "id": "post-264",
+     "author": null,
+     "badges": [
+      "OP"
+     ],
+     "date": "Nov 9, 2026, 5:54 AM",
+     "deleted": false,
+     "cards": [],
+     "text": "When players are playing and the end of the round timer goes off, they then finish the round that they are on.\nThere needs to be an official ruling on when that new round starts. In 1.0, a dial had to be set and that was the indicator. Its too ambiguous now. Is it after the scores are calculated for that round? Is it after charges are all re-set?"
+    },
+    {
+     "id": "post-273",
+     "author": null,
+     "badges": [
+      "MOD"
+     ],
+     "date": "Nov 19, 2026, 7:48 PM",
+     "deleted": false,
+     "cards": [],
+     "text": "We have this defined in the COPR. You are always in a phase of the game. End phase automaticity turns into planning phase once the game state from that previous round has been settled. This would involve resolving any end phase triggers and tokens that are required to be removed at the end of the round actually removed. Once that game state has been finalized for that round you are in planning phase for the next round."
     }
    ]
   },
@@ -73,25 +318,7 @@
      "date": "Nov 16, 2026, 12:00 PM",
      "deleted": false,
      "cards": [],
-     "text": "EDITED: we'll answer soon."
-    }
-   ]
-  },
-  {
-   "id": 107,
-   "url": "https://www.xwing.life/forum/rules-questions/107",
-   "title": "Organized Play Ruling for when time of the round ends",
-   "posts": [
-    {
-     "id": "post-264",
-     "author": null,
-     "badges": [
-      "OP"
-     ],
-     "date": "Nov 9, 2026, 5:54 AM",
-     "deleted": false,
-     "cards": [],
-     "text": "When players are playing and the end of the round timer goes off, they then finish the round that they are on.\nThere needs to be an official ruling on when that new round starts. In 1.0, a dial had to be set and that was the indicator. Its too ambiguous now. Is it after the scores are calculated for that round? Is it after charges are all re-set?"
+     "text": "Palpatine ruling saw many changes through the years, at the moment we are keeping compliant with last official ruling, so Vader's dice can be modified by Palpatine because the modification is done by Palpatine, not Vader."
     }
    ]
   },
@@ -121,24 +348,6 @@
      "deleted": false,
      "cards": [],
      "text": "Corran can perform both his normal attack and bonus attack at initiative 0, controlling player can choose in which order Corran performs those attacks."
-    }
-   ]
-  },
-  {
-   "id": 105,
-   "url": "https://www.xwing.life/forum/rules-questions/105",
-   "title": "Torkil Mux sending Corran Horn to Initiative 0.",
-   "posts": [
-    {
-     "id": "post-260",
-     "author": null,
-     "badges": [
-      "OP"
-     ],
-     "date": "Nov 6, 2026, 5:45 AM",
-     "deleted": false,
-     "cards": [],
-     "text": "If Torkil sends Corran to I0, Curran’s pilot ability says\n“At initiative 0, you may perform a bonus primary attack…”\nWould I0 Corran be allowed to engage normally at I0, and then bonus shot? Or must the bonus shot happen first if he has someone in bullseye."
     }
    ]
   },

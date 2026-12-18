@@ -1211,6 +1211,10 @@ CONTENTS
       Q: Do Paige Tico [[Crew]] and "Deathfire" [TIE Bomber]'s abilities supersede the "one device per round" limitation?
       A: Yes. These abilities allow one ship to drop a second device in the same round (at the relevant timing windows), as they do not include the "if you have not dropped or launched a device this round" limitation (as included on Edon Kappehl).
 
+42.30  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Nov 29, 2026, 10:33 AM — https://www.xwing.life/forum/rules-questions/111]  Cards: R2-D2
+      Q: Does republic R2 astromech remove the fuse or the device, if the device is fused?
+      A: R2-D2 removes the device because fuse triggers only when the device detonates.
+
 ========================================================================
 §43  DIAL
 ========================================================================
@@ -1265,11 +1269,15 @@ CONTENTS
       Q: When does Count Dooku ([Crew])'s ability take effect?
       A: Count Dooku's ability takes effect after the dice are rolled (before the Modify Dice step).
 
-44.20  RULING [XWA Rules Forum, answered by Maui (XWA Rules Lead), Aug 4, 2026, 12:03 PM — https://www.xwing.life/forum/rules-questions/58]
+44.20  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Dec 13, 2026, 10:27 AM — https://www.xwing.life/forum/rules-questions/116]  Cards: Durge, Lando Calrissian, Dead to Rights
+      Q: Does dead to rights stop Lando scum crew from spending the green token?
+      A: Yes, Dead to Rights denies any dice modification spending green tokens, even through an effect different from base ones like Lando's ability.
+
+44.21  RULING [XWA Rules Forum, answered by Maui (XWA Rules Lead), Aug 4, 2026, 12:03 PM — https://www.xwing.life/forum/rules-questions/58]
       Q: In the context on the original roll of dice, can you roll half the dice then the other half? Like if you’re rolling 5 dice, can you roll 3, then roll the other 2, before modding.
       A: The player should roll the correct number of dice all at once, if possible. If there are not have enough dice available, the player should roll all the available dice, keep track of the results, and then roll again with as many as are needed to complete the roll.
 
-44.21  RULING [XWA Rules Forum, answered by Maui (XWA Rules Lead), Jun 4, 2026, 8:11 PM — https://www.xwing.life/forum/rules-questions/31]  Cards: Hotshot Tail Blaster, Targeting Matrix
+44.22  RULING [XWA Rules Forum, answered by Maui (XWA Rules Lead), Jun 4, 2026, 8:11 PM — https://www.xwing.life/forum/rules-questions/31]  Cards: Hotshot Tail Blaster, Targeting Matrix
       Q: With 'Targeting Matrix' equiped, while attack in Range 0:
          a) can I spend 'focus' result - as it is not in '2.b Modify Attack Dice', but '4. Neutralize Results.'
          or
@@ -1781,22 +1789,26 @@ CONTENTS
       Q: Can "Holo" (TIE/ba Interceptor)'s ship ability transfer a red lock token that has been assigned to another ship by "Holo" to a friendly ship?
       A: No. "Holo" (TIE/ba Inteceptor)'s lock is a red token assigned to another ship. It is not considered "your token" for the purposes of that ability (or other abilities that refer to "your token). However, it is "Holo" (TIE/ba Inteceptor)'s lock, and is considered "your lock" for the purposes of any abilities that refer to "your lock."
 
-83.23  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Oct 29, 2026, 2:18 PM — https://www.xwing.life/forum/rules-questions/101]  Cards: Sensor Scramblers, "Holo"
+83.23  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Dec 14, 2026, 10:09 AM — https://www.xwing.life/forum/rules-questions/117]  Cards: Synchronized Console
+      Q: Is it an intended change that the XWA points doc specifically lists "white" target lock as a requirement for the Synchronized Console modification? That is not on the card, in contrast to, say, Expert Handling's specification of a red barrel roll. Yet Another Squad Builder permits an Actis to equip Synchronized Console because the card does not specify a color for target lock.
+      A: Thank you for the feedback, there is an error in XWA Points document that will be fixed with the next release. You can equip Synchronized Console on any ship with a white, red or purple lock on its actions bar.
+
+83.24  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Oct 29, 2026, 2:18 PM — https://www.xwing.life/forum/rules-questions/101]  Cards: Sensor Scramblers, "Holo"
       Q: If Holo passes an enemy lock to a ship that is cloaked with sensor scramblers, is that ship a valid target? Does the lock transfer then break, or can the SS ship never take the transfer in the first place?
       A: The solution to this interaction is similar to the one related to Amylin Holdo and self-locking defined in the FAQs of the RRG.
          Holo can transfer the lock token to a friendly cloaked ship equipped with Sensor Scramblers, the token is removed from Holo and a new lock acquisition on the friendly ship is triggered but SS makes that ship a not valid target then the lock breaks.
 
-83.24  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Oct 29, 2026, 2:09 PM — https://www.xwing.life/forum/rules-questions/100]  Cards: Amilyn Holdo, Ferrosphere Paint
+83.25  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Oct 29, 2026, 2:09 PM — https://www.xwing.life/forum/rules-questions/100]  Cards: Amilyn Holdo, Ferrosphere Paint
       Q: If a Resistance ship carrying Amylin Holdo crew is locked by an enemy ship, and then uses Amylin Holdo to pass the lock token to a different friendly ship equipped with Ferrosphere Paint, assuming the Ferrosphere Paint ship is not in the bullseye arc of the ship that owns the lock token, does this trigger Ferrosphere Paint?
       A: Yes, during the transfer the Lock token is removed from the ship carrying Holdo and it's assigned to the ship equipped with Ferrosphere Paint, so it gets locked by the enemy ship and Ferrosphere triggers.
          Ferrosphere Paint got an errata to allow counterplay to this kind of interactions.
 
-83.25  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Sep 17, 2026, 9:08 PM — https://www.xwing.life/forum/rules-questions/80]  Cards: Captain Seevor, Qi'ra
+83.26  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Sep 17, 2026, 9:08 PM — https://www.xwing.life/forum/rules-questions/80]  Cards: Captain Seevor, Qi'ra
       Q: Seevor vs Qira: If a ship with Qira is overlapping an obstacle they have locked and they declare Seevor as the target, would Seevor ability, jamming off the lock, prevent the attack from happening?
       A: No, Seevor's ability cannot prevent the attack because the ability triggers when the attack as already started. Seevor's triggers before rolling dice: once the lock is gone, the obstacle can obstruct the attack.
          Seevor's ability can prevent the ship equipping Qira from performing a bonus attack after the first one.
 
-83.26  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Jul 22, 2026, 12:45 PM — https://www.xwing.life/forum/rules-questions/52]  Cards: Intuitive Interface, Targeting Computer, Burst Laser Turret
+83.27  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Jul 22, 2026, 12:45 PM — https://www.xwing.life/forum/rules-questions/52]  Cards: Intuitive Interface, Targeting Computer, Burst Laser Turret
       Q: I have noticed an unfortunate rise in what looks like a familiar old 1.0 TLT list with the 7 Republic Y-wings equipped with a Burst Laser Turret and Targeting Computer. I will not get into the ugly feel of broken this list has with negative game play, but question on ruling-
          The Republic Y-wing has the following built in ability – “Intuitive Interface: After you perform an action added to your action bar by a upgrade, you may perform a calculate action.” It appears players are adding a targeting computer upgrade in order to be able to target lock, then gain a calculate.
          I would argue that since this ship already has a red target lock action, the Intuitive Interface would NOT trigger because you have not added the action, it is already on your action bar? Interested on a ruling here?
@@ -1806,7 +1818,7 @@ CONTENTS
          Therefore, Targeting Computer adds a white target lock action to the Resistance Y Wing action bar and it can be used in combination with Intuitive Interface.
          For the rest of the question we suggest to report it under Feedback & Bugs section of the forum: https://www.xwing.life/forum/feedback
 
-83.27  RULING [XWA Rules Forum, answered by Maui (XWA Rules Lead), Jun 19, 2026, 9:17 AM — https://www.xwing.life/forum/rules-questions/44]  Cards: Ahsoka Tano, Dash Rendar (YLF)
+83.28  RULING [XWA Rules Forum, answered by Maui (XWA Rules Lead), Jun 19, 2026, 9:17 AM — https://www.xwing.life/forum/rules-questions/44]  Cards: Ahsoka Tano, Dash Rendar (YLF)
       Q: If you activate the ability on Ahsoka's card but remain at range 0 of a gas cloud, is it still
          possible to take a target lock action as part of your normal perform action step? If so, would Dash maintain the target lock going into the engagement phase?
          In addition, what would happen if an enemy tried to lock Dash on a gas cloud?
@@ -1974,18 +1986,22 @@ CONTENTS
 93.25  • Before a ship moves, if it is overlapping an obstacle, it does not suffer the effects of moving through that obstacle.
 93.26  • Huge ships have separate rules related to obstacles (see Appendix: Huge Ships).
 
-93.27  RULING [XWA Rules Forum, answered by Maui (XWA Rules Lead), Nov 3, 2026, 9:36 AM — https://www.xwing.life/forum/rules-questions/103]  Cards: Mining Guild Sentry, Notched Stabilizers
+93.27  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Nov 24, 2026, 6:45 AM — https://www.xwing.life/forum/rules-questions/109]
+      Q: Can you deploy remotes, like buzz droids, sensor buoys, or mando commandos, onto obstacles?
+      A: You can deploy remotes on obstacles, remotes and obstacles don't interact.
+
+93.28  RULING [XWA Rules Forum, answered by Maui (XWA Rules Lead), Nov 3, 2026, 9:36 AM — https://www.xwing.life/forum/rules-questions/103]  Cards: Mining Guild Sentry, Notched Stabilizers
       Q: Does the Mining Guild Tie skip its action step if it landed on an asteroid?
       A: No, the Mining Guild TIE does not skip its Perform Action step if it overlaps an asteroid.
          Overlaps occur while a ship is moving. A maneuver is considered a type of move. When the Mining Guild TIE overlaps an obstacle, it is ignoring the obstacle with its Notched Stabilizers ability, so it does not suffer the effect of skipping its Perform Action step.
 
-93.28  RULING [XWA Rules Forum, answered by Maui (XWA Rules Lead), Aug 4, 2026, 11:52 AM — https://www.xwing.life/forum/rules-questions/56]  Cards: Grappling Struts, Landing Struts, Seismic Charges
+93.29  RULING [XWA Rules Forum, answered by Maui (XWA Rules Lead), Aug 4, 2026, 11:52 AM — https://www.xwing.life/forum/rules-questions/56]  Cards: Grappling Struts, Landing Struts, Seismic Charges
       Q: What happens to a vulture/hyena on a rock with struts open and that rock is blown up by a seismic? What happens to the config and the next turns maneuver?
       A: Grappling/landing struts (open) state:
          You ignore obstacles at range 0. You cannot perform [barrel roll] actions. After you reveal your dial, if you reveal a maneuver other than a [2 straight] and are at range 0 of an asteroid or debris cloud, skip your Execute Maneuver step and remove 1 stress token; if you revealed a right or left maneuver, rotate your ship 90° in that direction. After you execute a maneuver, flip this card.
          When it is that ship's turn to activate, it reveals its dial and, because it is not at range 0 of an asteroid or debris cloud, it continues its activation normally, then flips the configuration to its Closed side at the end of its activation.
 
-93.29  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Jun 2, 2026, 11:49 AM — https://www.xwing.life/forum/rules-questions/28]  Cards: Strut-Lock Override
+93.30  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Jun 2, 2026, 11:49 AM — https://www.xwing.life/forum/rules-questions/28]  Cards: Strut-Lock Override
       Q: Dear rules people,
          Strut-Lock Override:
          At the start of your activation, you may spend 1 (Charge). If you do, ignore obstacles while you move through them this round.
@@ -1995,12 +2011,12 @@ CONTENTS
          Thanks
       A: Strut-Lock Override specifically says "move through", so the effect is limited to movements where the ship doesn't overlap the obstacle with its base. The effect applies also to barrel roll or boost actions.
 
-93.30  RULING [XWA Rules Forum, answered by Maui (XWA Rules Lead), May 24, 2026, 10:38 PM — https://www.xwing.life/forum/rules-questions/22]  Cards: Pattern Analyzer
+93.31  RULING [XWA Rules Forum, answered by Maui (XWA Rules Lead), May 24, 2026, 10:38 PM — https://www.xwing.life/forum/rules-questions/22]  Cards: Pattern Analyzer
       Q: Does a ship that uses Pattern Analyzer to reposition off of an obstacle still skip its Perform Action Step?
       A: No, it will not skip its perform action step.
          The effect of skipping your perform action step is triggered by ending your maneuver on an obstacle. Pattern Analyzer triggers while a ship is executing a red maneuver, meaning that the ship has not yet ended its maneuver, so using the action granted by Pattern Analyzer to reposition away from the obstacle will prevent you from suffering that effect. However, you will still suffer all the other effects of moving through or overlapping that obstacle.
 
-93.31  RULING [None vNone, p. None, X-Wing: The Miniatures Game Discord › Multiple Tactical Scramblers]  Cards: Tactical Scrambler
+93.32  RULING [None vNone, p. None, X-Wing: The Miniatures Game Discord › Multiple Tactical Scramblers]  Cards: Tactical Scrambler
       Q: If you have 2 friendly ships with Tactical Scrambler between you and the attacking ship do you roll two extra defense dice? I know that doesn't work for two obstacles, but this says: “While you obstruct an enemy ship's attack, the defender rolls 1 additional defense die.” And there will be two cases of you.
       A: Yes, you'd roll 1 extra for each tactical scrambler obstructing the attack
 
@@ -3151,6 +3167,17 @@ CONTENTS
       Q: Are left bank (or turn) and right bank (or turn) templates of the same speed considered different templates?
       A: Yes. Even though these templates are resolved with the same physical tool, they are considered different templates.
          For example, the [3 [Turn Left]] and [3 [Turn Right]], which use the same physical tool, flipped over), they are considered different templates. Thus, if an effect requires you to choose "two different templates," you may select the [3 [Turn Left]] template and the [3 [Turn Right]] template.
+
+204.4  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Dec 4, 2026, 6:09 PM — https://www.xwing.life/forum/rules-questions/113]  Cards: Afterburners
+      Q: Following situation:
+         The ship ends it maneuver on an obstacle. Then has the ability via afterburner or similar timed abilities to move off the obstacle.
+         Does the ship still skip it perform action step when it is not r0 to the obstacle?
+      A: No, when a ship ends a maneuver overlapping an obstacle it automatically skips its perform action step, even if the ship repositions with an ability.
+
+204.5  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Nov 16, 2026, 12:00 PM — https://www.xwing.life/forum/rules-questions/108]  Cards: Darth Vader, Emperor Palpatine
+      Q: Can defender Vader use Palpatine crew’s force on defense dice?
+         Edited: Asking on behalf of Louie
+      A: Palpatine ruling saw many changes through the years, at the moment we are keeping compliant with last official ruling, so Vader's dice can be modified by Palpatine because the modification is done by Palpatine, not Vader.
 
 ========================================================================
 §205  ERRATA
