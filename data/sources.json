@@ -4,7 +4,7 @@
  "hideEpic": true,
  "epicToggle": "staging",
  "quizLive": true,
- "quizSkip": ["forum-32"],
+ "quizSkip": ["forum-32", "forum-113"],
  "_ruleRulingsHide": "ruleRulingsHide: rule id -> ruling ids left out of that rule page's automatic 'Related rulings' list (they still show on their cards' pages).",
  "ruleRulingsHide": {"measuring-range": ["rr-33"]},
  "_quizCards": "quizCards: ruling id -> card ids the Judge Quiz shows with that question, for cards the question names by a nickname or short name (e.g. BLT for Burst Laser Turret). Cards named in full are found automatically.",
