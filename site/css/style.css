@@ -361,6 +361,7 @@ h1, h2, .brand-text { letter-spacing: .04em; }
 .who { display: inline-flex; align-items: center; gap: 6px; padding: 2px 4px 2px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--text); font-weight: 600; }
 .who span { font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; padding: 1px 7px; border-radius: 999px; background: var(--bg-2); color: var(--muted); }
 .who.lead { border-color: var(--accent); }
+.credit { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
 .who.lead span { background: var(--accent); color: var(--accent-ink); }
 
 /* ---------------- Compendium ---------------- */

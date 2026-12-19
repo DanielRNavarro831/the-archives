@@ -818,6 +818,12 @@
         personal information. The numbers help the XWA see which cards and rules people find confusing.</p>
         <h3>Found a mistake?</h3>
         <p>Every card, ruling, erratum and rule has a <b>Report a Problem or Ruling</b> link. You can also ${reportLink("General feedback", "#/about", "send general feedback")}.</p>
+        <h3>Credits</h3>
+        <p>The Archives is maintained by:</p>
+        <p class="credit"><span class="who lead">Lorravan <span>Master Archivist</span></span></p>
+        <p class="credit"><span class="who">CL-4D3 <span>Pedantic Archivist</span></span>
+        <span class="muted">Archive droid, also known as <a href="https://claude.com" target="_blank" rel="noopener">Claude</a>, an AI made by Anthropic</span></p>
+        <p>This site will always be free, and always 100% available for all people to use.</p>
         <h3>Reading the icons</h3>
         <p>Card icons are shown as labels: ${["focus", "lock", "barrelroll", "boost", "evade", "hit", "crit", "charge", "force", "crew", "talent", "frontarc", "bullseyearc"].map(iconHtml).join(" ")}
         and maneuvers as arrows, e.g. [1 ${iconHtml("straight")}] or [3 ${iconHtml("bankleft")}].</p>
