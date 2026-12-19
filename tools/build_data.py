@@ -1013,6 +1013,7 @@ def main():
                  "hideEpic": bool(sources.get("hideEpic")),
                  "epicToggle": sources.get("epicToggle") or None,
                  "quizLive": bool(sources.get("quizLive")),
+                 "leaderboardUrl": sources.get("leaderboardUrl") or "",
                  "quizSkip": sources.get("quizSkip", []),
                  "ruleRulingsHide": sources.get("ruleRulingsHide") or None,
                  "cardRedirects": card_redirects or None,

@@ -816,6 +816,8 @@
         <p>The Archives keeps anonymous usage statistics with <a href="https://www.goatcounter.com" target="_blank" rel="noopener">GoatCounter</a>:
         which pages are opened, what is typed into the search box, and the visitor's country. It uses no cookies and collects no
         personal information. The numbers help the XWA see which cards and rules people find confusing.</p>
+        ${QUIZ_ON && BOARD_ON ? `<p>If you choose to add a name to the Judge Quiz leaderboard, that name and your score are saved and shown to everyone. To have a name removed,
+        ${reportLink("Remove a leaderboard name", "#/quiz", "send a request")}.</p>` : ""}
         <h3>Found a mistake?</h3>
         <p>Every card, ruling, erratum and rule has a <b>Report a Problem or Ruling</b> link. You can also ${reportLink("General feedback", "#/about", "send general feedback")}.</p>
         <h3>Credits</h3>
@@ -958,29 +960,58 @@
   }
 
   // ---------- Judge Quiz (staging only unless meta.quizLive) ----------
-  // 10 random Yes/No questions from official rulings: ones whose official answer starts with "Yes"
+  // Yes/No questions from official rulings: ones whose official answer starts with "Yes"
   // or "No" (used word for word), plus the approved ones in data/quiz-questions.json (r.quiz).
-  // Nothing is stored; no names; no typed answers.
+  // A session is rounds of 10, with no question asked twice, until the player stops or fewer than
+  // 10 are left. Progress is kept in this browser tab only (sessionStorage), so a reload doesn't lose it.
   const QUIZ_ON = !PLAYTEST && (STAGING || !!DB.meta.quizLive);   // never on the playtest site
-  const QUIZ_LEN = 10;
-  let quiz = null;          // { qs: [...], i, score, answered }
+  const QUIZ_LEN = 10, QUIZ_POINTS = 10, QUIZ_KEY = "archives-quiz";
+  let quiz = null;          // { id, left: [keys], qs: [...], i, correct, answered, round, score, submitted }
 
   function quizPool() {
     return DB.rulings.filter((r) => !r.playtest && !r.epic && !(DB.meta.quizSkip || []).includes(r.id) && !outdated(r)).flatMap((r) => {
-      if (r.quiz) return r.quiz.map((x) => ({ r, q: x.q || r.q, answer: x.answer }));
+      if (r.quiz) return r.quiz.map((x, n) => ({ key: `${r.id}#${n}`, r, q: x.q || r.q, answer: x.answer }));
       const a = (r.a[0] || "").trim();
       const fits = /^(Yes|No)\b/i.test(a) && (r.q.match(/\?/g) || []).length === 1 && r.q.length <= 420;
-      return fits ? [{ r, q: r.q, answer: /^yes/i.test(a) ? "Yes" : "No" }] : [];
+      return fits ? [{ key: `${r.id}#0`, r, q: r.q, answer: /^yes/i.test(a) ? "Yes" : "No" }] : [];
     });
   }
+  const quizRuling = (key) => key.split("#")[0];
 
+  /** Start over: every question is available again. */
   function newQuiz() {
-    const pool = quizPool();
+    const pool = quizPool().map((x) => x.key);
     for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
-    // two questions from the same ruling never share a quiz: the first one's answer gives the second away
+    quiz = { id: Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 12), left: pool, round: 0, score: 0, submitted: null };
+    nextRound();
+  }
+
+  /** Two questions from the same ruling never share a round: the first one's answer gives the second away. */
+  function nextTen() {
     const seen = new Set();
-    const qs = pool.filter((x) => !seen.has(x.r.id) && seen.add(x.r.id));
-    quiz = { qs: qs.slice(0, QUIZ_LEN), i: 0, score: 0, answered: null, poolSize: pool.length };
+    return quiz.left.filter((k) => !seen.has(quizRuling(k)) && seen.add(quizRuling(k))).slice(0, QUIZ_LEN);
+  }
+  const canContinue = () => nextTen().length === QUIZ_LEN;
+
+  function nextRound() {
+    const keys = nextTen(), byKey = new Map(quizPool().map((x) => [x.key, x]));
+    quiz.left = quiz.left.filter((k) => !keys.includes(k));
+    Object.assign(quiz, { qs: keys.map((k) => byKey.get(k)), i: 0, correct: 0, answered: null, ended: false, round: quiz.round + 1 });
+    saveQuiz();
+  }
+
+  function saveQuiz() {
+    try { sessionStorage.setItem(QUIZ_KEY, JSON.stringify({ ...quiz, qs: quiz.qs.map((x) => ({ key: x.key, got: x.got })) })); } catch (e) { /* private mode */ }
+  }
+  function loadQuiz() {
+    try {
+      const s = JSON.parse(sessionStorage.getItem(QUIZ_KEY));
+      const byKey = new Map(quizPool().map((x) => [x.key, x]));
+      // a question removed since then (site update): start over rather than show a broken one
+      if (!s || !s.qs.length || ![...s.left, ...s.qs.map((x) => x.key)].every((k) => byKey.has(k))) return false;
+      quiz = { ...s, qs: s.qs.map((x) => ({ ...byKey.get(x.key), got: x.got })) };
+      return true;
+    } catch (e) { return false; }
   }
 
   /** Cards named in the question itself (not ones that only appear in the answer, which could be a hint). */
@@ -1020,7 +1051,7 @@
     return `
       <div class="quiz-progress" aria-label="Question ${quiz.i + 1} of ${quiz.qs.length}">
         ${quiz.qs.map((_, n) => `<span class="${n < quiz.i ? "done" : n === quiz.i ? "now" : ""}"></span>`).join("")}</div>
-      <p class="muted small">Question ${quiz.i + 1} of ${quiz.qs.length} · Score ${quiz.score}</p>
+      <p class="muted small">Round ${quiz.round} · Question ${quiz.i + 1} of ${quiz.qs.length} · Score ${quiz.score}</p>
       <article class="panel quiz-card">
         <p class="quiz-call" aria-hidden="true">Juuuuuuuuudge!</p>
         <div class="quiz-q">${qText}</div>
@@ -1036,32 +1067,110 @@
             <b>${right ? "Correct!" : `Not quite — the official answer is ${quiz.qs[quiz.i].answer}.`}</b>
             <div class="quiz-official">${r.a.map((p) => `<p>${fmt(p, { cards: r.cards })}</p>`).join("")}</div>
             <p class="muted small">${sourceLink(r)} · <a href="#/ruling/${esc(r.id)}" target="_blank" rel="noopener">Open the full ruling</a></p>
-            <button type="button" class="quiz-next" data-quiz-next>${quiz.i + 1 < quiz.qs.length ? "Next question →" : "See my score"}</button>
+            <button type="button" class="quiz-next" data-quiz-next>${quiz.i + 1 < quiz.qs.length ? "Next question →" : "Finish the round"}</button>
           </div>` : ""}
       </article>`;
   }
 
-  function quizEndHtml() {
-    const s = quiz.score, n = quiz.qs.length;
-    const verdict = s === n ? "Perfect round. Head judge material!" : s >= 8 ? "Excellent. You'd handle most rulings at the table."
-      : s >= 6 ? "Solid. A little review and you're there." : s >= 4 ? "Getting there. The FAQ is worth a read." : "Tough round. Every judge starts somewhere!";
+  function quizReviewHtml() {
+    return `<div class="quiz-review">${quiz.qs.map((q) => `<p class="${q.got === q.answer ? "ok" : "bad"}">${q.got === q.answer ? "✓" : "✗"}
+            <a href="#/ruling/${esc(q.r.id)}">${esc(plainIcons(q.q).slice(0, 110))}${q.q.length > 110 ? "…" : ""}</a>
+            <span class="muted">(official: ${q.answer})</span></p>`).join("")}</div>`;
+  }
+
+  /** After each 10 questions: keep going or stop. With fewer than 10 questions left, the session ends here. */
+  function quizRoundHtml() {
+    const c = quiz.correct, more = canContinue();
+    const verdict = c === QUIZ_LEN ? "Perfect round. Head judge material!" : c >= 8 ? "Excellent. You'd handle most rulings at the table."
+      : c >= 6 ? "Solid. A little review and you're there." : c >= 4 ? "Getting there. The FAQ is worth a read." : "Tough round. Every judge starts somewhere!";
+    const over = quiz.ended || !more;
     return `
       <article class="panel quiz-card quiz-end">
-        <p class="quiz-score"><span>${s}</span> / ${n}</p>
-        <p class="quiz-verdict">${esc(verdict)}</p>
-        <div class="quiz-review">${quiz.qs.map((q) => `<p class="${q.got === q.answer ? "ok" : "bad"}">${q.got === q.answer ? "✓" : "✗"}
-            <a href="#/ruling/${esc(q.r.id)}">${esc(plainIcons(q.q).slice(0, 110))}${q.q.length > 110 ? "…" : ""}</a>
-            <span class="muted">(official: ${q.answer})</span></p>`).join("")}</div>
-        <button type="button" class="quiz-next" data-quiz-restart>Try another 10</button>
+        <p class="quiz-round">${over ? "Final score" : `Round ${quiz.round} complete`}</p>
+        <p class="quiz-score"><span>${quiz.score}</span> points</p>
+        <p class="quiz-verdict">${quiz.ended ? `You played ${quiz.round} round${quiz.round === 1 ? "" : "s"}.`
+          : `${c} of ${QUIZ_LEN} right this round. ${esc(verdict)}`}</p>
+        ${!more && !quiz.ended ? `<p>That's every round of ${QUIZ_LEN} the Archives can offer. You've reached the end!</p>` : ""}
+        ${over ? `<div id="quiz-sign">${quizSignHtml()}</div>
+          <p><button type="button" class="quiz-next alt" data-quiz-restart>Start a new session</button></p>`
+        : `<p class="quiz-choices"><button type="button" class="quiz-next" data-quiz-continue>Continue: 10 more questions</button>
+          <button type="button" class="quiz-next alt" data-quiz-end>End my session</button></p>`}
+        ${quizReviewHtml()}
       </article>`;
+  }
+
+  // ---------- Judge Quiz leaderboard ----------
+  // Names and scores are kept by a small Google Sheet script (leaderboard/Code.gs); its address is
+  // meta.leaderboardUrl. With no address, staging uses a practice board kept in this browser, and live shows none.
+  const BOARD_URL = DB.meta.leaderboardUrl || "", BOARD_SIZE = 10, NAME_MAX = 32;
+  const BOARD_LOCAL = !BOARD_URL && STAGING, BOARD_ON = !!BOARD_URL || BOARD_LOCAL;
+  const BOARD_NAME = STAGING ? "staging" : "live", BOARD_KEY = "archives-practice-leaderboard";
+  let board = null, boardError = false;       // [{ name, score }], best first
+
+  const cleanName = (s) => String(s || "").replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2060-\u206f\ufeff]/g, " ")
+    .replace(/\s+/g, " ").trim().slice(0, NAME_MAX).trim();
+
+  async function boardCall(entry) {
+    if (BOARD_LOCAL) {
+      const rows = JSON.parse(localStorage.getItem(BOARD_KEY) || "[]");
+      if (entry) { rows.unshift({ name: entry.name, score: entry.score }); rows.sort((a, b) => b.score - a.score); }   // newest first on a tie
+      const top = rows.slice(0, BOARD_SIZE);
+      if (entry) localStorage.setItem(BOARD_KEY, JSON.stringify(top));
+      return top;
+    }
+    const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 20000);
+    try {
+      // sent as plain text, so the browser doesn't need a permission check the script can't answer
+      const res = await (entry ? fetch(BOARD_URL, { method: "POST", body: JSON.stringify({ ...entry, board: BOARD_NAME }), signal: stop.signal })
+        : fetch(`${BOARD_URL}?board=${BOARD_NAME}`, { signal: stop.signal })).then((r) => r.json());
+      if (!res.ok) throw Object.assign(new Error(res.error || ""), { shown: res.error });
+      return res.top;
+    } finally { clearTimeout(timer); }
+  }
+
+  async function loadBoard() {
+    try { board = await boardCall(); boardError = false; } catch (e) { boardError = true; }
+    renderBoard();
+    const sign = document.getElementById("quiz-sign");
+    if (sign && !sign.querySelector("input")) sign.innerHTML = quizSignHtml();    // now we know whether the score makes the board
+  }
+
+  const makesBoard = () => quiz.score > 0 && (!board || board.length < BOARD_SIZE || quiz.score >= board[BOARD_SIZE - 1].score);
+
+  function quizSignHtml() {
+    if (!BOARD_ON) return "";
+    if (quiz.submitted) return `<p class="quiz-signed" role="status"><b>${esc(quiz.submitted)}</b>, your score is in the Archives.</p>`;
+    if (!board && !boardError) return `<p class="muted">Checking the leaderboard…</p>`;
+    if (!makesBoard()) return `<p class="muted">${quiz.score ? `The leaderboard's top 10 starts at ${board[BOARD_SIZE - 1].score} points right now.` : "You need at least one right answer for the leaderboard."}</p>`;
+    return `<form class="quiz-form" data-quiz-form>
+      <label for="quiz-name">Add your name to the leaderboard (optional)</label>
+      <div><input id="quiz-name" type="text" maxlength="${NAME_MAX}" autocomplete="nickname" required>
+        <button type="submit" class="quiz-next">Save my score</button></div>
+      <p class="muted small">Up to ${NAME_MAX} characters. Everyone can see it, so a nickname is best.</p>
+      <p class="quiz-form-error" role="alert"></p></form>`;
+  }
+
+  function boardHtml() {
+    const rows = board || [];
+    const mine = quiz && quiz.submitted ? rows.findIndex((r) => r.name === quiz.submitted && r.score === quiz.score) : -1;
+    return `<h2>Leaderboard</h2>
+      ${rows.length ? `<table><thead><tr><th scope="col">#</th><th scope="col">Name</th><th scope="col">Score</th></tr></thead><tbody>
+        ${rows.map((r, n) => `<tr class="${n === 0 ? "head" : ""}${n === mine ? " mine" : ""}"><td>${n + 1}</td>
+          <td>${n === 0 ? `<span class="board-title">Head Judge</span>` : ""}<bdi>${esc(r.name)}</bdi></td><td>${esc(r.score)}</td></tr>`).join("")}</tbody></table>`
+        : `<p class="muted small">${boardError ? "The leaderboard can't be reached right now." : board ? "No scores yet. Who will be the first Head Judge?" : "Loading…"}</p>`}
+      ${BOARD_LOCAL ? `<p class="muted small">Practice leaderboard: these scores are only saved in this browser.</p>` : ""}`;
+  }
+  function renderBoard() {
+    const el = document.getElementById("quiz-board");
+    if (el) el.innerHTML = boardHtml();
   }
 
   function renderQuiz() {
     const box = document.getElementById("quiz-box");
     if (!box) return;
-    box.innerHTML = quiz.i >= quiz.qs.length ? quizEndHtml() : quizQuestionHtml();
-    // links inside a question open in a new tab, so checking a card doesn't lose quiz progress
-    if (quiz.i < quiz.qs.length) box.querySelectorAll("a[href]").forEach((a) => { a.target = "_blank"; a.rel = "noopener"; });
+    box.innerHTML = quiz.i >= quiz.qs.length ? quizRoundHtml() : quizQuestionHtml();
+    // links open in a new tab, so checking a card or ruling doesn't interrupt the session
+    box.querySelectorAll("a[href]").forEach((a) => { a.target = "_blank"; a.rel = "noopener"; });
   }
 
   // Scroll so the progress bar sits just below the pinned search bar.
@@ -1069,7 +1178,7 @@
   function quizScrollToTop() {
     const box = document.getElementById("quiz-box");
     if (!box) return;
-    const target = box.querySelector(".quiz-progress") || box;
+    const target = box.querySelector(".quiz-progress") || box.firstElementChild || box;
     // where the pinned bar ends once it's stuck: its sticky "top" plus its height
     const bar = document.querySelector(".topbar");
     const offset = (bar ? (parseFloat(getComputedStyle(bar).top) || 0) + bar.offsetHeight : 0) + 10;
@@ -1079,32 +1188,62 @@
   function viewQuiz() {
     if (!QUIZ_ON) return viewNotFound("judge quiz");
     setTitle("Judge Quiz");
-    newQuiz();
+    if (!quiz && !loadQuiz()) newQuiz();
     return `
       <div class="page-head"><div><h1>Judge Quiz</h1>
-        <p class="muted">Ten random rules questions, answered Yes or No. Every question comes from an official ruling
+        <p class="muted">Rules questions in rounds of ten, answered Yes or No. Each right answer is worth ${QUIZ_POINTS} points. After a round you can
+        stop or keep going with new questions, and your score carries over. Every question comes from an official ruling
         (the Rules Reference FAQ or the XWA rules team); some are shortened. After each one you'll see the official answer, word for word,
-        and where it comes from. Nothing is saved and nothing about you is collected.</p></div></div>
-      <div id="quiz-box"></div>`;
+        and where it comes from. ${BOARD_ON ? "Nothing about you is collected unless you add a name to the leaderboard." : "Nothing about you is collected."}</p></div></div>
+      <div class="quiz-layout${BOARD_ON ? " with-board" : ""}"><div id="quiz-box"></div>
+        ${BOARD_ON ? `<aside id="quiz-board" class="panel" aria-label="Leaderboard">${boardHtml()}</aside>` : ""}</div>`;
+  }
+  function startQuizPage() {
+    if (!QUIZ_ON) return;
+    renderQuiz();
+    if (BOARD_ON) loadBoard();
   }
 
+  document.addEventListener("submit", async (ev) => {
+    const form = ev.target.closest("[data-quiz-form]");
+    if (!form) return;
+    ev.preventDefault();
+    const btn = form.querySelector("button"), err = form.querySelector(".quiz-form-error");
+    const name = cleanName(form.querySelector("input").value);
+    if (btn.disabled) return;
+    if (!name) { err.textContent = "Please enter a name."; return; }
+    const session = quiz;
+    btn.disabled = true; btn.textContent = "Saving…"; err.textContent = "";
+    try {
+      board = await boardCall({ name, score: session.score, session: session.id });
+      boardError = false;
+      session.submitted = name; session.ended = true;
+      if (quiz === session) { saveQuiz(); renderQuiz(); }
+      renderBoard();
+    } catch (e) {
+      err.textContent = e.shown || "Your score couldn't be saved. Please try again.";
+      btn.disabled = false; btn.textContent = "Save my score";
+    }
+  });
+
   document.addEventListener("click", (ev) => {
-    if (!quiz) return;
+    if (!quiz || !document.getElementById("quiz-box")) return;
     const ans = ev.target.closest("[data-quiz-answer]");
     if (ans && !quiz.answered) {
       quiz.answered = ans.dataset.quizAnswer;
       quiz.qs[quiz.i].got = quiz.answered;
-      if (quiz.answered === quiz.qs[quiz.i].answer) quiz.score++;
-      renderQuiz();
+      if (quiz.answered === quiz.qs[quiz.i].answer) { quiz.correct++; quiz.score += QUIZ_POINTS; }
+      saveQuiz(); renderQuiz();
       const res = document.querySelector(".quiz-result"); if (res) res.scrollIntoView({ block: "nearest", behavior: "smooth" });
       return;
     }
-    if (ev.target.closest("[data-quiz-next]")) {
-      quiz.i++; quiz.answered = null; renderQuiz();
-      quizScrollToTop();
-      return;
-    }
-    if (ev.target.closest("[data-quiz-restart]")) { newQuiz(); renderQuiz(); window.scrollTo(0, 0); }
+    if (ev.target.closest("[data-quiz-next]")) { quiz.i++; quiz.answered = null; saveQuiz(); }
+    else if (ev.target.closest("[data-quiz-continue]")) { if (!canContinue()) return; nextRound(); }
+    else if (ev.target.closest("[data-quiz-end]")) { quiz.ended = true; saveQuiz(); }
+    else if (ev.target.closest("[data-quiz-restart]")) { newQuiz(); renderBoard(); }
+    else return;
+    renderQuiz();
+    quizScrollToTop();
   });
 
   function viewErrataEntry(id) {
@@ -1182,7 +1321,7 @@
       case "about": html = viewAbout(); break;
       case "compendium": html = viewCompendium(params); break;
       case "s": html = viewCompSection(parts[1]); break;
-      case "quiz": html = viewQuiz(); after = renderQuiz; break;
+      case "quiz": html = viewQuiz(); after = startQuizPage; break;
       default: html = viewNotFound(parts.join(" "));
     }
     main.innerHTML = html;

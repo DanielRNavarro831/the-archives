@@ -354,17 +354,35 @@ and at Porkbun a `CNAME` record `playtest` → `danielrnavarro831.github.io`.
 
 ## Judge Quiz
 
-`#/quiz` asks 10 random **Yes / No** questions. Each one is an official ruling (Rules Reference FAQ or
+`#/quiz` asks **Yes / No** questions in rounds of 10, each right answer worth 10 points. After a round the player continues with 10 new
+questions (the score carries over) or ends the session. No question repeats within a session; when fewer than 10 are left, the session ends. Each one is an official ruling (Rules Reference FAQ or
 XWA rules-team forum answer) whose official answer starts with "Yes" or "No", used word for word, or one of the approved questions in
 `data/quiz-questions.json` (an answer, plus a shorter question when the original is too long);
 after each answer the official answer and citation are shown. Outdated rulings and questions that
-ask two things at once are left out. Nothing is stored and nothing is typed.
+ask two things at once are left out. Progress is kept in the browser tab only, so a reload doesn't lose it.
 To keep a confusing ruling out of the quiz (it stays on the site as written), add its id to
 `quizSkip` in `data/sources.json`, e.g. `"quizSkip": ["forum-32"]`, then rebuild.
 
 It is **live** (`"quizLive": true` in `data/sources.json`). To hide it on the live site, set
 `quizLive` to `false`, run `python tools/build_data.py`, then publish (it always shows on staging, and never on playtest). To remove it entirely, delete the
 "Judge Quiz" block from `site/js/app.js` and the quiz styles from `site/css/style.css`.
+
+### Judge Quiz leaderboard
+
+A player who ends a session with a top 10 score can add a name (32 characters at most). Highest score first; on a tie the newest is on top, and
+the first one is titled **Head Judge**. The scores live in a Google Sheet, through the script in `leaderboard/Code.gs`.
+With `"leaderboardUrl": ""` in `data/sources.json` the live site shows no leaderboard, and staging shows a practice one saved only in the browser.
+
+To set it up:
+1. Make a new Google Sheet, then open **Extensions > Apps Script**.
+2. Replace what's there with all of `leaderboard/Code.gs` and save.
+3. **Deploy > New deployment > Web app**. Execute as: **Me**. Who has access: **Anyone**. Deploy and allow access.
+4. Put the web app address (it ends in `/exec`) in `leaderboardUrl`, rebuild and publish.
+
+Staging and live use separate tabs in the sheet (`staging`, `live`), made the first time they're used. **To remove a name, delete its row.**
+To block words in names, add a tab called `blocked words` with one per row in column A.
+After changing the script: **Deploy > Manage deployments > Edit > New version**, which keeps the same address.
+The score is counted in the player's browser, so someone technical could send a made-up one; delete its row if that happens.
 
 ## Unprinted cards
 
