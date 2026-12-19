@@ -2097,7 +2097,7 @@ CONTENTS
 
 97.8  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Jun 6, 2026, 12:05 PM — https://www.xwing.life/forum/rules-questions/32]  Cards: Loose Stabilizer, Lando Calrissian
       Q: Lando has Loose Stabilizer and does a blue bank, then adds his pilot ability to the queue first, and then Loose Stabilizer. He uses his ability to repair Loose Stabilizer. Does Loose Stabilizer still resolve now that it is no longer present?
-      A: Yes, you can do that because Damage Cards with "Action:" are considered player's abilities and you can choose the order of resolution. In this case Loose Stabilizer does not resolve because it's not in play anymore.
+      A: Damage Cards with "Action:" are considered player's abilities and you can choose the order of resolution. In this case Loose Stabilizer does not resolve because it's not in play anymore.
 
 ========================================================================
 §98  PLANNING PHASE
@@ -3172,7 +3172,7 @@ CONTENTS
       Q: Following situation:
          The ship ends it maneuver on an obstacle. Then has the ability via afterburner or similar timed abilities to move off the obstacle.
          Does the ship still skip it perform action step when it is not r0 to the obstacle?
-      A: No, when a ship ends a maneuver overlapping an obstacle it automatically skips its perform action step, even if the ship repositions with an ability.
+      A: Yes, when a ship ends a maneuver overlapping an obstacle it automatically skips its perform action step, even if the ship repositions with an ability.
 
 204.5  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Nov 16, 2026, 12:00 PM — https://www.xwing.life/forum/rules-questions/108]  Cards: Darth Vader, Emperor Palpatine
       Q: Can defender Vader use Palpatine crew’s force on defense dice?

@@ -1,6 +1,6 @@
 {
  "source": "https://www.xwing.life/forum/rules-questions",
- "fetched": "2026-12-18",
+ "fetched": "2026-12-19",
  "threads": [
   {
    "id": 19,
@@ -159,7 +159,7 @@
      "date": "Dec 4, 2026, 6:09 PM",
      "deleted": false,
      "cards": [],
-     "text": "No, when a ship ends a maneuver overlapping an obstacle it automatically skips its perform action step, even if the ship repositions with an ability."
+     "text": "Yes, when a ship ends a maneuver overlapping an obstacle it automatically skips its perform action step, even if the ship repositions with an ability."
     }
    ]
   },
@@ -1614,7 +1614,7 @@
      "date": "Jun 6, 2026, 12:05 PM",
      "deleted": false,
      "cards": [],
-     "text": "Yes, you can do that because Damage Cards with \"Action:\" are considered player's abilities and you can choose the order of resolution. In this case Loose Stabilizer does not resolve because it's not in play anymore."
+     "text": "Damage Cards with \"Action:\" are considered player's abilities and you can choose the order of resolution. In this case Loose Stabilizer does not resolve because it's not in play anymore."
     }
    ]
   },
