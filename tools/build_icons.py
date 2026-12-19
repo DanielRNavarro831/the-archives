@@ -29,6 +29,12 @@ for ours, theirs in ALIASES.items():
     if theirs in glyphs["font"]:
         glyphs["font"][ours] = glyphs["font"][theirs]
 
+# The name table matches YASB's copy of the ship font. Ours is a different version that draws
+# these ships at other characters. If the font file is replaced, check these again.
+SHIP_FIXES = {"gauntletfighter": "|", "tridentclassassaultship": "6", "rogueclassstarfighter": "~",
+              "st70assaultship": "}", "clonez95headhunter": "\u00a1"}
+glyphs["ship"].update(SHIP_FIXES)
+
 # Ships whose YASB name differs from the font's name (variants share the same silhouette)
 SHIP_ALIASES = {"delta7baethersprite": "delta7aethersprite", "btanr2wywing": "btanr2ywing",
                 "cr90corelliancorvette": "cr90corvette", "tieininterceptor": "tieinterceptor"}

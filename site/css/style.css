@@ -263,6 +263,7 @@ mark { background: color-mix(in srgb, var(--accent) 35%, transparent); color: in
 .facts h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 6px; }
 .actions { display: flex; flex-wrap: wrap; gap: 6px; }
 .act-group { display: inline-flex; align-items: center; gap: 2px; }
+.act-sep { align-self: flex-end; }
 .ship-changes { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 /* plain inline text, so the icons sit on the text line the same way they do in rulings */
 .ship-changes .chg-item { white-space: nowrap; }

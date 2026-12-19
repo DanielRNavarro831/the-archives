@@ -477,7 +477,7 @@
       else parts.push(chip);
     });
     const title = c.type === "Upgrade" ? "Adds to your action bar" : "Actions";
-    return `<div class="facts"><h3>${title}</h3><div class="actions">${parts.map((p) => `<span class="act-group">${p}</span>`).join("")}</div>
+    return `<div class="facts"><h3>${title}</h3><div class="actions">${parts.map((p, i) => `<span class="act-group">${p}${i < parts.length - 1 ? `<span class="act-sep">,</span>` : ""}</span>`).join("")}</div>
       <p class="muted legend">Red and purple actions are shown in their colour; ${iconHtml("linked")} marks a linked action. Hover an icon for its name.</p></div>`;
   }
 

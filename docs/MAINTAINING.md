@@ -132,6 +132,8 @@ After changing either, run `python tools/build_data.py`.
 - Which character is which icon lives in `site/js/icons.js`, generated from
   `data/icons/xwing-miniatures.css` by `python tools/build_icons.py`. If you get a newer
   font version, replace both files and re-run that script.
+- Five ships sit at different characters in our ship font than in that table (`SHIP_FIXES` in
+  `tools/build_icons.py`). Check them again if you replace the font.
 - Resistance uses the font's outlined starbird (`rebel-outline`). Hyperdrive and Mission Point
   have no icon in the font and fall back to text labels.
 - **Heading font:** one line in `site/css/style.css` (`--font-head`) controls it. The chosen
