@@ -324,5 +324,65 @@
    "answer": "Yes",
    "q": "A ship with Kanan Jarrus (crew) uses Inertial Dampeners. Can Kanan remove the stress token the ship gains from Inertial Dampeners?"
   }
+ ],
+ "rr-79": [
+  {
+   "answer": "Yes",
+   "q": "Han Solo (Modified YT-1300) guesses correctly with C-3PO and adds 1 evade result. If he then uses his pilot ability to reroll his dice, must he also reroll the added evade?"
+  }
+ ],
+ "rr-80": [
+  {
+   "answer": "No",
+   "q": "“Midnight” has a lock on Han Solo (Modified YT-1300) and attacks him. Can Han use his pilot ability to reroll his defense dice?"
+  }
+ ],
+ "rr-83": [
+  {
+   "answer": "Yes",
+   "q": "The first player’s ship fully executes a maneuver and ends in range and arc of an enemy’s Snap Shot. Can it use Fine-Tuned Controls to move away before the Snap Shot attack resolves?"
+  }
+ ],
+ "rr-84": [
+  {
+   "answer": "No",
+   "q": "Hera Syndulla (Attack Shuttle) reveals a white maneuver that R4 Astromech will make blue. Can she use her pilot ability as if she had revealed a blue maneuver?"
+  }
+ ],
+ "rr-85": [
+  {
+   "answer": "No",
+   "q": "A Nantex-class starfighter gains a tractor token from Pinpoint Tractor Array and becomes tractored. Is the tractor effect that can move the ship resolved before its rotate action?"
+  }
+ ],
+ "rr-90": [
+  {
+   "answer": "Yes",
+   "q": "During the initiative 4 step of the Engagement Phase, “Rush” becomes damaged, and its initiative changes from 2 to 6. It hasn’t engaged yet. Does it still get to engage this round?"
+  }
+ ],
+ "rr-92": [
+  {
+   "answer": "No",
+   "q": "A player uses Hondo Ohnaka (crew) to coordinate an enemy ship. Does Hondo’s player choose which action that ship performs?"
+  }
+ ],
+ "rr-93": [
+  {
+   "answer": "Yes",
+   "q": "Count Dooku (crew) names a result, and the roll doesn’t contain it. Is a die changed to that result before the Modify Dice step?"
+  }
+ ],
+ "rr-94": [
+  {
+   "answer": "Yes",
+   "q": "Both players use Count Dooku (crew) on the same roll. Can the die changed by the first player’s Dooku be changed again by the second player’s?"
+  }
+ ],
+ "rr-95": [
+  {
+   "answer": "No",
+   "q": "During Setup, is a Fireball dealt its Explosion with Wings damage card before the damage deck is shuffled?"
+  }
  ]
 }
