@@ -199,6 +199,7 @@ a.chip:hover { border-color: var(--accent); text-decoration: none; }
 
 /* ---------------- rule entry ---------------- */
 .rule-body { max-width: 780px; }
+.about { max-width: 780px; margin: 0 auto; }  /* About page: heading and panel centered together */
 .rule-body p { margin: 0 0 10px; }
 .rule-body .bullet { padding-left: 18px; position: relative; }
 .rule-body .bullet::before { content: "•"; position: absolute; left: 4px; color: var(--accent); }

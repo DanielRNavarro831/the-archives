@@ -797,7 +797,7 @@
   function viewAbout() {
     setTitle("About");
     return `
-      <div class="page-head"><div><h1>About the Archives</h1></div></div>
+      <div class="about"><div class="page-head"><div><h1>About the Archives</h1></div></div>
       <article class="panel rule-body">
         <p>The Archives is a fan-made rules lookup for <i>Star Wars: X-Wing</i>, inspired by Magic: The Gathering's Gatherer.
         Search for a pilot or upgrade to see every official ruling and erratum that applies to it, without needing a judge at the table.</p>
@@ -827,7 +827,7 @@
         <h3>Reading the icons</h3>
         <p>Card icons are shown as labels: ${["focus", "lock", "barrelroll", "boost", "evade", "hit", "crit", "charge", "force", "crew", "talent", "frontarc", "bullseyearc"].map(iconHtml).join(" ")}
         and maneuvers as arrows, e.g. [1 ${iconHtml("straight")}] or [3 ${iconHtml("bankleft")}].</p>
-      </article>`;
+      </article></div>`;
   }
 
   // ---------- search ----------
