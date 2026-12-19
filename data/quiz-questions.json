@@ -264,5 +264,65 @@
    "answer": "No",
    "q": "Snap Shot is in the ability queue, but before it resolves, the enemy ship moves out of its arc. Can the Snap Shot attack still be performed?"
   }
+ ],
+ "rr-40": [
+  {
+   "answer": "No",
+   "q": "The first damage card from an attack destroys the defender, and there is still more damage to deal. Does an ability that triggers when it is destroyed resolve before the rest of the damage is dealt?"
+  }
+ ],
+ "rr-44": [
+  {
+   "answer": "No",
+   "q": "Are ability costs paid when they are added to the queue?"
+  }
+ ],
+ "rr-47": [
+  {
+   "answer": "No",
+   "q": "A player starts to resolve Darth Vader (crew), measures range to several ships, then chooses none of them. Do they still have to spend the Force charge?"
+  }
+ ],
+ "rr-52": [
+  {
+   "answer": "Yes",
+   "q": "An Ion Cannon attack hits a TIE/ln fighter with 3 uncanceled results, and Iden Versio prevents the 1 damage. Does the TIE still gain ion tokens from the remaining results?"
+  }
+ ],
+ "rr-55": [
+  {
+   "answer": "Yes",
+   "q": "A ship rolls a focus result for Cloaking Device and chooses to decloak, but the decloak fails. Does it keep its cloak token?"
+  }
+ ],
+ "rr-64": [
+  {
+   "answer": "No",
+   "q": "Does Listening Device trigger at the initiative of the ship with Informant?"
+  }
+ ],
+ "rr-66": [
+  {
+   "answer": "Yes",
+   "q": "A Plasma Torpedoes attack hits a ship with 1 shield. Does the defender lose that shield before the attack’s damage is dealt?"
+  }
+ ],
+ "rr-67": [
+  {
+   "answer": "No",
+   "q": "Amilyn Holdo (crew) transfers a lock token to the same ship that acquired the lock. Does that ship now have a lock on itself?"
+  }
+ ],
+ "rr-69": [
+  {
+   "answer": "Yes",
+   "q": "A ship reveals its dial, then uses Seasoned Navigator to set the dial to a different maneuver. Does the new maneuver count as its revealed maneuver?"
+  }
+ ],
+ "rr-74": [
+  {
+   "answer": "Yes",
+   "q": "A ship with Kanan Jarrus (crew) uses Inertial Dampeners. Can Kanan remove the stress token the ship gains from Inertial Dampeners?"
+  }
  ]
 }
