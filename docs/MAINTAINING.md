@@ -355,7 +355,8 @@ and at Porkbun a `CNAME` record `playtest` → `danielrnavarro831.github.io`.
 ## Judge Quiz
 
 `#/quiz` asks 10 random **Yes / No** questions. Each one is an official ruling (Rules Reference FAQ or
-XWA rules-team forum answer) whose official answer starts with "Yes" or "No", used word for word;
+XWA rules-team forum answer) whose official answer starts with "Yes" or "No", used word for word, or one of the approved questions in
+`data/quiz-questions.json` (an answer, plus a shorter question when the original is too long);
 after each answer the official answer and citation are shown. Outdated rulings and questions that
 ask two things at once are left out. Nothing is stored and nothing is typed.
 To keep a confusing ruling out of the quiz (it stays on the site as written), add its id to

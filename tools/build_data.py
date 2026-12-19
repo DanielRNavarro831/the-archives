@@ -899,6 +899,15 @@ def main():
             else:
                 print(f"WARNING: pilot-captions.json names unknown card {cid}")
 
+    # approved Judge Quiz questions (data/quiz-questions.json): an answer, and sometimes a shorter question
+    for rid, qs in json.loads((ROOT / "data" / "quiz-questions.json").read_text(encoding="utf-8")).items():
+        if rid.startswith("_"):
+            continue
+        if rid not in by_rid or any(x.get("answer") not in ("Yes", "No") for x in qs):
+            print(f"WARNING: quiz-questions.json: unknown ruling or answer that isn't Yes/No: {rid}")
+            continue
+        by_rid[rid]["quiz"] = qs
+
     # nicknames players search for (e.g. RAC): added after all ruling links are made, so they only affect search
     for cid, names in cur.get("nicknames", {}).items():
         if cid.startswith("_"):

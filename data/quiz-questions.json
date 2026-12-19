@@ -1,0 +1,156 @@
+{
+ "_readme": "Judge Quiz questions for rulings whose official answer doesn't start with Yes or No, or whose question is too long. ruling id -> list of {answer, q}. 'q' is a shortened question for the quiz only; leave it out to use the ruling's own question. The official answer always shows in full. Only add questions about gameplay (what a judge is called over for), not list building, and only once approved.",
+ "rr-60": [
+  {
+   "answer": "Yes"
+  }
+ ],
+ "forum-32": [
+  {
+   "answer": "No"
+  }
+ ],
+ "forum-65": [
+  {
+   "answer": "Yes"
+  }
+ ],
+ "forum-94": [
+  {
+   "answer": "No"
+  }
+ ],
+ "forum-93": [
+  {
+   "answer": "No"
+  }
+ ],
+ "forum-109": [
+  {
+   "answer": "Yes"
+  }
+ ],
+ "forum-108": [
+  {
+   "answer": "Yes",
+   "q": "Can defender Vader use Palpatine crew’s force on defense dice?"
+  }
+ ],
+ "forum-37": [
+  {
+   "answer": "Yes",
+   "q": "Can a Vulture with open Grappling Struts be tractored away from an asteroid or debris cloud even if the maneuver template would overlap the obstacle while boosting or barrel-rolling?"
+  }
+ ],
+ "forum-24": [
+  {
+   "answer": "No"
+  }
+ ],
+ "rr-59": [
+  {
+   "answer": "Yes",
+   "q": "Airen Cracken [Z-95 Headhunter]’s pilot ability allows another friendly ship to “perform an action, treating it as red.” Can that ship choose to perform a red action, treating it as red?"
+  },
+  {
+   "answer": "No",
+   "q": "Airen Cracken [Z-95 Headhunter]’s pilot ability allows another friendly ship to “perform an action, treating it as red.” Can that ship choose to perform a purple action, treating it as red?"
+  }
+ ],
+ "rr-61": [
+  {
+   "answer": "Yes",
+   "q": "Can a TIE Advanced x1 that rolled 1 additional die from Advanced Targeting Computer spend the lock later in the attack?"
+  }
+ ],
+ "rr-78": [
+  {
+   "answer": "No",
+   "q": "Is Han Solo [Rebel, Modified YT-1300]'s ability a reroll?"
+  }
+ ],
+ "forum-106": [
+  {
+   "answer": "Yes",
+   "q": "If Torkil sends Corran to initiative 0, would Corran be allowed to engage normally at initiative 0, and then perform his bonus attack?"
+  }
+ ],
+ "forum-104": [
+  {
+   "answer": "Yes",
+   "q": "Sai coordinates Vermeil, who has Thrawn. Vermeil jams, then uses Thrawn to coordinate Sai, who takes a focus. Can Sai then jam through Sai's own ability?"
+  }
+ ],
+ "forum-101": [
+  {
+   "answer": "Yes",
+   "q": "If Holo passes an enemy lock to a ship that is cloaked with Sensor Scramblers, does the lock transfer and then break?"
+  }
+ ],
+ "forum-96": [
+  {
+   "answer": "Yes",
+   "q": "Can a TIE Defender reveal a 2 Koiogran Turn, resolve Interloper Turn, then use Precision Ion Engines to change it into a Segnor's Loop?"
+  }
+ ],
+ "forum-92": [
+  {
+   "answer": "No",
+   "q": "With Aurra's pilot ability, can you transfer a token to one ship, then back to the original ship?"
+  }
+ ],
+ "forum-68": [
+  {
+   "answer": "No",
+   "q": "A ship gains strain from Overtuned Modulators during the End Phase, and Savage Opress gives it a focus token. Does it keep that focus token after the End Phase?"
+  }
+ ],
+ "forum-95": [
+  {
+   "answer": "Yes",
+   "q": "When a commando deploys, if it is placed under an enemy ship, does that ship gain a strain?"
+  }
+ ],
+ "forum-71": [
+  {
+   "answer": "Yes",
+   "q": "Iden’s ability (interceptor) says cancel a hit or crit. If there is a hit and a crit coming in, can Iden choose to cancel the crit?"
+  }
+ ],
+ "forum-52": [
+  {
+   "answer": "Yes",
+   "q": "The Resistance Y-wing already has a red lock action. If it equips Targeting Computer, can it use that lock action to trigger Intuitive Interface?"
+  }
+ ],
+ "forum-44": [
+  {
+   "answer": "Yes",
+   "q": "If Ahsoka's ability is used on Dash Rendar and he remains at range 0 of a gas cloud, can he still take a lock action during his Perform Action step?"
+  }
+ ],
+ "forum-41": [
+  {
+   "answer": "Yes",
+   "q": "If a Vulture/Hyena leaves a rock/debris with a 2 straight and lands on another rock/debris, does it ignore the effects of overlapping since its struts are open at the time of overlap?"
+  }
+ ],
+ "forum-31": [
+  {
+   "answer": "No",
+   "q": "Can you spend a focus result with Targeting Matrix while performing a primary attack at range 0?"
+  }
+ ],
+ "discord-1": [
+  {
+   "answer": "No",
+   "q": "When I perform an attack with Seyn Marana, can I spend a focus result via Targeting Matrix to give a strain, then spend a crit for Seyn's ability?"
+  }
+ ],
+ "discord-4": [
+  {
+   "answer": "Yes",
+   "q": "If I have more than one bonus attack to perform, can I decide the order I perform them in?"
+  }
+ ]
+}

@@ -8,7 +8,7 @@
  "_ruleRulingsHide": "ruleRulingsHide: rule id -> ruling ids left out of that rule page's automatic 'Related rulings' list (they still show on their cards' pages).",
  "ruleRulingsHide": {"measuring-range": ["rr-33"]},
  "_quizCards": "quizCards: ruling id -> card ids the Judge Quiz shows with that question, for cards the question names by a nickname or short name (e.g. BLT for Burst Laser Turret). Cards named in full are found automatically.",
- "quizCards": {
+ "quizCards": {"forum-32":["lando-calrissian-modified-yt-1300-light-freighter"],"forum-41":["grappling-struts-configuration","landing-struts-configuration"],"forum-71":["iden-versio-tie-in-interceptor-boy"],"forum-93":["synchronized-console-modification","weapons-systems-officer-gunner"],"forum-94":["dfs-311-vulture-class-droid-fighter","dbs-32c-hyena-class-droid-bomber"],"forum-95":["clan-wren-commandos"],"forum-106":["torkil-mux-hwk-290-light-freighter","corran-horn-e-wing"],
   "forum-48": ["burst-laser-turret-turret"],
   "forum-57": ["tycho-celchu-rz-1-a-wing"],
   "forum-59": ["grappling-struts-configuration", "landing-struts-configuration", "seismic-charges-payload"],

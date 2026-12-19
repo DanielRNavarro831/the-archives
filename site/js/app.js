@@ -958,29 +958,35 @@
   }
 
   // ---------- Judge Quiz (staging only unless meta.quizLive) ----------
-  // 10 random Yes/No questions taken word-for-word from official rulings whose official
-  // answer starts with "Yes" or "No". Nothing is stored; no names; no typed answers.
+  // 10 random Yes/No questions from official rulings: ones whose official answer starts with "Yes"
+  // or "No" (used word for word), plus the approved ones in data/quiz-questions.json (r.quiz).
+  // Nothing is stored; no names; no typed answers.
   const QUIZ_ON = STAGING || !!DB.meta.quizLive;
   const QUIZ_LEN = 10;
   let quiz = null;          // { qs: [...], i, score, answered }
 
   function quizPool() {
-    return DB.rulings.filter((r) => {
+    return DB.rulings.filter((r) => !r.playtest && !r.epic && !(DB.meta.quizSkip || []).includes(r.id) && !outdated(r)).flatMap((r) => {
+      if (r.quiz) return r.quiz.map((x) => ({ r, q: x.q || r.q, answer: x.answer }));
       const a = (r.a[0] || "").trim();
-      return !r.playtest && !r.epic && !(DB.meta.quizSkip || []).includes(r.id) && /^(Yes|No)\b/i.test(a) && !outdated(r) && (r.q.match(/\?/g) || []).length === 1 && r.q.length <= 420;
-    }).map((r) => ({ r, answer: /^yes/i.test(r.a[0].trim()) ? "Yes" : "No" }));
+      const fits = /^(Yes|No)\b/i.test(a) && (r.q.match(/\?/g) || []).length === 1 && r.q.length <= 420;
+      return fits ? [{ r, q: r.q, answer: /^yes/i.test(a) ? "Yes" : "No" }] : [];
+    });
   }
 
   function newQuiz() {
     const pool = quizPool();
     for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
-    quiz = { qs: pool.slice(0, QUIZ_LEN), i: 0, score: 0, answered: null, poolSize: pool.length };
+    // two questions from the same ruling never share a quiz: the first one's answer gives the second away
+    const seen = new Set();
+    const qs = pool.filter((x) => !seen.has(x.r.id) && seen.add(x.r.id));
+    quiz = { qs: qs.slice(0, QUIZ_LEN), i: 0, score: 0, answered: null, poolSize: pool.length };
   }
 
   /** Cards named in the question itself (not ones that only appear in the answer, which could be a hint). */
-  function quizCards(r) {
+  function quizCards({ r, q: question }) {
     const unquote = (s) => norm(s).replace(/[“”"']/g, "").replace(/\s+/g, " ").trim();
-    const q = unquote(plainIcons(r.q));
+    const q = unquote(plainIcons(question));
     const named = r.cards.filter((id) => CARDS[id] && q.includes(unquote(bareName(CARDS[id].name))));
     // forum questions often picture the card instead of naming it
     const pictured = (r.questionCards || []).filter((id) => CARDS[id]);
@@ -1004,11 +1010,11 @@
   }
 
   function quizQuestionHtml() {
-    const { r } = quiz.qs[quiz.i];
+    const { r, q } = quiz.qs[quiz.i];
     const forum = r.source === "forum";
     // no card links in the question: the card panels below show what's printed on the cards instead
-    const qText = forum ? r.q.split("\n").map((p) => `<p>${fmt(p)}</p>`).join("") : `<p>${fmt(r.q)}</p>`;
-    const qCards = quizCards(r);
+    const qText = forum ? q.split("\n").map((p) => `<p>${fmt(p)}</p>`).join("") : `<p>${fmt(q)}</p>`;
+    const qCards = quizCards(quiz.qs[quiz.i]);
     const done = quiz.answered;
     const right = done && done === quiz.qs[quiz.i].answer;
     return `
@@ -1044,7 +1050,7 @@
         <p class="quiz-score"><span>${s}</span> / ${n}</p>
         <p class="quiz-verdict">${esc(verdict)}</p>
         <div class="quiz-review">${quiz.qs.map((q) => `<p class="${q.got === q.answer ? "ok" : "bad"}">${q.got === q.answer ? "✓" : "✗"}
-            <a href="#/ruling/${esc(q.r.id)}">${esc(plainIcons(q.r.q).slice(0, 110))}${q.r.q.length > 110 ? "…" : ""}</a>
+            <a href="#/ruling/${esc(q.r.id)}">${esc(plainIcons(q.q).slice(0, 110))}${q.q.length > 110 ? "…" : ""}</a>
             <span class="muted">(official: ${q.answer})</span></p>`).join("")}</div>
         <button type="button" class="quiz-next" data-quiz-restart>Try another 10</button>
       </article>`;
@@ -1076,8 +1082,8 @@
     newQuiz();
     return `
       <div class="page-head"><div><h1>Judge Quiz</h1>
-        <p class="muted">Ten random rules questions, answered Yes or No. Every question and answer is taken word for word
-        from an official ruling (the Rules Reference FAQ or the XWA rules team), and after each one you'll see the official answer
+        <p class="muted">Ten random rules questions, answered Yes or No. Every question comes from an official ruling
+        (the Rules Reference FAQ or the XWA rules team); some are shortened. After each one you'll see the official answer, word for word,
         and where it comes from. Nothing is saved and nothing about you is collected.</p></div></div>
       <div id="quiz-box"></div>`;
   }
