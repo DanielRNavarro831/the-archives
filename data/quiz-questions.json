@@ -216,5 +216,53 @@
    "answer": "Yes",
    "q": "Both players have devices detonating at the same time. Does the first player resolve all of their devices before the second player resolves any?"
   }
+ ],
+ "rr-20": [
+  {
+   "answer": "No",
+   "q": "A ship overlaps an Electro-Chaff Cloud launched by an enemy’s Electro-Chaff Missiles. Does the player who launched the cloud choose which green token or lock the jam token removes?"
+  }
+ ],
+ "rr-22": [
+  {
+   "answer": "Yes",
+   "q": "The defender rolled only 1 defense die. Can the attacker use Saturation Salvo to make the defender reroll it?"
+  }
+ ],
+ "rr-26": [
+  {
+   "answer": "No",
+   "q": "One effect says to treat a ship’s action as purple, and another says to treat the same action as red. Is the action treated as red?"
+  }
+ ],
+ "rr-27": [
+  {
+   "answer": "Yes",
+   "q": "Lando Calrissian (Rebel crew) has an action on his card, but the card doesn’t say what color it is. Is it a white action?"
+  }
+ ],
+ "rr-34": [
+  {
+   "answer": "Yes",
+   "q": "A Quadrijet Transfer Spacetug performs its Spacetug Tractor Array action, but there is no ship in its front arc at range 1. Does the action fail?"
+  }
+ ],
+ "rr-37": [
+  {
+   "answer": "Yes",
+   "q": "Listening Device flips a ship’s dial faceup during the System Phase. Can that ship still use abilities that trigger after it reveals its dial when it activates?"
+  }
+ ],
+ "rr-39": [
+  {
+   "answer": "No",
+   "q": "An attacker wants to use Predator to reroll an attack die during the Modify Attack Dice step. Does Predator go into the ability queue?"
+  }
+ ],
+ "rr-43": [
+  {
+   "answer": "No",
+   "q": "Snap Shot is in the ability queue, but before it resolves, the enemy ship moves out of its arc. Can the Snap Shot attack still be performed?"
+  }
  ]
 }

@@ -630,7 +630,7 @@ CONTENTS
       Q: When a ship is destroyed by a game effect triggered with “before engaging,” does it still engage?
       A: Yes, because the game has already reached that initiative step, it is not removed until after all ships of that initiative have engaged, per simultaneous fire.
 
-13.42  RULING [Rules Reference v1.4.6, p. 36, FAQ › Engagement Phase and Attacking]
+13.42  RULING [Rules Reference v1.4.6, p. 36, FAQ › Engagement Phase and Attacking]  Cards: Predator
       Q: When specifically during an attack do effects that apply "while you perform an attack" or "while you defend" apply?
       A: Abilities are applied at the step in the attack at which they take effect. For example, in the case of Predator, as this is a dice modification, it is applied at Step 2b: Modify Attack Dice. Note, however, that effects resolved during
          Step 2b: Modify Attack Dice and 3b: Modify Defense Dice do not use the ability queue, as they are resolved in the order described in that section of the rules reference.
