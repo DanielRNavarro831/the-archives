@@ -384,5 +384,59 @@
    "answer": "No",
    "q": "During Setup, is a Fireball dealt its Explosion with Wings damage card before the damage deck is shuffled?"
   }
+ ],
+ "rr-96": [
+  {
+   "answer": "No",
+   "q": "During Setup, Explosion with Wings deals a Fireball its damage card while a friendly ship with Chewbacca (Resistance crew) is at range 0-3. Does Chewbacca recover 1 charge?"
+  }
+ ],
+ "rr-99": [
+  {
+   "answer": "Yes",
+   "q": "A ship with Automated Target Priority attacks with Concussion Missiles. In its front arc are an enemy at range 2 that it hasn’t locked, and an enemy at range 3 that it has locked. Can it choose the ship at range 3 as the defender?"
+  }
+ ],
+ "rr-100": [
+  {
+   "answer": "No",
+   "q": "An enemy ship executes a maneuver and ends in the bullseye arcs of two friendly ships. Can Kalani trigger once for each of those friendly ships?"
+  }
+ ],
+ "rr-102": [
+  {
+   "answer": "No",
+   "q": "Admiral Sloane causes an attacker to gain 2 stress tokens. If the attacker has an ability that triggers after it gains a stress token, does that ability trigger twice?"
+  }
+ ],
+ "rr-104": [
+  {
+   "answer": "Yes",
+   "q": "“Deathrain” uses Thermal Detonators to drop two Thermal Detonators in the same System Phase. Does “Deathrain”’s pilot ability trigger after each one?"
+  }
+ ],
+ "forum-111": [
+  {
+   "answer": "Yes",
+   "q": "A player uses R2-D2 (Republic astromech) to remove a device that has a fuse marker on it. Is the device itself removed?"
+  }
+ ],
+ "forum-85": [
+  {
+   "answer": "Yes",
+   "q": "A ship with Chiss Engineering and Computer-Assisted Handling fully executes a speed 3 maneuver. Can it boost first, then use Chiss Engineering to lock a ship that only came into range because of the boost?"
+  }
+ ],
+ "forum-77": [
+  {
+   "answer": "Yes",
+   "q": "Durge (Separatist Rogue-class) has 1 hull left and suffers 3 damage from something other than an attack. Does Durge’s ability resolve before the remaining damage cards are dealt?"
+  }
+ ],
+ "forum-69": [
+  {
+   "answer": "No",
+   "q": "A ship with two faceup Hull Breach cards would suffer 1 hit damage. Does it suffer 2 crit damage instead?"
+  }
  ]
 }

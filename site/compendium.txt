@@ -682,7 +682,7 @@ CONTENTS
 15.2  • While measuring range for abilities that do not specify the attack range, the range between the attacker and defender is measured from the closest point of the attacker to the closest point of the defender, ignoring the attack arc.
 15.3  • While attacking a ship at range 0, the attack range is always 0.
 
-15.4  RULING [Rules Reference v1.4.6, p. 40, FAQ › Specific Card Questions]  Cards: Automated Target Priority
+15.4  RULING [Rules Reference v1.4.6, p. 40, FAQ › Specific Card Questions]  Cards: Automated Target Priority, Concussion Missiles
       Q: What does "closest valid attack range" as mentioned on Automated Target Priority mean exactly?
       A: The "closest valid attack range" is the closest attack range for a given attack that has one or more potential valid defenders. A valid defender is a ship at the proper attack range in arc that meets the requirements for the chosen attack (such as Attack [[Lock]]).
          For example, consider a TIE/sf fighter equipped with Concussion Missiles that has one enemy ship outside its [Front Arc] at range 0, one enemy ship outside its [Front Arc] at range 1, two enemy ships in its [Front Arc] at range 2, and one enemy ship in its [Front Arc] at range 3 (on which it has a lock). Its [Turret Arc] is in its [Front Arc].
