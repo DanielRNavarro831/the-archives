@@ -438,5 +438,53 @@
    "answer": "No",
    "q": "A ship with two faceup Hull Breach cards would suffer 1 hit damage. Does it suffer 2 crit damage instead?"
   }
+ ],
+ "forum-60": [
+  {
+   "answer": "Yes",
+   "q": "An enemy ship is at range 1 of Carnor Jax, but the part of it inside Carnor’s front arc is at range 2. Can Carnor use his pilot ability on that ship?"
+  }
+ ],
+ "forum-56": [
+  {
+   "answer": "No",
+   "q": "A Vulture droid with Grappling Struts open is on an asteroid when Seismic Charges remove that asteroid. Next round, with no other obstacle at range 0, it reveals a left turn. Does it skip its Execute Maneuver step?"
+  }
+ ],
+ "forum-39": [
+  {
+   "answer": "No",
+   "q": "A ship performs a Snap Shot attack and rolls a focus result. Can it spend that result with Targeting Matrix?"
+  }
+ ],
+ "forum-36": [
+  {
+   "answer": "Yes",
+   "q": "An ionized ship’s player forgot to assign it a dial. After it finishes its maneuver this round, is the ship still ionized?"
+  }
+ ],
+ "forum-30": [
+  {
+   "answer": "Yes",
+   "q": "After partially executing a maneuver, a ship uses Coaxium Hyperfuel and suffers 1 crit damage to perform a SLAM action. The damage card is Damaged Sensor Array. Can it still perform that SLAM?"
+  }
+ ],
+ "forum-28": [
+  {
+   "answer": "No",
+   "q": "A ship spends a charge on Strut-Lock Override, then executes a maneuver that ends with its base overlapping an asteroid. Does it ignore the effects of overlapping that asteroid?"
+  }
+ ],
+ "forum-17": [
+  {
+   "answer": "Yes",
+   "q": "A bomb detonating at the end of the Activation Phase destroys a ship, which uses Parting Gift to drop a bomb of its own. Does the new bomb wait until the next round to detonate?"
+  }
+ ],
+ "discord-3": [
+  {
+   "answer": "No",
+   "q": "Colonel Jendon uses his pilot ability, then coordinates a friendly ship. Can he use ST-321 to lock an enemy ship that is beyond range 3 of the coordinated ship?"
+  }
  ]
 }
