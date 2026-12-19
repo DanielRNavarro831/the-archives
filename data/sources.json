@@ -4,7 +4,7 @@
  "hideEpic": true,
  "epicToggle": "staging",
  "quizLive": true,
- "leaderboardUrl": "",
+ "leaderboardUrl": "https://script.google.com/macros/s/AKfycbyKa8BW9-ZE5W9svAlrATxpfKa_Jt0ttVp_2kKlMGMprrqs6EOmlO_QrsO4XH586uWW/exec",
  "quizSkip": ["rr-6"],
  "_ruleRulingsHide": "ruleRulingsHide: rule id -> ruling ids left out of that rule page's automatic 'Related rulings' list (they still show on their cards' pages).",
  "ruleRulingsHide": {"measuring-range": ["rr-33"]},
