@@ -136,6 +136,8 @@ After changing either, run `python tools/build_data.py`.
   `tools/build_icons.py`). Check them again if you replace the font.
 - Resistance uses the font's outlined starbird (`rebel-outline`). Hyperdrive and Mission Point
   have no icon in the font and fall back to text labels.
+- **Background picture:** `site/img/archives-bg.webp`. Its brightness is set by `--bg-dim` and
+  `--main-dim` under `.bg-archives` in `site/css/style.css` (higher is dimmer).
 - **Heading font:** one line in `site/css/style.css` (`--font-head`) controls it. The chosen
   heading font is Bank Gothic. Bank Gothic, Eurostile, Kimberley and Star Jedi are commercial or
   differently licensed fonts: check that you have a **web** license before publishing them.

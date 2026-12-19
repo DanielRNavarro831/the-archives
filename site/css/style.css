@@ -512,7 +512,7 @@ h1 .epic-tag, h2 .epic-tag { font-size: .62rem; }
 .qc-body { padding: 10px 14px 12px; }
 .qc-body .cardtext { background: var(--panel); }
 
-/* Experiment (staging only): the archive stacks as the site background. --bg-dim sets how much of the
+/* The archive stacks as the site background (remove the class on <html> to turn it off). --bg-dim sets how much of the
    theme color covers the picture; main gets a denser backing so text outside the panels stays readable. */
 .bg-archives { --bg-dim: 45%; --main-dim: 86%; }
 .bg-archives[data-theme="light"] { --bg-dim: 55%; --main-dim: 90%; }
