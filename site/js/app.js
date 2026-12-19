@@ -961,7 +961,7 @@
   // 10 random Yes/No questions from official rulings: ones whose official answer starts with "Yes"
   // or "No" (used word for word), plus the approved ones in data/quiz-questions.json (r.quiz).
   // Nothing is stored; no names; no typed answers.
-  const QUIZ_ON = STAGING || !!DB.meta.quizLive;
+  const QUIZ_ON = !PLAYTEST && (STAGING || !!DB.meta.quizLive);   // never on the playtest site
   const QUIZ_LEN = 10;
   let quiz = null;          // { qs: [...], i, score, answered }
 

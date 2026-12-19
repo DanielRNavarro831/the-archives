@@ -363,7 +363,7 @@ To keep a confusing ruling out of the quiz (it stays on the site as written), ad
 `quizSkip` in `data/sources.json`, e.g. `"quizSkip": ["forum-32"]`, then rebuild.
 
 It is **live** (`"quizLive": true` in `data/sources.json`). To hide it on the live site, set
-`quizLive` to `false`, run `python tools/build_data.py`, then publish (it always shows on staging). To remove it entirely, delete the
+`quizLive` to `false`, run `python tools/build_data.py`, then publish (it always shows on staging, and never on playtest). To remove it entirely, delete the
 "Judge Quiz" block from `site/js/app.js` and the quiz styles from `site/css/style.css`.
 
 ## Unprinted cards
