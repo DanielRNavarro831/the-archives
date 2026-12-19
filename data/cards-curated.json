@@ -65,6 +65,10 @@
   "zero-condition": "Empty placeholder in the YASB data: no text, and no card assigns it",
   "b6-blade-wing-prototype-title": "Blank duplicate of the B6 Blade Wing Prototype Command upgrade (YASB lists an old 0-point Title version with no text)"
  },
+ "nicknames": {
+  "_comment": "Common nicknames players search for. They only affect search, not which rulings link to a card. card id -> nicknames.",
+  "rear-admiral-chiraneau-vt-49-decimator": ["RAC"]
+ },
  "mergeDevices": {
   "_comment": "Device and obstacle cards from YASB (bombs, mines, placed obstacles) folded into the upgrade that drops them: the device's rules show on that upgrade's page, its rulings move there, and its old address redirects. device id -> upgrade id.",
   "blazer-bomb": "blazer-bomb-payload",

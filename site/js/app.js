@@ -852,7 +852,7 @@
         if (!inHead && !inBody) return null;
         score += inHead ? 10 : 1;
       }
-      if (it.head === nq) score += 100;
+      if (it.head === nq || (it.alt || []).includes(nq)) score += 100;
       else if (it.head.startsWith(nq)) score += 40;
       else if (it.head.includes(nq)) score += 15;
       if (it.kind === "card") score += 5;

@@ -899,6 +899,15 @@ def main():
             else:
                 print(f"WARNING: pilot-captions.json names unknown card {cid}")
 
+    # nicknames players search for (e.g. RAC): added after all ruling links are made, so they only affect search
+    for cid, names in cur.get("nicknames", {}).items():
+        if cid.startswith("_"):
+            continue
+        if cid not in cards:
+            print(f"  WARNING nicknames: no card {cid}")
+            continue
+        cards[cid]["aliases"] = cards[cid].get("aliases", []) + names
+
     # banned cards (data/banned-cards.json): per card, a list of {format, where, note, since, stagingTest}
     ban_path = ROOT / "data" / "banned-cards.json"
     bans = json.loads(ban_path.read_text(encoding="utf-8")).get("cards", {}) if ban_path.exists() else {}
