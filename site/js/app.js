@@ -1112,7 +1112,7 @@
         ? "Curious. The gravity here suggests something should be in this spot… but the Archives show nothing. Perhaps someone erased it."
         : `Nothing in the Archives matches <b>${esc(q || "that")}</b>.`}</p>
       <p class="muted">Try a shorter search, check the spelling, or browse the <a href="#/cards">cards</a>, <a href="#/rules">rules</a>, or <a href="#/faq">FAQ</a>.</p>
-      ${DB.meta.reportForm ? `<p class="muted">Think something is missing? ${reportLink(`Missing from the Archives: search for "${q || ""}"`, null, "Report a Problem or Ruling")}</p>` : ""}
+      ${DB.meta.reportForm ? `<p class="muted">Think the archives are incomplete? ${reportLink(`Missing from the Archives: search for "${q || ""}"`, null, "Report a Problem or Ruling")}</p>` : ""}
     </section>`;
   }
 
