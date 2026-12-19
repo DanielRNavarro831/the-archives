@@ -833,7 +833,7 @@ def main():
     for c in cards.values():
         c.pop("_plain", None)
 
-    # 5. full card catalogue + text from YASB (if data/yasb/yasb-cards.json exists)
+    # 5. full card catalog + text from YASB (if data/yasb/yasb-cards.json exists)
     pdf_card_count = len(cards)
     cards, yasb_info = yasb_cards.merge(cards, rulings, errata, cur)
     # a "Ship ability should read: \"Adaptive Ailerons: ...\"" erratum also applies to the ship ability card itself
@@ -846,7 +846,7 @@ def main():
                 e["cards"].append(cid)
                 cards[cid]["errata"].append(e["id"])
     # card ids in rulingCards / rulingCardsRemove can also be YASB-only cards (e.g. an upgrade no PDF
-    # names): apply those now that the full catalogue is in
+    # names): apply those now that the full catalog is in
     by_rid = {r["id"]: r for r in rulings}
     for rid, extra in cur.get("rulingCards", {}).items():
         r = by_rid.get(rid)

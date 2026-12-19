@@ -1,5 +1,5 @@
 """
-Adds the full card catalogue from YASB (data/yasb/yasb-cards.json, made by
+Adds the full card catalog from YASB (data/yasb/yasb-cards.json, made by
 tools/import_yasb.js) to the cards found in the rules PDFs.
 
 Every YASB pilot, upgrade, ship ability, condition and damage card becomes a card.

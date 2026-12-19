@@ -44,7 +44,7 @@ stats on the site is usually one of these.
 ### Pilot captions
 
 The line printed under a named pilot's name ("Red Five") isn't in YASB, so it comes from xwing-data2
-(MIT licence) into `data/pilot-captions.json`:
+(MIT license) into `data/pilot-captions.json`:
 
 ```
 git clone --depth 1 https://github.com/guidokessels/xwing-data2.git <somewhere>
@@ -111,8 +111,8 @@ After any change, run `python tools/build_data.py` again.
 
 ## Changing the look
 
-Colours and fonts are CSS variables at the top of `site/css/style.css`
-(`--accent` is the amber highlight colour). The light theme overrides are just below.
+Colors and fonts are CSS variables at the top of `site/css/style.css`
+(`--accent` is the amber highlight color). The light theme overrides are just below.
 
 ## Site settings (`data/sources.json`)
 

@@ -1,6 +1,6 @@
 /* ==========================================================================
    The Archives — styles
-   Colours are defined once here as variables; change them to re-theme.
+   Colors are defined once here as variables; change them to re-theme.
    ========================================================================== */
 :root {
   --bg: #0a0f1c;
@@ -302,8 +302,8 @@ mark { background: color-mix(in srgb, var(--accent) 35%, transparent); color: in
 /* icons drawn with the icon font */
 .xg {
   font-family: "XWingIcons"; font-style: normal; font-weight: normal; line-height: 1;
-  /* The icon font draws its glyphs low: their visual centre is ~0.26em above the baseline,
-     while running text's centre is ~0.34em. This offset lines the icon's middle up with the text's. */
+  /* The icon font draws its glyphs low: their visual center is ~0.26em above the baseline,
+     while running text's center is ~0.34em. This offset lines the icon's middle up with the text's. */
   font-size: 1.15em; vertical-align: 0.03em; margin: 0 .06em; speak: never;
 }
 .xg.action { color: var(--action); }

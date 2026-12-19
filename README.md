@@ -23,7 +23,7 @@ The site is plain HTML, CSS and JavaScript. Nothing needs to be installed to vie
 | --- | --- |
 | `site/` | **The website.** This whole folder is what gets published. |
 | `site/index.html` | The page skeleton (header, footer). |
-| `site/css/style.css` | All colours, fonts and layout. Colours are at the top. |
+| `site/css/style.css` | All colors, fonts and layout. Colors are at the top. |
 | `site/js/app.js` | The site logic: search, card pages, rules, FAQ, errata. |
 | `site/data/archives.js` | The database. **Generated, don't edit by hand.** |
 | `pdfs/` | The official PDFs, used only by the build tools. **Not published.** |

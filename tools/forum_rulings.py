@@ -3,7 +3,7 @@ Turns data/forum/threads.json (made by tools/fetch_forum.py) into rulings and at
 them to cards. Used by build_data.py.
 
 Only replies from XWA rules team members (the "RULES" badge) count. Maui is the XWA
-rules lead: his answers are listed first and labelled as such.
+rules lead: his answers are listed first and labeled as such.
 Thread-by-thread fixes (skip a thread, add/remove a card) live in data/forum-curated.json.
 """
 import json

@@ -3,7 +3,7 @@
     git clone --depth 1 https://github.com/guidokessels/xwing-data2.git <somewhere>
     python tools/import_captions.py <somewhere>
 
-YASB has no captions, so they come from xwing-data2 (MIT licence, by Guido Kessels). This rewrites the
+YASB has no captions, so they come from xwing-data2 (MIT license, by Guido Kessels). This rewrites the
 "fromXwingData2" part of data/pilot-captions.json; captions added by hand go under "manual" and win.
 A pilot gets a caption only when exactly one caption fits it: same name, ship and faction, and, when
 there are several versions, the same ability text. Event reprints that xwing-data2 captions with the
@@ -66,7 +66,7 @@ def main(src):
 
     data = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     data["_readme"] = ("Pilot captions, shown under the pilot's name on its card page. 'fromXwingData2' is rewritten by "
-                       "tools/import_captions.py from xwing-data2 (MIT licence, Guido Kessels); add or correct captions by hand "
+                       "tools/import_captions.py from xwing-data2 (MIT license, Guido Kessels); add or correct captions by hand "
                        "under 'manual' (card id -> caption), which wins. Playtest pilots get theirs in data/playtest-private.json.")
     data["fromXwingData2"] = dict(sorted(found.items()))
     data.setdefault("manual", {})

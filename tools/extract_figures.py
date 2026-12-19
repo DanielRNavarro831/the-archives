@@ -196,7 +196,7 @@ def caption_for(r, captions):
         cx, cy = (cr[0] + cr[2]) / 2, (cr[1] + cr[3]) / 2
         if r[0] - 2 <= cx <= r[2] + 2 and r[1] - 2 <= cy <= r[3] + 2:
             inside.append((cy, cr[0], text))
-    # group into visual lines (centres within 3pt), then read each line left to right
+    # group into visual lines (centers within 3pt), then read each line left to right
     rows = []
     for cy, x, text in sorted(inside):
         if rows and abs(rows[-1][0] - cy) < 3:
@@ -239,7 +239,7 @@ def main():
                 continue
             if name in fixed_box:
                 r = tuple(fixed_box[name])
-            # a little breathing room around the picture, but never into a neighbouring text line
+            # a little breathing room around the picture, but never into a neighboring text line
             pad_top = pad_bottom = 0 if name in fixed_box else 4
             for t in page_lines:
                 if min(r[2], t[2]) - max(r[0], t[0]) <= 0:
