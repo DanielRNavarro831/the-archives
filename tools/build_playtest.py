@@ -212,6 +212,9 @@ def publish(staging_sha):
     (REPO_DIR / ".github" / "workflows").mkdir(parents=True)
     shutil.copy(ROOT / ".github" / "workflows" / "pages.yml", REPO_DIR / ".github" / "workflows" / "pages.yml")
     (REPO_DIR / "README.md").write_text(README, encoding="utf-8")
+    # commit with the same name and (private GitHub) email as this repository, not the computer-wide ones
+    for key in ("user.name", "user.email"):
+        git("config", key, git("config", key), cwd=REPO_DIR)
     git("add", "-A", cwd=REPO_DIR)
     if not git("status", "--porcelain", cwd=REPO_DIR):
         print("The playtest site is already up to date.")
