@@ -41,10 +41,11 @@ function doPost(e) {
       const n = Number(cache.get(slot) || 0);
       if (n >= MAX_PER_10_MIN) return reply({ ok: false, error: 'The leaderboard is busy. Please try again in a few minutes.' });
       cache.put(slot, String(n + 1), 900);
-      // plain-text format first, so a name starting with "=" is never run as a formula
+      // Sheets runs text that starts with "=" as a formula, whatever the cell's format. cleanName removes a
+      // leading "=" or "+", and the invisible first character keeps every name as plain text (top10 takes it off).
       const row = sheet.getRange(last + 1, 1, 1, 4);
       row.setNumberFormats([['yyyy-mm-dd hh:mm:ss', '@', '0', '@']]);
-      row.setValues([[new Date(), name, score, session]]);
+      row.setValues([[new Date(), '\u200b' + name, score, session]]);
       SpreadsheetApp.flush();
     }
     return reply({ ok: true, top: top10(sheet) });
@@ -58,7 +59,7 @@ function top10(sheet) {
   const last = sheet.getLastRow();
   if (last < 2) return [];
   return sheet.getRange(2, 1, last - 1, 3).getValues()
-    .map(function (r, i) { return { name: String(r[1]), score: Number(r[2]), row: i }; })
+    .map(function (r, i) { return { name: cleanName(r[1]), score: Number(r[2]), row: i }; })
     .filter(function (r) { return r.name && r.score > 0; })
     .sort(function (a, b) { return b.score - a.score || b.row - a.row; })
     .slice(0, 10)
@@ -67,7 +68,7 @@ function top10(sheet) {
 
 function cleanName(s) {
   return String(s == null ? '' : s).replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2060-\u206f\ufeff]/g, ' ')
-    .replace(/\s+/g, ' ').trim().slice(0, MAX_NAME).trim();
+    .replace(/\s+/g, ' ').replace(/^[\s=+]+/, '').trim().slice(0, MAX_NAME).trim();
 }
 
 function blocked(name) {

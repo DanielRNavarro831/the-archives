@@ -1108,7 +1108,7 @@
   let board = null, boardError = false;       // [{ name, score }], best first
 
   const cleanName = (s) => String(s || "").replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2060-\u206f\ufeff]/g, " ")
-    .replace(/\s+/g, " ").trim().slice(0, NAME_MAX).trim();
+    .replace(/\s+/g, " ").replace(/^[\s=+]+/, "").trim().slice(0, NAME_MAX).trim();
 
   async function boardCall(entry) {
     if (BOARD_LOCAL) {
