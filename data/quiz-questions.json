@@ -152,5 +152,69 @@
    "answer": "Yes",
    "q": "If I have more than one bonus attack to perform, can I decide the order I perform them in?"
   }
+ ],
+ "rr-5": [
+  {
+   "answer": "No",
+   "q": "At the end of Setup, a ship with Boba Fett (crew) can’t be placed at range 0 of an obstacle and beyond range 3 of any enemy ship. Does it stay in reserve?"
+  }
+ ],
+ "rr-8": [
+  {
+   "answer": "No",
+   "q": "An enemy ship with R3 Astromech has locks on two different ships. Captain Kagi’s ability transfers both locks to Kagi. Does the enemy ship keep both locks?"
+  }
+ ],
+ "rr-10": [
+  {
+   "answer": "Yes",
+   "q": "Ship A acquires a lock on Ship B. If one of Ship B’s effects refers to “your tokens,” does that include the lock?"
+  }
+ ],
+ "rr-11": [
+  {
+   "answer": "No",
+   "q": "A ship with Qi’ra (crew) performs an attack that is obstructed only by an obstacle it is locking. Does the defender roll 1 additional defense die for the obstruction?"
+  },
+  {
+   "answer": "Yes",
+   "q": "A ship with both Qi’ra (crew) and Trick Shot performs an attack that is obstructed only by an obstacle it is locking. Does it still roll Trick Shot’s additional attack die?"
+  }
+ ],
+ "rr-13": [
+  {
+   "answer": "No",
+   "q": "An enemy ship suffers the effect of a friendly Proximity Mine. Can Sabine Wren (crew) give that ship one of her tokens?"
+  }
+ ],
+ "rr-14": [
+  {
+   "answer": "No",
+   "q": "A ship overlaps a mine that has 1 fuse marker on it, and the marker is removed. The ship is still on top of the mine. Does the mine detonate now?"
+  }
+ ],
+ "rr-15": [
+  {
+   "answer": "Yes",
+   "q": "A ship uses Rigged Cargo Chute, and the loose cargo it drops overlaps another ship. Does that other ship suffer the effects of overlapping it?"
+  }
+ ],
+ "rr-17": [
+  {
+   "answer": "No",
+   "q": "A Proximity Mine is dropped so that two ships overlap it. Are both ships affected by it?"
+  }
+ ],
+ "rr-18": [
+  {
+   "answer": "Yes",
+   "q": "A set of Cluster Mines is dropped so that two ships overlap the same individual mine. Does the owner of the mines choose which ship that mine affects?"
+  }
+ ],
+ "rr-19": [
+  {
+   "answer": "Yes",
+   "q": "Both players have devices detonating at the same time. Does the first player resolve all of their devices before the second player resolves any?"
+  }
  ]
 }
