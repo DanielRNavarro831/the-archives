@@ -511,3 +511,12 @@ h1 .epic-tag, h2 .epic-tag { font-size: .62rem; }
 .quiz-cardpanel .stats { border-top: 1px solid var(--line); }
 .qc-body { padding: 10px 14px 12px; }
 .qc-body .cardtext { background: var(--panel); }
+
+/* Experiment (staging only): the archive stacks as the site background. --bg-dim sets how much of the
+   theme color covers the picture; main gets a denser backing so text outside the panels stays readable. */
+.bg-archives { --bg-dim: 45%; --main-dim: 86%; }
+.bg-archives[data-theme="light"] { --bg-dim: 55%; --main-dim: 90%; }
+.bg-archives body { background: var(--bg); }
+.bg-archives body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(color-mix(in srgb, var(--bg) var(--bg-dim), transparent) 0 0), url("../img/archives-bg.webp") center / cover; }
+.bg-archives main, .bg-archives footer { background: color-mix(in srgb, var(--bg) var(--main-dim), transparent); }

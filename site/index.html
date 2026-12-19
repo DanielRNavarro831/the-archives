@@ -15,6 +15,8 @@
   <script>
     // apply saved theme before paint
     try { var t = localStorage.getItem('archives-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    // Experiment: picture background, staging only for now (see .bg-archives in style.css)
+    if (/^staging\./.test(location.hostname)) document.documentElement.classList.add('bg-archives');
     // Staging and playtest copies: never let search engines list them
     if (/^(staging|playtest)\./.test(location.hostname)) {
       var m = document.createElement('meta'); m.name = 'robots'; m.content = 'noindex, nofollow';
