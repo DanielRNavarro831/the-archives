@@ -16,7 +16,7 @@
   --link: #8fc3ff;
   --q: #f3c98a;
   --hit: #e2574c;
-  --evade: #4fbf7a;
+  --energy: #ff6fb5; --evade: #4fbf7a;
   --action: #6fa8ff;
   --slot: #d0a56a;
   --shadow: 0 10px 30px rgba(0, 0, 0, .35);
@@ -39,7 +39,7 @@
   --link: #1f5fb8;
   --q: #8a4f10;
   --hit: #c23a30;
-  --evade: #23874a;
+  --energy: #c8246f; --evade: #23874a;
   --action: #2a63c4;
   --slot: #8a5a1c;
   --shadow: 0 8px 24px rgba(60, 40, 10, .10);
@@ -249,7 +249,7 @@ mark { background: color-mix(in srgb, var(--accent) 35%, transparent); color: in
 .stat.agi b { color: var(--evade); }
 .stat.hull b { color: #e8c547; }
 .stat.shd b { color: #6ec6ff; }
-.stat.chg b, .stat.nrg b { color: #f0b54a; }
+.stat.chg b { color: #f0b54a; } .stat.nrg b { color: var(--energy); }
 .stat.frc b { color: #c39bff; }
 .stat .xi { font-size: .5em; vertical-align: .35em; }
 .cardtext p { margin: 0 0 .55em; }
