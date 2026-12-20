@@ -490,16 +490,40 @@
     "blazer-bomb"
    ]
   },
+  "rr-p27-3.webp": {
+   "picture": "df626690b9875bed",
+   "rules": [
+    "asteroids"
+   ]
+  },
   "rr-p27-1.webp": {
    "picture": "4144b5d723b9ac91",
    "rules": [
     "debris-clouds"
    ]
   },
+  "rr-p27-5.webp": {
+   "picture": "d4bc869b1170d4d5",
+   "rules": [
+    "loose-cargo"
+   ]
+  },
+  "rr-p27-4.webp": {
+   "picture": "87dfee657dfe85c7",
+   "rules": [
+    "cargo-drift"
+   ]
+  },
   "rr-p27-2.webp": {
    "picture": "d664a42ab17a8f5c",
    "rules": [
     "gas-clouds"
+   ]
+  },
+  "rr-p27-6.webp": {
+   "picture": "b8cb9e64d0de75eb",
+   "rules": [
+    "spare-parts"
    ]
   },
   "rr-p28-1.webp": {
