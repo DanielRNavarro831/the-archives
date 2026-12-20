@@ -150,7 +150,8 @@ def place_figures(source, sections, anchors):
         return
     figures = json.loads(path.read_text(encoding="utf-8"))
     cur_path = ROOT / "data" / "figures-curated.json"
-    override = json.loads(cur_path.read_text(encoding="utf-8")).get("placeFigure", {}) if cur_path.exists() else {}
+    cur = json.loads(cur_path.read_text(encoding="utf-8")) if cur_path.exists() else {}
+    override, place_y = cur.get("placeFigure", {}), cur.get("placeY", {})
     anchors = sorted(anchors, key=lambda a: a[0])
     by_rule_id = {}
     for a in anchors:
@@ -169,10 +170,12 @@ def place_figures(source, sections, anchors):
                     "page": f["page"]}))
             continue
         col = 0 if f["fullWidth"] else f["col"]
-        key = (f["page"], col, (y0 + y1) / 2)
+        key = (f["page"], col, place_y.get(f["file"], (y0 + y1) / 2))
         # a heading printed inside the picture is the picture's own title
         inside = [a for a in anchors if a[0][0] == f["page"] and a[2] == -1
                   and (f["fullWidth"] or a[0][1] == col) and y0 - 2 <= a[0][2] <= y1]
+        if f["file"] in place_y:
+            inside = []
         before = inside[:1] or [a for a in anchors if a[0] <= key]
         if not before:
             continue

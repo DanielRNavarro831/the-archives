@@ -1,17 +1,45 @@
 {
  "_readme": "Where to put example pictures that the automatic placement gets wrong. placeFigure: figure file -> rule id (from the rule page link #/rule/<id>). The picture is added at the end of that rule. Figure files are in site/figures/ (named <doc>-p<page>-<n>.webp).",
- "_readme2": "Used by tools/extract_figures.py (re-run it after editing): dropFigure = picture files that aren't real figures (cover art, copyright footer); figureBox = file -> [x0, y0, x1, y1] crop in PDF points, for when the automatic crop catches stray text. dropLabel (used by build_data.py) = document id -> label texts printed inside a picture that shouldn't also appear as paragraphs.",
+ "_readme2": "Used by tools/extract_figures.py (re-run it after editing): dropFigure = picture files that aren't real figures (cover art, copyright footer); figureBox = file -> [x0, y0, x1, y1] crop in PDF points, for when the automatic crop catches stray text or misses a picture (give it the page's next free number). Body-size text is removed from pictures automatically; keepText = pictures where it belongs to the picture. caption = file -> caption, when side-by-side captions come out jumbled. placeY (used by build_data.py) = file -> height on the page that decides which paragraph the picture follows: keeps its place, and so the Compendium's paragraph numbers, after its crop changes. dropLabel (used by build_data.py) = document id -> label texts printed inside a picture that shouldn't also appear as paragraphs.",
  "dropLabel": {"ep": ["Red side", "Blue side"]},
  "dropFigure": ["ep-p1-1.webp", "ep-p1-2.webp", "ep-p8-1.webp"],
  "figureBox": {
   "ep-p2-1.webp": [477.5, 524.0, 580.5, 681.0],
-  "ep-p4-2.webp": [521.5, 602.0, 582.0, 664.0]
+  "ep-p4-2.webp": [521.5, 602.0, 582.0, 664.0],
+  "rr-p4-5.webp": [517, 541, 581, 618],
+  "rr-p10-1.webp": [228, 76, 309, 165],
+  "rr-p12-1.webp": [256, 703, 311, 758.5],
+  "rr-p13-2.webp": [532, 257, 582, 314],
+  "rr-p17-2.webp": [242, 258, 300, 330],
+  "rr-p20-1.webp": [454, 237.5, 575, 319],
+  "rr-p20-2.webp": [325, 397, 577, 509],
+  "rr-p27-1.webp": [42, 333, 297, 523],
+  "rr-p27-2.webp": [315, 283, 569, 475],
+  "rr-p28-2.webp": [172, 240, 292, 418],
+  "rr-p29-1.webp": [90, 80, 376, 281],
+  "rr-p42-1.webp": [338, 136, 543.5, 219],
+  "rr-p47-1.webp": [34, 475, 300, 632],
+  "rr-p47-2.webp": [34, 66, 307, 414],
+  "rr-p47-3.webp": [309, 41, 578, 197],
+  "rr-p47-4.webp": [309, 220, 578, 604],
+  "rr-p48-1.webp": [34, 60, 305, 357]
  },
+ "keepText": ["ep-p5-3.webp", "rr-p20-1.webp", "rr-p20-2.webp", "rr-p29-2.webp"],
+ "caption": {
+  "rr-p47-2.webp": "Fig. 2a: The Raider-class corvette is attempting to execute a [2 {bankright}] maneuver. Fig. 2b: The Raider-class corvette would overlap the CR90 corvette. Fig. 2c: To resolve this, the Raider instead executes a [1 {bankright}] maneuver, since it is a speed 1 lower maneuver that does not cause it to overlap the CR90.",
+  "rr-p47-3.webp": "Fig. 3b: After the Raider moves, the YT-1300’s player places it in the Raider’s full rear arc [{fullreararc}] at range 0–1. Then a chosen opponent may rotate the YT-1300 by 90˚."
+ },
+ "placeY": {"rr-p12-1.webp": 731.4, "rr-p13-2.webp": 286.7, "rr-p20-1.webp": 263.2},
  "placeFigure": {
+  "rr-p27-2.webp": "gas-clouds",
   "rr-p28-4.webp": "sensor-buoy",
   "rr-p29-2.webp": "card-anatomies",
   "rr-p29-3.webp": "device-and-deploying-examples",
   "rr-p42-1.webp": "electro-chaff-cloud",
+  "rr-p47-1.webp": "example-of-overlapping-a-standard-ship",
+  "rr-p47-2.webp": "example-of-overlapping-a-huge-ship",
+  "rr-p47-3.webp": "example-of-overlapping-a-standard-ship",
+  "rr-p47-4.webp": "turret-arc-indicators",
   "ep-p2-1.webp": "epic-objectives",
   "ep-p7-3.webp": "epic-wing-overlap-diagrams"
  }

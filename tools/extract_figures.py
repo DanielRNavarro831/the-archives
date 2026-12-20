@@ -14,6 +14,7 @@ import re
 import sys
 from pathlib import Path
 
+import numpy as np
 import pymupdf
 from PIL import Image
 
@@ -28,6 +29,7 @@ DPI = 150
 
 BODY_FONT = re.compile(r"^EurostileLTStd-(Cn|Demi|Bold|Bold-SC70|BoldCn|Demi-SC70|BoldObliq)$")
 ART_FONT = re.compile(r"^(Kimberley|BankGothic|Arial)", re.I)   # fonts used inside card images
+PAGE_TEXT_FONT = re.compile(r"^(Eurostile|X-WingIcons)")          # not the check marks and crosses drawn on diagrams
 MARGIN = 24            # the decorative page frame lives in this band
 
 
@@ -209,6 +211,69 @@ def caption_for(r, captions):
     return t if re.search(r"[a-z]\.(\s|$)|\)\.", t) and len(t.split()) >= 4 else ""
 
 
+def without_body_text(page):
+    """Remove body-size text (paragraphs, bullets, headings) from this copy of the page, so it can't show
+    up in a picture's crop. Captions, labels and card art keep their text; pictures and line art are untouched."""
+    for b in page.get_text("dict")["blocks"]:
+        for line in b.get("lines", []):
+            for s in line["spans"]:
+                if not s["text"].strip() or s["size"] < 8.0 or not PAGE_TEXT_FONT.match(s["font"]):
+                    continue
+                x0, y0, x1, y1 = s["bbox"]
+                mid, h = (y0 + y1) / 2, (y1 - y0) * 0.2          # a thin band: never reaches the lines above or below
+                page.add_redact_annot(pymupdf.Rect(x0, mid - h, x1, mid + h), fill=False)
+    page.apply_redactions(images=pymupdf.PDF_REDACT_IMAGE_NONE, graphics=pymupdf.PDF_REDACT_LINE_ART_NONE)
+
+
+def components(mask):
+    """Connected areas of a True/False picture -> [(x0, y0, x1, y1, [(y, start, stop), ...])]."""
+    runs, parent, above = [], [], []
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+    for y, row in enumerate(mask):
+        edges = np.flatnonzero(np.diff(np.concatenate(([0], row.astype(np.int8), [0]))))
+        here = []
+        for s, e in zip(edges[::2].tolist(), edges[1::2].tolist()):
+            i = len(runs)
+            runs.append((y, s, e)); parent.append(i); here.append(i)
+            for j in above:                                     # touching a run on the row above (or diagonally)
+                if runs[j][1] <= e and runs[j][2] >= s:
+                    parent[find(i)] = find(j)
+        above = here
+    groups = {}
+    for i, run in enumerate(runs):
+        groups.setdefault(find(i), []).append(run)
+    return [(min(r[1] for r in g), g[0][0], max(r[2] for r in g), g[-1][0] + 1, g) for g in groups.values()]
+
+
+def trim_edges(img, pad=8):
+    """Crop to the picture itself: leaves out pieces of the page's own frame, panel borders and shadows that
+    touch the edge of the crop, and link underlines. Returns the image unchanged when nothing is left over."""
+    a = np.asarray(img.convert("L")).astype(int)
+    h, w = a.shape
+    values, counts = np.unique(a[a > 225], return_counts=True)
+    if not len(values):
+        return img                                              # dark picture right up to its edges
+    bg = values[counts.argmax()]
+    keep = []
+    for x0, y0, x1, y1, runs in components(abs(a - bg) > 12):
+        cw, ch = x1 - x0, y1 - y0
+        at_edge = x0 == 0 or y0 == 0 or x1 == w or y1 == h
+        if at_edge and (cw <= 5 or ch <= 5 or min(a[y, s:e].min() for y, s, e in runs) > 190):   # frame line or faint shadow
+            continue
+        if ch <= 3 and cw > 12 or sum(e - s for _, s, e in runs) < 6:                            # underline, speck
+            continue
+        keep.append((x0, y0, x1, y1))
+    if not keep:
+        return img
+    x0, y0 = min(k[0] for k in keep), min(k[1] for k in keep)
+    x1, y1 = max(k[2] for k in keep), max(k[3] for k in keep)
+    return img.crop((max(0, x0 - pad), max(0, y0 - pad), min(w, x1 + pad), min(h, y1 + pad)))
+
+
 def main():
     pdf, prefix = sys.argv[1], sys.argv[2]
     preview = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None
@@ -216,24 +281,30 @@ def main():
     if "--pages" in sys.argv:
         a, b = sys.argv[sys.argv.index("--pages") + 1].split("-")
         pages = range(int(a), int(b) + 1)
-    doc = pymupdf.open(pdf)
+    doc, clean = pymupdf.open(pdf), pymupdf.open(pdf)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     # hand fixes (data/figures-curated.json): dropFigure = files that aren't real figures,
     # figureBox = file -> [x0, y0, x1, y1] in PDF points when the automatic crop catches stray text
     cur_path = ROOT / "data" / "figures-curated.json"
     cur = json.loads(cur_path.read_text(encoding="utf-8")) if cur_path.exists() else {}
     drop, fixed_box = set(cur.get("dropFigure", [])), cur.get("figureBox", {})
+    keep_text = set(cur.get("keepText", []))            # pictures whose own captions or headings are body-size
     figures = []
     for pno, page in enumerate(doc, start=1):
         if pages and pno not in pages:
             continue
         pieces, captions = page_pieces(page)
         page_lines = body_text_lines(page)
+        drawn = clean[pno - 1]
+        without_body_text(drawn)
         boxes = sorted((trim(b, page_lines) for b in cluster(pieces)),
                        key=lambda r: (0 if r[0] < 296 else 1, r[1]))
         boxes = [b for b in boxes if b[3] - b[1] > 35]
-        for i, r in enumerate(boxes, start=1):
-            name = f"{prefix}-p{pno}-{i}.webp"
+        named = [(f"{prefix}-p{pno}-{i}.webp", r) for i, r in enumerate(boxes, start=1)]
+        # figureBox can also name pictures the automatic crop doesn't find (it gives their place on the page)
+        named += [(n, tuple(b)) for n, b in fixed_box.items()
+                  if n.startswith(f"{prefix}-p{pno}-") and n not in dict(named)]
+        for name, r in named:
             if name in drop:
                 (OUT_DIR / name).unlink(missing_ok=True)
                 continue
@@ -250,17 +321,17 @@ def main():
                     pad_bottom = min(pad_bottom, max(0, t[1] - r[3] - 0.5))
             side = 0 if name in fixed_box else 4
             clip = pymupdf.Rect(max(0, r[0] - side), max(0, r[1] - pad_top),
-                                min(page.rect.width, r[2] + side), min(FOOTER_Y, r[3] + pad_bottom))
-            pix = page.get_pixmap(dpi=DPI, clip=clip, alpha=False)
+                                min(page.rect.width, r[2] + side), r[3] if name in fixed_box else min(FOOTER_Y, r[3] + pad_bottom))
+            pix = (page if name in keep_text else drawn).get_pixmap(dpi=DPI, clip=clip, alpha=False)
             if pix.width < 20 or pix.height < 20:
                 continue
-            img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
+            img = trim_edges(Image.frombytes("RGB", (pix.width, pix.height), pix.samples))
             img.save(OUT_DIR / name, "WEBP", quality=82, method=6)
             col = 0 if r[0] < 296 else 1
             full = r[0] < 296 and r[2] > 316
             figures.append({"file": name, "page": pno, "bbox": [round(v, 1) for v in r],
-                            "col": col, "fullWidth": full, "caption": caption_for(r, captions),
-                            "w": pix.width, "h": pix.height})
+                            "col": col, "fullWidth": full, "caption": cur.get("caption", {}).get(name) or caption_for(r, captions),
+                            "w": img.width, "h": img.height})
         if preview:
             pix = page.get_pixmap(dpi=60)
             img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)

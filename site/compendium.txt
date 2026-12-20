@@ -2946,6 +2946,7 @@ CONTENTS
 ========================================================================
 [Rules Reference v1.4.6, p. 27 — Appendix: Examples]
 176.1  Types: Obstacle These are three examples of gas clouds.
+176.2  [FIGURE — see the site or the PDF, p. 27]
 
 ========================================================================
 §177  SPARE PARTS

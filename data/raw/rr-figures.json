@@ -11,8 +11,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 450,
-  "h": 240
+  "w": 425,
+  "h": 237
  },
  {
   "file": "rr-p3-1.webp",
@@ -26,8 +26,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 120,
-  "h": 143
+  "w": 110,
+  "h": 136
  },
  {
   "file": "rr-p4-1.webp",
@@ -41,8 +41,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 310,
-  "h": 245
+  "w": 213,
+  "h": 214
  },
  {
   "file": "rr-p4-2.webp",
@@ -56,8 +56,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 230,
-  "h": 225
+  "w": 222,
+  "h": 206
  },
  {
   "file": "rr-p4-3.webp",
@@ -71,8 +71,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 359,
-  "h": 202
+  "w": 194,
+  "h": 197
  },
  {
   "file": "rr-p4-4.webp",
@@ -87,22 +87,22 @@
   "fullWidth": false,
   "caption": "",
   "w": 260,
-  "h": 285
+  "h": 280
  },
  {
   "file": "rr-p4-5.webp",
   "page": 4,
   "bbox": [
-   521.2,
-   545.1,
-   587.5,
-   615.5
+   517,
+   541,
+   581,
+   618
   ],
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 156,
-  "h": 164
+  "w": 105,
+  "h": 135
  },
  {
   "file": "rr-p6-1.webp",
@@ -116,8 +116,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "A TIE fighter barrel rolls to the right and slightly forward, slightly backward, or straight across.",
-  "w": 586,
-  "h": 165
+  "w": 553,
+  "h": 159
  },
  {
   "file": "rr-p6-2.webp",
@@ -131,8 +131,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "A TIE Punisher barrel rolls to the right.",
-  "w": 587,
-  "h": 165
+  "w": 549,
+  "h": 164
  },
  {
   "file": "rr-p7-1.webp",
@@ -146,8 +146,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 161,
-  "h": 181
+  "w": 120,
+  "h": 158
  },
  {
   "file": "rr-p7-2.webp",
@@ -161,8 +161,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "An X-wing boosts to the left, straight, or to the right.",
-  "w": 607,
-  "h": 257
+  "w": 544,
+  "h": 238
  },
  {
   "file": "rr-p7-3.webp",
@@ -176,8 +176,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 119,
-  "h": 122
+  "w": 111,
+  "h": 112
  },
  {
   "file": "rr-p8-1.webp",
@@ -191,8 +191,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 134,
-  "h": 106
+  "w": 125,
+  "h": 101
  },
  {
   "file": "rr-p9-1.webp",
@@ -206,23 +206,23 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 116,
-  "h": 120
+  "w": 99,
+  "h": 112
  },
  {
   "file": "rr-p10-1.webp",
   "page": 10,
   "bbox": [
-   232.6,
-   79.6,
-   304.9,
-   162.1
+   228,
+   76,
+   309,
+   165
   ],
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 168,
-  "h": 184
+  "w": 149,
+  "h": 177
  },
  {
   "file": "rr-p10-2.webp",
@@ -236,8 +236,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 117,
-  "h": 123
+  "w": 105,
+  "h": 114
  },
  {
   "file": "rr-p11-1.webp",
@@ -251,8 +251,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 279,
-  "h": 224
+  "w": 233,
+  "h": 197
  },
  {
   "file": "rr-p11-2.webp",
@@ -266,23 +266,23 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 116,
-  "h": 120
+  "w": 103,
+  "h": 112
  },
  {
   "file": "rr-p12-1.webp",
   "page": 12,
   "bbox": [
-   260.1,
-   706.1,
-   307.6,
-   756.8
+   256,
+   703,
+   311,
+   758.5
   ],
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 117,
-  "h": 105
+  "w": 101,
+  "h": 111
  },
  {
   "file": "rr-p12-2.webp",
@@ -296,8 +296,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 117,
-  "h": 120
+  "w": 101,
+  "h": 113
  },
  {
   "file": "rr-p13-1.webp",
@@ -311,23 +311,23 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 117,
-  "h": 123
+  "w": 95,
+  "h": 110
  },
  {
   "file": "rr-p13-2.webp",
   "page": 13,
   "bbox": [
-   536.1,
-   261.4,
-   588.0,
-   312.1
+   532,
+   257,
+   582,
+   314
   ],
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 126,
-  "h": 123
+  "w": 90,
+  "h": 111
  },
  {
   "file": "rr-p14-1.webp",
@@ -341,8 +341,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 117,
-  "h": 123
+  "w": 101,
+  "h": 112
  },
  {
   "file": "rr-p16-1.webp",
@@ -356,8 +356,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 405,
-  "h": 177
+  "w": 301,
+  "h": 164
  },
  {
   "file": "rr-p17-1.webp",
@@ -371,23 +371,23 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 282,
-  "h": 169
+  "w": 271,
+  "h": 157
  },
  {
   "file": "rr-p17-2.webp",
   "page": 17,
   "bbox": [
-   187.3,
-   260.7,
-   303.4,
-   327.8
+   242,
+   258,
+   300,
+   330
   ],
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 260,
-  "h": 157
+  "w": 112,
+  "h": 142
  },
  {
   "file": "rr-p17-3.webp",
@@ -401,8 +401,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 129,
-  "h": 155
+  "w": 110,
+  "h": 142
  },
  {
   "file": "rr-p17-4.webp",
@@ -416,8 +416,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 149,
-  "h": 141
+  "w": 139,
+  "h": 134
  },
  {
   "file": "rr-p17-5.webp",
@@ -431,8 +431,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "The TIE fighter is within range 1 of the X-wing.",
-  "w": 167,
-  "h": 436
+  "w": 157,
+  "h": 332
  },
  {
   "file": "rr-p17-6.webp",
@@ -446,8 +446,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "The TIE fighter is beyond range 1 of the X-wing.",
-  "w": 168,
-  "h": 436
+  "w": 157,
+  "h": 332
  },
  {
   "file": "rr-p18-1.webp",
@@ -461,8 +461,8 @@
   "col": 0,
   "fullWidth": true,
   "caption": "",
-  "w": 156,
-  "h": 145
+  "w": 104,
+  "h": 85
  },
  {
   "file": "rr-p18-2.webp",
@@ -476,8 +476,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "In this example, since the VT-49 Decimator has a fore reinforce token, the effect would only apply while defending against the one X-wing in front of it.",
-  "w": 572,
-  "h": 335
+  "w": 394,
+  "h": 326
  },
  {
   "file": "rr-p19-1.webp",
@@ -491,38 +491,38 @@
   "col": 0,
   "fullWidth": false,
   "caption": "Relocating forward (from its front guides to its rear guides).",
-  "w": 417,
-  "h": 301
+  "w": 407,
+  "h": 295
  },
  {
   "file": "rr-p20-1.webp",
   "page": 20,
   "bbox": [
-   449.7,
-   222.5,
-   581.8,
-   304.0
+   454,
+   237.5,
+   575,
+   319
   ],
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 293,
-  "h": 180
+  "w": 250,
+  "h": 171
  },
  {
   "file": "rr-p20-2.webp",
   "page": 20,
   "bbox": [
-   327.1,
-   398.2,
-   575.6,
-   495.2
+   325,
+   397,
+   577,
+   509
   ],
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 535,
-  "h": 211
+  "w": 490,
+  "h": 234
  },
  {
   "file": "rr-p21-1.webp",
@@ -536,8 +536,8 @@
   "col": 0,
   "fullWidth": true,
   "caption": "",
-  "w": 589,
-  "h": 299
+  "w": 497,
+  "h": 285
  },
  {
   "file": "rr-p21-2.webp",
@@ -551,8 +551,8 @@
   "col": 0,
   "fullWidth": true,
   "caption": "",
-  "w": 157,
-  "h": 142
+  "w": 104,
+  "h": 84
  },
  {
   "file": "rr-p21-3.webp",
@@ -566,8 +566,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 117,
-  "h": 116
+  "w": 101,
+  "h": 109
  },
  {
   "file": "rr-p22-1.webp",
@@ -581,8 +581,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 117,
-  "h": 120
+  "w": 100,
+  "h": 110
  },
  {
   "file": "rr-p22-2.webp",
@@ -596,8 +596,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 116,
-  "h": 124
+  "w": 101,
+  "h": 113
  },
  {
   "file": "rr-p23-1.webp",
@@ -611,8 +611,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 189,
-  "h": 128
+  "w": 127,
+  "h": 107
  },
  {
   "file": "rr-p25-1.webp",
@@ -626,8 +626,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 540,
-  "h": 227
+  "w": 215,
+  "h": 223
  },
  {
   "file": "rr-p25-2.webp",
@@ -641,8 +641,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 564,
-  "h": 228
+  "w": 216,
+  "h": 221
  },
  {
   "file": "rr-p25-3.webp",
@@ -656,8 +656,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 540,
-  "h": 229
+  "w": 220,
+  "h": 225
  },
  {
   "file": "rr-p25-4.webp",
@@ -671,8 +671,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 536,
-  "h": 227
+  "w": 519,
+  "h": 216
  },
  {
   "file": "rr-p25-5.webp",
@@ -686,8 +686,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 540,
-  "h": 228
+  "w": 347,
+  "h": 209
  },
  {
   "file": "rr-p25-6.webp",
@@ -701,8 +701,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 591,
-  "h": 228
+  "w": 216,
+  "h": 218
  },
  {
   "file": "rr-p26-1.webp",
@@ -716,8 +716,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 528,
-  "h": 228
+  "w": 215,
+  "h": 223
  },
  {
   "file": "rr-p26-2.webp",
@@ -731,8 +731,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 540,
-  "h": 228
+  "w": 216,
+  "h": 222
  },
  {
   "file": "rr-p26-3.webp",
@@ -746,7 +746,7 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 540,
+  "w": 235,
   "h": 228
  },
  {
@@ -761,8 +761,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 540,
-  "h": 228
+  "w": 216,
+  "h": 222
  },
  {
   "file": "rr-p26-5.webp",
@@ -776,8 +776,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 400,
-  "h": 246
+  "w": 345,
+  "h": 221
  },
  {
   "file": "rr-p26-6.webp",
@@ -791,23 +791,38 @@
   "col": 1,
   "fullWidth": false,
   "caption": "Placing Blaze (aligning its guides to Blazer Bomb tab).",
-  "w": 355,
-  "h": 329
+  "w": 345,
+  "h": 326
  },
  {
   "file": "rr-p27-1.webp",
   "page": 27,
   "bbox": [
-   37.4,
-   331.6,
-   578.7,
-   483.1
+   42,
+   333,
+   297,
+   523
   ],
   "col": 0,
-  "fullWidth": true,
+  "fullWidth": false,
   "caption": "",
-  "w": 1146,
-  "h": 319
+  "w": 527,
+  "h": 392
+ },
+ {
+  "file": "rr-p27-2.webp",
+  "page": 27,
+  "bbox": [
+   315,
+   283,
+   569,
+   475
+  ],
+  "col": 1,
+  "fullWidth": false,
+  "caption": "",
+  "w": 518,
+  "h": 392
  },
  {
   "file": "rr-p28-1.webp",
@@ -821,23 +836,23 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 525,
-  "h": 210
+  "w": 443,
+  "h": 192
  },
  {
   "file": "rr-p28-2.webp",
   "page": 28,
   "bbox": [
-   170.6,
-   239.4,
-   303.8,
-   441.0
+   172,
+   240,
+   292,
+   418
   ],
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 295,
-  "h": 438
+  "w": 251,
+  "h": 371
  },
  {
   "file": "rr-p28-3.webp",
@@ -851,8 +866,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 224,
-  "h": 222
+  "w": 156,
+  "h": 192
  },
  {
   "file": "rr-p28-4.webp",
@@ -867,7 +882,7 @@
   "fullWidth": false,
   "caption": "",
   "w": 233,
-  "h": 118
+  "h": 117
  },
  {
   "file": "rr-p28-5.webp",
@@ -881,8 +896,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 485,
-  "h": 203
+  "w": 432,
+  "h": 190
  },
  {
   "file": "rr-p28-6.webp",
@@ -896,23 +911,23 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 369,
-  "h": 328
+  "w": 368,
+  "h": 309
  },
  {
   "file": "rr-p29-1.webp",
   "page": 29,
   "bbox": [
-   31.0,
-   88.0,
-   374.7,
-   317.5
+   90,
+   80,
+   376,
+   281
   ],
   "col": 0,
   "fullWidth": true,
   "caption": "This HWK-290 drops a seismic charge using a [1 {straight}] template. The Phantom II deploys from the Ghost using a [2 {bankleft}] maneuver.",
-  "w": 734,
-  "h": 481
+  "w": 595,
+  "h": 420
  },
  {
   "file": "rr-p29-2.webp",
@@ -926,8 +941,8 @@
   "col": 0,
   "fullWidth": true,
   "caption": "",
-  "w": 1167,
-  "h": 829
+  "w": 1162,
+  "h": 826
  },
  {
   "file": "rr-p29-3.webp",
@@ -941,8 +956,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "This TIE punisher launches a proton bomb using a [5 {straight}] template.",
-  "w": 198,
-  "h": 468
+  "w": 190,
+  "h": 461
  },
  {
   "file": "rr-p30-1.webp",
@@ -956,8 +971,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 157,
-  "h": 145
+  "w": 103,
+  "h": 85
  },
  {
   "file": "rr-p33-1.webp",
@@ -971,8 +986,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 366,
-  "h": 359
+  "w": 308,
+  "h": 331
  },
  {
   "file": "rr-p33-2.webp",
@@ -986,23 +1001,23 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 359,
-  "h": 295
+  "w": 337,
+  "h": 292
  },
  {
   "file": "rr-p42-1.webp",
   "page": 42,
   "bbox": [
-   337.8,
-   140.6,
-   548.0,
-   220.2
+   338,
+   136,
+   543.5,
+   219
   ],
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 456,
-  "h": 169
+  "w": 429,
+  "h": 174
  },
  {
   "file": "rr-p42-2.webp",
@@ -1016,8 +1031,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 329,
-  "h": 254
+  "w": 319,
+  "h": 243
  },
  {
   "file": "rr-p44-1.webp",
@@ -1031,8 +1046,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 146,
-  "h": 182
+  "w": 130,
+  "h": 176
  },
  {
   "file": "rr-p45-1.webp",
@@ -1046,8 +1061,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 473,
-  "h": 435
+  "w": 368,
+  "h": 421
  },
  {
   "file": "rr-p46-1.webp",
@@ -1061,8 +1076,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 337,
-  "h": 257
+  "w": 332,
+  "h": 254
  },
  {
   "file": "rr-p46-2.webp",
@@ -1076,8 +1091,8 @@
   "col": 1,
   "fullWidth": false,
   "caption": "",
-  "w": 233,
-  "h": 280
+  "w": 190,
+  "h": 251
  },
  {
   "file": "rr-p46-3.webp",
@@ -1091,38 +1106,83 @@
   "col": 1,
   "fullWidth": false,
   "caption": "Fig. 1a: Position tool (before) Fig. 1b: Place ship (after)",
-  "w": 381,
-  "h": 444
+  "w": 373,
+  "h": 415
  },
  {
   "file": "rr-p47-1.webp",
   "page": 47,
   "bbox": [
-   30.7,
-   221.7,
-   577.4,
-   632.1
+   34,
+   475,
+   300,
+   632
   ],
   "col": 0,
-  "fullWidth": true,
-  "caption": "This CR90 has a Point-Defense Battery [ {hardpoint}] equipped, so a {doubleturretarc} turret arc indicator needs Fig. 2a: The Raider-class corvette is Fig. 2b: The Raider-class corvette would to be placed on a mount. A black indicator is selected and placed on the front mount. attempting to execute a [2 {bankright}] maneuver. overlap the CR90 corvette. Since the black {doubleturretarc} was used on the front mount, the corresponding black {doubleturretarc} mount marker is placed on the Point-Defense Battery upgrade card. Fig. 2c: To resolve this, the Raider instead executes a [1 {bankright}] maneuver, since it is a speed 1 lower maneuver that does not cause it to overlap the CR90. This CR90 also has a Turbolaser Battery [ {hardpoint}] equipped. Since a black turret arc indicator was used on the front mount, the white {singleturretarc} is used for the rear mount. Additionally, the corresponding white {singleturretarc} mount marker is placed on the Turbolaser Battery upgrade card. Fig. 3a: The Raider-class corvette would overlap the YT-1300. To resolve this, the YT-1300’s player picks it up and sets it aside.",
-  "w": 1157,
-  "h": 866
+  "fullWidth": false,
+  "caption": "Fig. 3a: The Raider-class corvette would overlap the YT-1300. To resolve this, the YT-1300’s player picks it up and sets it aside.",
+  "w": 554,
+  "h": 328
+ },
+ {
+  "file": "rr-p47-2.webp",
+  "page": 47,
+  "bbox": [
+   34,
+   66,
+   307,
+   414
+  ],
+  "col": 0,
+  "fullWidth": false,
+  "caption": "Fig. 2a: The Raider-class corvette is attempting to execute a [2 {bankright}] maneuver. Fig. 2b: The Raider-class corvette would overlap the CR90 corvette. Fig. 2c: To resolve this, the Raider instead executes a [1 {bankright}] maneuver, since it is a speed 1 lower maneuver that does not cause it to overlap the CR90.",
+  "w": 570,
+  "h": 726
+ },
+ {
+  "file": "rr-p47-3.webp",
+  "page": 47,
+  "bbox": [
+   309,
+   41,
+   578,
+   197
+  ],
+  "col": 1,
+  "fullWidth": false,
+  "caption": "Fig. 3b: After the Raider moves, the YT-1300’s player places it in the Raider’s full rear arc [{fullreararc}] at range 0–1. Then a chosen opponent may rotate the YT-1300 by 90˚.",
+  "w": 561,
+  "h": 326
+ },
+ {
+  "file": "rr-p47-4.webp",
+  "page": 47,
+  "bbox": [
+   309,
+   220,
+   578,
+   604
+  ],
+  "col": 1,
+  "fullWidth": false,
+  "caption": "This CR90 has a Point-Defense Battery [ {hardpoint}] equipped, so a {doubleturretarc} turret arc indicator needs to be placed on a mount. A black indicator is selected and placed on the front mount. Since the black {doubleturretarc} was used on the front mount, the corresponding black {doubleturretarc} mount marker is placed on the Point-Defense Battery upgrade card. This CR90 also has a Turbolaser Battery [ {hardpoint}] equipped. Since a black turret arc indicator was used on the front mount, the white {singleturretarc} is used for the rear mount. Additionally, the corresponding white {singleturretarc} mount marker is placed on the Turbolaser Battery upgrade card.",
+  "w": 561,
+  "h": 801
  },
  {
   "file": "rr-p48-1.webp",
   "page": 48,
   "bbox": [
-   35.7,
-   61.8,
-   302.8,
-   387.9
+   34,
+   60,
+   305,
+   357
   ],
   "col": 0,
   "fullWidth": false,
   "caption": "This CR90 has a Point-Defense Battery [ {hardpoint}] and a Turbolaser Battery [ {hardpoint}] equipped. The Point-Defense Battery’s black {doubleturretarc} turret arc indicator was place on the front mount and the Turbolaser Battery’s white {singleturretarc} turret arc indicator was place on the rear mount. The Point-Defense Battery can attack from the CR90’s {leftarc} and {rightarc}. The Turbolaser Battery can attack from the CR90’s {frontarc}. If the CR90 tried to attack this TIE fighter, the attack range for the Turbolaser Battery would be range 1, which is too close, but the range for both the Point-Defense Battery and its primary weapon is range 2.",
-  "w": 575,
-  "h": 683
+  "w": 562,
+  "h": 619
  },
  {
   "file": "rr-p49-1.webp",
@@ -1136,8 +1196,8 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 575,
-  "h": 666
+  "w": 546,
+  "h": 651
  },
  {
   "file": "rr-p49-2.webp",
@@ -1151,7 +1211,7 @@
   "col": 0,
   "fullWidth": false,
   "caption": "",
-  "w": 189,
-  "h": 136
+  "w": 127,
+  "h": 107
  }
 ]
