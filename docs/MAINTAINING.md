@@ -208,6 +208,8 @@ under **Compendium**, and `site/compendium.txt` is the same thing as plain text.
   otherwise the most specific glossary term the question uses.
   `data/compendium-report.json` shows where each ruling went and why.
 - To move a ruling, add it to `data/compendium-curated.json`, e.g. `"rr-66": "Attack"`.
+- Old web addresses in the official text (Atomic Mass Games) are replaced on the site with
+  `data/rule-text-edits.json`. The build warns when an entry's text is no longer in the rules.
 - Numbers can shift when a new Rules Reference adds entries, so cite them with the edition.
 
 **Using it with an AI assistant without made-up rulings:** give it `compendium.txt` and ask

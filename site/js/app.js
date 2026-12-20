@@ -179,6 +179,7 @@
     let html = esc(text);
     html = html.replace(/\{([a-z-]+)\}/g, (m, k) => iconHtml(k));
     html = html.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+    html = html.replace(/https:\/\/www\.xwing\.life(?:\/[\w-]+)*/g, (u) => `<a href="${u}" target="_blank" rel="noopener">${u.slice(8)}</a>`);
     // link the first mention of each related card (by its name, or else an alias such as a misnamed FAQ mention)
     (opts.cards || []).forEach((id) => {
       const c = CARDS[id];

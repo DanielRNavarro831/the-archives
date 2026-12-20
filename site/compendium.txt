@@ -254,7 +254,7 @@ CONTENTS
 §4  ERRATA AND CONFLICTS
 ========================================================================
 [Rules Reference v1.4.6, p. 2 — Glossary]
-4.1  If there is a conflict when resolving a game effect between different translations and/or printings of cards, the most recent English printing takes precedent. The most recent card text can be found in the Errata available at www.atomicmassgames.com/xwing-documents.
+4.1  If there is a conflict when resolving a game effect between different translations and/or printings of cards, the most recent English printing takes precedent. The most recent card text can be found in the Errata available at https://www.xwing.life/rules.
 4.2  The glossary lists all gameplay terms and phases in detail.
 
 ========================================================================

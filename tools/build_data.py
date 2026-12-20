@@ -735,6 +735,14 @@ def main():
                     r["title"] = f"{r['title']} ({r['section']})"
         build_rulings(paras, src, src["sections"], rulings)
         build_errata(paras, src, src["sections"], errata)
+    # outdated references in the official text (data/rule-text-edits.json)
+    edits_path = ROOT / "data" / "rule-text-edits.json"
+    for ed in json.loads(edits_path.read_text(encoding="utf-8"))["edits"] if edits_path.exists() else []:
+        hits = [b for r in rules if r["id"] == ed["rule"] for b in r["blocks"] if ed["find"] in b.get("t", "")]
+        if not hits:
+            print(f"WARNING: rule-text-edits.json: \"{ed['find']}\" not found in rule {ed['rule']}")
+        for b in hits:
+            b["t"] = b["t"].replace(ed["find"], ed["replace"])
     for e in errata:
         if (e["category"] in epic.get("errataCategories", [])
                 or any(n.lstrip("•") in epic.get("errataNames", []) for n in e["names"])):

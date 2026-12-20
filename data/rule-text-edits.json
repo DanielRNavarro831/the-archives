@@ -1,0 +1,6 @@
+{
+ "_readme": "Outdated references in the official rules text, such as Atomic Mass Games web addresses, replaced on the site only (the PDFs keep their own wording). rule = id from the rule's link (#/rule/<id>); find = the exact text to replace; replace = the new text. build_data.py warns when the text isn't found, e.g. after a new Rules Reference fixes it: then delete the entry.",
+ "edits": [
+  {"rule": "errata-and-conflicts", "find": "www.atomicmassgames.com/xwing-documents", "replace": "https://www.xwing.life/rules"}
+ ]
+}
