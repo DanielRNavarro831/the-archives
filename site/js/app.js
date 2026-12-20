@@ -838,6 +838,11 @@
   }
 
   function viewRuling(id) {
+    const moved = (DB.meta.rulingRedirects || {})[id];          // a replaced ruling's old address opens its replacement
+    if (moved && RULINGS[moved]) {
+      history.replaceState(null, "", "#/ruling/" + moved);
+      id = moved;
+    }
     const r = RULINGS[id];
     if (!r && EPIC_TOGGLE && EPIC_IDS.has(id)) return viewEpicOnly();
     if (!r) return viewNotFound(id);

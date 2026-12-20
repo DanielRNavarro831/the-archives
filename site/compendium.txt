@@ -1050,9 +1050,9 @@ CONTENTS
       Q: Does Colonel Jendon's ability work with ST-321 coordinate to acquire lock beyond range 3?
       A: You ignore the range restrictions of acquiring a lock but not the restriction that you must choose an enemy ship at r0-3 of the coordinated ship
 
-32.13  RULING [AMG Rules Forum, Mar 27, 2022 › Coordinated Scenario Actions]
-      Q: Can a ship being coordinated perform a Scenario action?
-      A: No, Scenario actions are white actions that are available to every ship in the play area during scenario play. A ship can perform a scenario action only during its Perform Action step. Therefore, a ship cannot perform a scenario action if it is granted an action at any other time.
+32.13  RULING [X-Wing: The Miniatures Game Discord, Jan 19, 2023 › Scenario actions and coordinating]  Cards: Magva Yarro, Squad Leader
+      Q: Can Magva do her coordinate with Squad Leader, and THEN do a scenario action (such as claim an objective)
+      A: the scenario action can only ever come in your perform action step and can't be done with any other action granted, even during your activation
 
 ========================================================================
 §33  DAMAGE

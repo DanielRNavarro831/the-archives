@@ -5,13 +5,13 @@ Nothing here is on the site yet. Tick the cards that should show the ruling (or 
 that shouldn't) and send it back. Approved links would show on a card page under
 "Rulings that may also apply", with a note that the ruling doesn't name that card.
 
-## amg-forum-1: A ship can only perform a scenario action during its own Perform Action step, so an action granted at any other time (including by a coordinate) can't be a scenario action.
+## discord-5: A ship can only perform a scenario action during its own Perform Action step, so an action granted at any other time (including by a coordinate) can't be a scenario action.
 
-> **Q:** Can a ship being coordinated perform a Scenario action?
+> **Q:** Can Magva do her coordinate with Squad Leader, and THEN do a scenario action (such as claim an objective)
 >
-> **A:** No, Scenario actions are white actions that are available to every ship in the play area during scenario play. A ship can perform a scenario action only during its Perform Action step. Therefore, a ship cannot perform a scenario action if it is granted an action at any other time.
+> **A:** the scenario action can only ever come in your perform action step and can't be done with any other action granted, even during your activation
 
-Already named: none
+Already named: Magva Yarro, Squad Leader
 
 **Lets a ship perform an unnamed action outside its Perform Action step (reviewed December 20, 2026)** (strong match) — APPROVED, on the site
 

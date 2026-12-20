@@ -10,6 +10,8 @@
  "_removedRules": "removedRules: rule ids taken off the site (rule pages, search). Their Compendium sections keep their numbers and show only the note, so later numbers don't shift. Delete an id to bring the rule back.",
  "removedRules": {"rules": ["environment-cards", "appendix-environment-cards", "anatomy-of-an-environment-card", "choosing-to-use-environment-cards", "using-environment-cards", "environment-victory-counters", "where-to-find-environment-cards", "never-tell-me-the-odds-obstacles-pack", "fully-loaded-obstacles-pack"],
   "note": "Not currently used: environment cards are casual-play content from the Atomic Mass Games era and are not part of XWA's current rules. The number is kept so later sections keep theirs."},
+ "_rulingRedirects": "rulingRedirects: old ruling id -> the ruling that replaced it, so published links (#/ruling/<old id>) still open something.",
+ "rulingRedirects": {"amg-forum-1": "discord-5"},
  "ruleRulingsHide": {"measuring-range": ["rr-33"]},
  "_quizCards": "quizCards: ruling id -> card ids the Judge Quiz shows with that question, for cards the question names by a nickname or short name (e.g. BLT for Burst Laser Turret). Cards named in full are found automatically.",
  "quizCards": {"rr-13":["proximity-mines-payload"],"rr-17":["proximity-mines-payload"],"forum-32":["lando-calrissian-modified-yt-1300-light-freighter"],"forum-41":["grappling-struts-configuration","landing-struts-configuration"],"forum-71":["iden-versio-tie-in-interceptor-boy"],"forum-93":["synchronized-console-modification","weapons-systems-officer-gunner"],"forum-94":["dfs-311-vulture-class-droid-fighter","dbs-32c-hyena-class-droid-bomber"],"forum-95":["clan-wren-commandos"],"forum-106":["torkil-mux-hwk-290-light-freighter","corran-horn-e-wing"],

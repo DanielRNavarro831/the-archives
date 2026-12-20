@@ -1066,6 +1066,7 @@ def main():
                  "quizSkip": sources.get("quizSkip", []),
                  "ruleRulingsHide": sources.get("ruleRulingsHide") or None,
                  "cardRedirects": card_redirects or None,
+                 "rulingRedirects": sources.get("rulingRedirects") or None,
                  "documentsPage": sources.get("documentsPage") or None,
                  "reportForm": sources.get("reportForm") or None,
                  "cardData": {k: yasb_info[k] for k in ("source", "commit", "importedAt")} if yasb_info else None,
