@@ -125,7 +125,7 @@
     reversebankleft: ["↙", "maneuver", "reverse left bank"], reversebankright: ["↘", "maneuver", "reverse right bank"],
     hit: ["Hit", "die-hit"], crit: ["Crit", "die-crit"],
     energy: ["Energy", "stat"], charge: ["Charge", "stat"], force: ["Force", "stat"], shield: ["Shield", "stat"],
-    threat: ["Threat", "stat"], objective: ["Objective", "stat"], objectivemarker: ["Objective", "stat"],
+    threat: ["Threat", "stat"], objective: ["Victory Counter", "stat"], objectivemarker: ["Objective", "stat"],
     fullfrontarc: ["Full Front Arc", "arc"], fullreararc: ["Full Rear Arc", "arc"], bullseyearc: ["Bullseye Arc", "arc"],
     reararc: ["Rear Arc", "arc"], frontarc: ["Front Arc", "arc"], doubleturretarc: ["Double Turret Arc", "arc"],
     singleturretarc: ["Turret Arc", "arc"], leftarc: ["Left Arc", "arc"], rightarc: ["Right Arc", "arc"],

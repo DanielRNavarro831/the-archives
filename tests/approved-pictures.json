@@ -167,5 +167,535 @@
   "Resistance": "2d6a04f495946f55 -",
   "Scum and Villainy": "2d6a04f495946f55 #",
   "Separatist Alliance": "2d6a04f495946f55 ."
+ },
+ "diagrams": {
+  "rr-p2-1.webp": {
+   "picture": "b3b2d9bde712b6b2",
+   "rules": [
+    "abilities"
+   ]
+  },
+  "rr-p3-1.webp": {
+   "picture": "76e45ac3cfb4dd16",
+   "rules": [
+    "agility"
+   ]
+  },
+  "rr-p4-1.webp": {
+   "picture": "3d27d8a52cbfc474",
+   "rules": [
+    "arc"
+   ]
+  },
+  "rr-p4-2.webp": {
+   "picture": "203af9c81993d607",
+   "rules": [
+    "arc"
+   ]
+  },
+  "rr-p4-3.webp": {
+   "picture": "c19b39c56d083237",
+   "rules": [
+    "arc"
+   ]
+  },
+  "rr-p4-4.webp": {
+   "picture": "f87f4d4aa54a810d",
+   "rules": [
+    "arc"
+   ]
+  },
+  "rr-p4-5.webp": {
+   "picture": "7866cefd115d9840",
+   "rules": [
+    "arc"
+   ]
+  },
+  "rr-p6-1.webp": {
+   "picture": "af4c44e5a9eab58c",
+   "rules": [
+    "barrel-roll"
+   ]
+  },
+  "rr-p6-2.webp": {
+   "picture": "b80596eec2a61eef",
+   "rules": [
+    "barrel-roll"
+   ]
+  },
+  "rr-p7-1.webp": {
+   "picture": "91f72df77300d569",
+   "rules": [
+    "blaze"
+   ]
+  },
+  "rr-p7-2.webp": {
+   "picture": "8bd794d2d8cb19d0",
+   "rules": [
+    "boost"
+   ]
+  },
+  "rr-p7-3.webp": {
+   "picture": "e69b67f53599562e",
+   "rules": [
+    "calculate"
+   ]
+  },
+  "rr-p8-1.webp": {
+   "picture": "99ecc03a9025f8e0",
+   "rules": [
+    "charges"
+   ]
+  },
+  "rr-p9-1.webp": {
+   "picture": "222d63c3a16fded0",
+   "rules": [
+    "cloak"
+   ]
+  },
+  "rr-p10-1.webp": {
+   "picture": "311ab6bf7b32a532",
+   "rules": [
+    "damage-cards"
+   ]
+  },
+  "rr-p10-2.webp": {
+   "picture": "84b5afaf8477afb0",
+   "rules": [
+    "deplete"
+   ]
+  },
+  "rr-p11-1.webp": {
+   "picture": "0c969655a2ff69a4",
+   "rules": [
+    "dial"
+   ]
+  },
+  "rr-p11-2.webp": {
+   "picture": "4b3c3f8801dde49e",
+   "rules": [
+    "disarmed"
+   ]
+  },
+  "rr-p12-1.webp": {
+   "picture": "bbf61a16a9a89026",
+   "rules": [
+    "evade"
+   ]
+  },
+  "rr-p12-2.webp": {
+   "picture": "b41892a26784dce6",
+   "rules": [
+    "focus"
+   ]
+  },
+  "rr-p13-1.webp": {
+   "picture": "ce949ff463477150",
+   "rules": [
+    "fuse-marker"
+   ]
+  },
+  "rr-p13-2.webp": {
+   "picture": "f34e83366872847c",
+   "rules": [
+    "ion"
+   ]
+  },
+  "rr-p14-1.webp": {
+   "picture": "5e64a1131a6bddd8",
+   "rules": [
+    "jam"
+   ]
+  },
+  "rr-p16-1.webp": {
+   "picture": "c433da6e620f0ede",
+   "rules": [
+    "obstructed"
+   ]
+  },
+  "rr-p17-1.webp": {
+   "picture": "aaa5db630d8fff37",
+   "rules": [
+    "player-marker"
+   ]
+  },
+  "rr-p17-2.webp": {
+   "picture": "0cdea1b3a3f53154",
+   "rules": [
+    "player-order"
+   ]
+  },
+  "rr-p17-3.webp": {
+   "picture": "a882eaf8b8b430c6",
+   "rules": [
+    "position-marker"
+   ]
+  },
+  "rr-p17-4.webp": {
+   "picture": "3f4f5ca2715d9eab",
+   "rules": [
+    "primary-weapon"
+   ]
+  },
+  "rr-p17-5.webp": {
+   "picture": "8ff064c4f6db2b3f",
+   "rules": [
+    "range"
+   ]
+  },
+  "rr-p17-6.webp": {
+   "picture": "73e4de11815ccfe5",
+   "rules": [
+    "range"
+   ]
+  },
+  "rr-p18-1.webp": {
+   "picture": "f65f8eee15f943bb",
+   "rules": [
+    "range-bonus"
+   ]
+  },
+  "rr-p18-2.webp": {
+   "picture": "e3bc8e91a79748e5",
+   "rules": [
+    "reinforce"
+   ]
+  },
+  "rr-p19-1.webp": {
+   "picture": "11d7424b6070376d",
+   "rules": [
+    "remotes"
+   ]
+  },
+  "rr-p20-1.webp": {
+   "picture": "91f0060a04ca735c",
+   "rules": [
+    "sideslip"
+   ]
+  },
+  "rr-p20-2.webp": {
+   "picture": "b3b1bb58cd1f32d4",
+   "rules": [
+    "sideslip"
+   ]
+  },
+  "rr-p21-2.webp": {
+   "picture": "d259df03bcb707e7",
+   "rules": [
+    "special-weapon"
+   ]
+  },
+  "rr-p21-1.webp": {
+   "picture": "843c516a916bb6f6",
+   "rules": [
+    "speed"
+   ]
+  },
+  "rr-p21-3.webp": {
+   "picture": "ccba7796fd92c739",
+   "rules": [
+    "strain"
+   ]
+  },
+  "rr-p22-1.webp": {
+   "picture": "3975f8733e5207a6",
+   "rules": [
+    "stress"
+   ]
+  },
+  "rr-p22-2.webp": {
+   "picture": "6cfa5a3b1f1d7d0d",
+   "rules": [
+    "tractor"
+   ]
+  },
+  "rr-p23-1.webp": {
+   "picture": "89eadc1b6d8fd9a5",
+   "rules": [
+    "victory-counters"
+   ]
+  },
+  "rr-p25-1.webp": {
+   "picture": "fe8dfecb8337bbf3",
+   "rules": [
+    "bomblet"
+   ]
+  },
+  "rr-p25-2.webp": {
+   "picture": "3b87d537f49f4997",
+   "rules": [
+    "concussion-bomb"
+   ]
+  },
+  "rr-p25-3.webp": {
+   "picture": "415ea41b2aa72c30",
+   "rules": [
+    "electro-proton-bomb"
+   ]
+  },
+  "rr-p25-4.webp": {
+   "picture": "a93f1dc1f0432a11",
+   "rules": [
+    "cluster-mine"
+   ]
+  },
+  "rr-p25-5.webp": {
+   "picture": "1df6c091bbfa3c5c",
+   "rules": [
+    "conner-net"
+   ]
+  },
+  "rr-p25-6.webp": {
+   "picture": "fe3d7dcf879cf22d",
+   "rules": [
+    "ion-bomb"
+   ]
+  },
+  "rr-p26-1.webp": {
+   "picture": "07f6d7ac1335f464",
+   "rules": [
+    "proton-bomb"
+   ]
+  },
+  "rr-p26-2.webp": {
+   "picture": "7a422375979a32c1",
+   "rules": [
+    "seismic-charge"
+   ]
+  },
+  "rr-p26-3.webp": {
+   "picture": "48076d8a40adb23b",
+   "rules": [
+    "proximity-mine"
+   ]
+  },
+  "rr-p26-4.webp": {
+   "picture": "501603efa0fa20b4",
+   "rules": [
+    "thermal-detonator"
+   ]
+  },
+  "rr-p26-5.webp": {
+   "picture": "5397e909c2b931e8",
+   "rules": [
+    "blazer-bomb"
+   ]
+  },
+  "rr-p26-6.webp": {
+   "picture": "c451d7da2975e255",
+   "rules": [
+    "blazer-bomb"
+   ]
+  },
+  "rr-p27-1.webp": {
+   "picture": "4144b5d723b9ac91",
+   "rules": [
+    "debris-clouds"
+   ]
+  },
+  "rr-p27-2.webp": {
+   "picture": "d664a42ab17a8f5c",
+   "rules": [
+    "gas-clouds"
+   ]
+  },
+  "rr-p28-1.webp": {
+   "picture": "c1464a9959d831a9",
+   "rules": [
+    "buzz-droid-swarm"
+   ]
+  },
+  "rr-p28-2.webp": {
+   "picture": "843362bb481ca481",
+   "rules": [
+    "buzz-droid-swarm"
+   ]
+  },
+  "rr-p28-3.webp": {
+   "picture": "adcda7675807b031",
+   "rules": [
+    "sensor-buoy"
+   ]
+  },
+  "rr-p28-4.webp": {
+   "picture": "3c5857585ed656a9",
+   "rules": [
+    "sensor-buoy"
+   ]
+  },
+  "rr-p28-5.webp": {
+   "picture": "90e7dfedc28e8b3b",
+   "rules": [
+    "dark-eye-probe-droid"
+   ]
+  },
+  "rr-p28-6.webp": {
+   "picture": "768a90a9c592ab36",
+   "rules": [
+    "commando-team"
+   ]
+  },
+  "rr-p29-1.webp": {
+   "picture": "b627e25c7cd37b23",
+   "rules": [
+    "device-and-deploying-examples"
+   ]
+  },
+  "rr-p29-3.webp": {
+   "picture": "11701d41ae92225a",
+   "rules": [
+    "device-and-deploying-examples"
+   ]
+  },
+  "rr-p29-2.webp": {
+   "picture": "8b17b5527f130bc3",
+   "rules": [
+    "card-anatomies"
+   ]
+  },
+  "rr-p42-1.webp": {
+   "picture": "0365d6d9dc49c14d",
+   "rules": [
+    "electro-chaff-cloud"
+   ]
+  },
+  "rr-p42-2.webp": {
+   "picture": "dc07007097df96be",
+   "rules": [
+    "tracking-torpedoes"
+   ]
+  },
+  "rr-p44-1.webp": {
+   "picture": "4771b1ace3a2a4ef",
+   "rules": [
+    "engagement-value"
+   ]
+  },
+  "rr-p45-1.webp": {
+   "picture": "5ff346c7ff0b9231",
+   "rules": [
+    "movement"
+   ]
+  },
+  "rr-p46-1.webp": {
+   "picture": "787e331c82a16aca",
+   "rules": [
+    "huge-setup"
+   ]
+  },
+  "rr-p46-2.webp": {
+   "picture": "f825b4ae71681c6d",
+   "rules": [
+    "turret-arc-indicators"
+   ]
+  },
+  "rr-p47-4.webp": {
+   "picture": "793bb300a7ca730e",
+   "rules": [
+    "turret-arc-indicators"
+   ]
+  },
+  "rr-p46-3.webp": {
+   "picture": "078a02c25f1135c0",
+   "rules": [
+    "example-of-a-2-maneuver"
+   ]
+  },
+  "rr-p47-2.webp": {
+   "picture": "8c6360db350af1f8",
+   "rules": [
+    "example-of-overlapping-a-huge-ship"
+   ]
+  },
+  "rr-p47-1.webp": {
+   "picture": "2a81326a0d6efdba",
+   "rules": [
+    "example-of-overlapping-a-standard-ship"
+   ]
+  },
+  "rr-p47-3.webp": {
+   "picture": "120260fd72d7aead",
+   "rules": [
+    "example-of-overlapping-a-standard-ship"
+   ]
+  },
+  "rr-p49-1.webp": {
+   "picture": "ebea8344db0c4a0f",
+   "rules": [
+    "anatomy-of-an-environment-card"
+   ]
+  },
+  "rr-p49-2.webp": {
+   "picture": "1786a3a04677a679",
+   "rules": [
+    "environment-victory-counters"
+   ]
+  },
+  "rb-p3-1.webp": {
+   "picture": "5b6e09ab392ead9a",
+   "rules": [
+    "measuring-range"
+   ]
+  },
+  "rb-p3-2.webp": {
+   "picture": "77a29c40f9be6d05",
+   "rules": [
+    "measuring-range"
+   ]
+  },
+  "ep-p2-1.webp": {
+   "picture": "82edcfc716313e02",
+   "rules": [
+    "epic-objectives"
+   ]
+  },
+  "ep-p4-1.webp": {
+   "picture": "e579fd86b8d1a770",
+   "rules": [
+    "epic-splitting-from-a-wing"
+   ]
+  },
+  "ep-p4-2.webp": {
+   "picture": "50136f4a023808b4",
+   "rules": [
+    "epic-victory-counters"
+   ]
+  },
+  "ep-p5-1.webp": {
+   "picture": "b72db5240a70d9d4",
+   "rules": [
+    "epic-wings"
+   ]
+  },
+  "ep-p5-2.webp": {
+   "picture": "d17273991235a3fe",
+   "rules": [
+    "epic-wings"
+   ]
+  },
+  "ep-p5-3.webp": {
+   "picture": "3939850ef6bc0348",
+   "rules": [
+    "epic-wings"
+   ]
+  },
+  "ep-p7-1.webp": {
+   "picture": "355ee4b053b43cef",
+   "rules": [
+    "epic-wing-overlap-diagrams"
+   ]
+  },
+  "ep-p7-2.webp": {
+   "picture": "bee3c553cef3a97d",
+   "rules": [
+    "epic-wing-overlap-diagrams"
+   ]
+  },
+  "ep-p7-3.webp": {
+   "picture": "3fc40f863779b5c1",
+   "rules": [
+    "epic-wing-overlap-diagrams"
+   ]
+  }
  }
 }

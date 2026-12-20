@@ -58,7 +58,7 @@ LABELS = {"barrelroll": "Barrel Roll", "forcepower": "Force Power", "tacticalrel
           "turnleft": "Turn Left", "turnright": "Turn Right", "kturn": "Koiogran Turn", "sloopleft": "Segnor's Loop Left",
           "sloopright": "Segnor's Loop Right", "trollleft": "Tallon Roll Left", "trollright": "Tallon Roll Right",
           "reversestraight": "Reverse Straight", "reversebankleft": "Reverse Bank Left", "reversebankright": "Reverse Bank Right",
-          "stop": "Stop", "slam": "SLAM", "rangebonus": "Range Bonus", "linked": ">"}
+          "stop": "Stop", "slam": "SLAM", "objective": "Victory Counter", "rangebonus": "Range Bonus", "linked": ">"}
 
 
 def plain(text):

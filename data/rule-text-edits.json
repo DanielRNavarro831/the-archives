@@ -1,5 +1,5 @@
 {
- "_readme": "Outdated references in the official rules text, such as Atomic Mass Games web addresses, replaced on the site only (the PDFs keep their own wording). rule = id from the rule's link (#/rule/<id>); find = the exact text to replace; replace = the new text (empty removes it, and the paragraph too if nothing is left). build_data.py warns when the text isn't found, e.g. after a new Rules Reference fixes it: then delete the entry.",
+ "_readme": "Outdated references (such as Atomic Mass Games web addresses) and text the PDF garbles, replaced on the site only (the PDFs keep their own wording). rule = id from the rule's link (#/rule/<id>); find = the exact text to replace; replace = the new text (empty removes it, and the paragraph too if nothing is left). build_data.py warns when the text isn't found, e.g. after a new Rules Reference fixes it: then delete the entry.",
  "edits": [
   {"rule": "errata-and-conflicts", "find": "www.atomicmassgames.com/xwing-documents", "replace": "https://www.xwing.life/rules"},
   {"rule": "game-mode", "find": "www.atomicmassgames.com/xwing-documents", "replace": "https://www.xwing.life/points"},
@@ -12,6 +12,11 @@
   {"rule": "scenarios", "find": "atomicmassgames.com/xwing-documents", "replace": "https://www.xwing.life/rules"},
   {"rule": "rulebook-mission-points", "find": "atomicmassgames.com/xwing-documents", "replace": "https://www.xwing.life/rules"},
   {"rule": "setup", "find": "or use a game mat, such as the Fantasy Flight Games Starfield Game Mat.", "replace": "or use a 3 ft x 3 ft game mat."},
-  {"rule": "environment-victory-counters", "find": "© & Lucasfilm Ltd. No part of this product may be used without specific written permission. Atomic Mass Games and logo are TM of Atomic Mass Games. Atomic", "replace": ""}
+  {"rule": "environment-victory-counters", "find": "© & Lucasfilm Ltd. No part of this product may be used without specific written permission. Atomic Mass Games and logo are TM of Atomic Mass Games. Atomic", "replace": ""},
+  {"rule": "game-mode", "find": "The two most common game modes are Standard and Extended.", "replace": "The two most common game modes are Standard and Epic."},
+  {"rule": "game-mode", "find": "squad buildilng", "replace": "squad building"},
+  {"rule": "environment-victory-counters", "find": "victoRy coUnteRs", "replace": "victory counters"},
+  {"rule": "environment-victory-counters", "find": "{objective}{objective}", "replace": "{objective}"},
+  {"rule": "appendix-environment-cards", "find": "enviRonment caRds", "replace": "Environment cards"}
  ]
 }
