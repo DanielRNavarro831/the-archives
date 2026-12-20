@@ -825,6 +825,66 @@
   "h": 392
  },
  {
+  "file": "rr-p27-3.webp",
+  "page": 27,
+  "bbox": [
+   43,
+   72,
+   299,
+   267
+  ],
+  "col": 0,
+  "fullWidth": false,
+  "caption": "",
+  "w": 534,
+  "h": 407
+ },
+ {
+  "file": "rr-p27-4.webp",
+  "page": 27,
+  "bbox": [
+   322,
+   76,
+   552,
+   200
+  ],
+  "col": 1,
+  "fullWidth": false,
+  "caption": "",
+  "w": 477,
+  "h": 259
+ },
+ {
+  "file": "rr-p27-5.webp",
+  "page": 27,
+  "bbox": [
+   92,
+   598,
+   246,
+   714
+  ],
+  "col": 0,
+  "fullWidth": false,
+  "caption": "",
+  "w": 319,
+  "h": 236
+ },
+ {
+  "file": "rr-p27-6.webp",
+  "page": 27,
+  "bbox": [
+   390,
+   570,
+   500,
+   678
+  ],
+  "col": 1,
+  "fullWidth": false,
+  "caption": "",
+  "w": 227,
+  "h": 223
+ },
+ {
   "file": "rr-p28-1.webp",
   "page": 28,
   "bbox": [

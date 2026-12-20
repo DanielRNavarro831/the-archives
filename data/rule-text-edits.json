@@ -17,6 +17,7 @@
   {"rule": "game-mode", "find": "squad buildilng", "replace": "squad building"},
   {"rule": "environment-victory-counters", "find": "victoRy coUnteRs", "replace": "victory counters"},
   {"rule": "environment-victory-counters", "find": "{objective}{objective}", "replace": "{objective}"},
-  {"rule": "appendix-environment-cards", "find": "enviRonment caRds", "replace": "Environment cards"}
+  {"rule": "appendix-environment-cards", "find": "enviRonment caRds", "replace": "Environment cards"},
+  {"rule": "victory-counters", "find": "in the playea,", "replace": "in the play area,"}
  ]
 }

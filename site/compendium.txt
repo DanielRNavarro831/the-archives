@@ -2785,7 +2785,7 @@ CONTENTS
 §157  VICTORY COUNTERS
 ========================================================================
 [Rules Reference v1.4.6, p. 23 — Glossary]
-157.1  Some scenarios have victory counters that are used as markers in the playea, used to track progress, or scored for completing goals during play.
+157.1  Some scenarios have victory counters that are used as markers in the play area, used to track progress, or scored for completing goals during play.
 157.2  [FIGURE — see the site or the PDF, p. 23]
 
 ========================================================================
@@ -2921,6 +2921,7 @@ CONTENTS
 ========================================================================
 [Rules Reference v1.4.6, p. 27 — Appendix: Examples]
 172.1  Types: Obstacle These are three examples of asteroids.
+172.2  [FIGURE — see the site or the PDF, p. 27]
 
 ========================================================================
 §173  DEBRIS CLOUDS
@@ -2934,12 +2935,14 @@ CONTENTS
 ========================================================================
 [Rules Reference v1.4.6, p. 27 — Appendix: Examples]
 174.1  Types: Obstacle, Placed
+174.2  [FIGURE — see the site or the PDF, p. 27]
 
 ========================================================================
 §175  CARGO DRIFT
 ========================================================================
 [Rules Reference v1.4.6, p. 27 — Appendix: Examples]
 175.1  Types: Obstacle, Placed Cargo drift is an asteroid.
+175.2  [FIGURE — see the site or the PDF, p. 27]
 
 ========================================================================
 §176  GAS CLOUDS
@@ -2953,6 +2956,7 @@ CONTENTS
 ========================================================================
 [Rules Reference v1.4.6, p. 27 — Appendix: Examples]
 177.1  Types: Obstacle, Placed When this object is dropped, fit the tab between the ship’s rear guides.
+177.2  [FIGURE — see the site or the PDF, p. 27]
 
 ========================================================================
 §178  BUZZ DROID SWARM
