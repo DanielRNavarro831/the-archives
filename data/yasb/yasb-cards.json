@@ -1,7 +1,7 @@
 {
  "source": "YASB (https://yasb.app) — github.com/raithos/xwing, MIT License",
- "commit": "b25222836fb66b0196b91291a386811eff0484f0",
- "importedAt": "2026-11-27",
+ "commit": "5ddc2426ec6abe6801d7a14b2d6b5b09ab3fd456",
+ "importedAt": "2026-12-20",
  "ships": {
   "T-65 X-wing": {
    "name": "T-65 X-wing",
@@ -6448,6 +6448,343 @@
     ]
    ]
   },
+  "Omicron-class Attack Shuttle": {
+   "name": "Omicron-class Attack Shuttle",
+   "factions": [
+    "Scum and Villainy",
+    "Galactic Republic"
+   ],
+   "attack": 3,
+   "attackb": 2,
+   "agility": 1,
+   "hull": 6,
+   "shields": 4,
+   "base": "Large",
+   "chassis": "Explosion with Wings",
+   "actions": [
+    "Focus",
+    "Lock",
+    "R-Barrel Roll",
+    "Reinforce"
+   ],
+   "maneuvers": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     1,
+     2,
+     2,
+     0
+    ],
+    [
+     3,
+     3,
+     2,
+     3,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     0,
+     0,
+     3
+    ]
+   ]
+  },
+  "Resistance Racer": {
+   "name": "Resistance Racer",
+   "factions": [
+    "Resistance"
+   ],
+   "attack": 2,
+   "agility": 2,
+   "hull": 6,
+   "shields": 0,
+   "actions": [
+    "Focus",
+    "Evade",
+    "Barrel Roll",
+    "Slam"
+   ],
+   "maneuvers": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     2,
+     2,
+     2,
+     3,
+     0,
+     0,
+     0,
+     3,
+     3
+    ],
+    [
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "First Order TIE/rb Heavy": {
+   "name": "First Order TIE/rb Heavy",
+   "factions": [
+    "First Order"
+   ],
+   "attackt": 2,
+   "agility": 1,
+   "hull": 6,
+   "shields": 2,
+   "base": "Medium",
+   "chassis": "Automated Cannons",
+   "actions": [
+    "Focus",
+    "Reinforce",
+    "Lock",
+    "R-Barrel Roll"
+   ],
+   "maneuvers": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     2,
+     1,
+     2,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     2,
+     2,
+     2,
+     3,
+     0,
+     0,
+     0,
+     3,
+     3
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "Sheathipede I-class Shuttle": {
+   "name": "Sheathipede I-class Shuttle",
+   "icon": "sheathipede1classshuttle",
+   "factions": [
+    "Separatist Alliance"
+   ],
+   "attack": 2,
+   "attackb": 2,
+   "agility": 2,
+   "hull": 4,
+   "shields": 1,
+   "actions": [
+    "Focus",
+    "Coordinate"
+   ],
+   "maneuvers": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     2,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     2,
+     1,
+     2,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
   "CR90 Corellian Corvette": {
    "name": "CR90 Corellian Corvette",
    "icon": "cr90corvette",
@@ -6988,7 +7325,7 @@
    "ship": "T-65 X-wing",
    "skill": 6,
    "points": 14,
-   "loadout": 13,
+   "loadout": 9,
    "slots": [
     "Talent",
     "Torpedo",
@@ -7023,7 +7360,7 @@
    "ship": "T-65 X-wing",
    "skill": 3,
    "points": 10,
-   "loadout": 7,
+   "loadout": 8,
    "slots": [
     "Torpedo",
     "Astromech",
@@ -7180,7 +7517,7 @@
    "ship": "TIE/ln Fighter",
    "skill": 2,
    "points": 6,
-   "loadout": 4,
+   "loadout": 1,
    "keyword": [
     "Clone"
    ],
@@ -7197,18 +7534,19 @@
    "faction": "Rebel Alliance",
    "ship": "BTL-S8 K-wing",
    "skill": 4,
-   "points": 12,
-   "loadout": 16,
+   "points": 13,
+   "loadout": 23,
    "slots": [
     "Talent",
     "Torpedo",
-    "Missile",
     "Missile",
     "Gunner",
     "Crew",
     "Device",
     "Device",
-    "Modification"
+    "Modification",
+    "Modification",
+    "Configuration"
    ]
   },
   {
@@ -7219,16 +7557,17 @@
    "ship": "BTL-S8 K-wing",
    "skill": 3,
    "points": 12,
-   "loadout": 14,
+   "loadout": 12,
    "slots": [
     "Torpedo",
-    "Missile",
     "Missile",
     "Gunner",
     "Crew",
     "Device",
     "Device",
-    "Modification"
+    "Modification",
+    "Modification",
+    "Configuration"
    ]
   },
   {
@@ -7242,17 +7581,18 @@
    "faction": "Rebel Alliance",
    "ship": "BTL-S8 K-wing",
    "skill": 2,
-   "points": 11,
-   "loadout": 12,
+   "points": 10,
+   "loadout": 5,
    "slots": [
     "Torpedo",
-    "Missile",
     "Missile",
     "Gunner",
     "Crew",
     "Device",
     "Device",
-    "Modification"
+    "Modification",
+    "Modification",
+    "Configuration"
    ]
   },
   {
@@ -7351,7 +7691,7 @@
    "ship": "BTL-A4 Y-wing",
    "skill": 4,
    "points": 9,
-   "loadout": 12,
+   "loadout": 14,
    "slots": [
     "Talent",
     "Turret",
@@ -7419,8 +7759,8 @@
    "faction": "Rebel Alliance",
    "ship": "BTL-A4 Y-wing",
    "skill": 2,
-   "points": 7,
-   "loadout": 4,
+   "points": 8,
+   "loadout": 6,
    "slots": [
     "Turret",
     "Torpedo",
@@ -7800,10 +8140,9 @@
    "ship": "HWK-290 Light Freighter",
    "skill": 2,
    "points": 7,
-   "loadout": 5,
+   "loadout": 4,
    "slots": [
     "Crew",
-    "Device",
     "Device",
     "Modification"
    ]
@@ -7833,7 +8172,7 @@
    "ship": "RZ-1 A-wing",
    "skill": 3,
    "points": 9,
-   "loadout": 10,
+   "loadout": 11,
    "slots": [
     "Talent",
     "Missile",
@@ -7848,10 +8187,9 @@
    "ship": "RZ-1 A-wing",
    "skill": 3,
    "points": 8,
-   "loadout": 6,
+   "loadout": 11,
    "slots": [
     "Talent",
-    "Missile",
     "Modification",
     "Configuration"
    ]
@@ -7863,7 +8201,7 @@
    "ship": "RZ-1 A-wing",
    "skill": 1,
    "points": 7,
-   "loadout": 1,
+   "loadout": 4,
    "slots": [
     "Talent",
     "Missile",
@@ -7879,7 +8217,7 @@
    "ship": "Z-95-AF4 Headhunter",
    "skill": 5,
    "points": 8,
-   "loadout": 9,
+   "loadout": 7,
    "slots": [
     "Talent",
     "Missile",
@@ -8012,7 +8350,7 @@
     "Spectre"
    ],
    "force": 2,
-   "points": 18,
+   "points": 19,
    "loadout": 20,
    "slots": [
     "Force",
@@ -8034,7 +8372,7 @@
    "ship": "VCX-100 Light Freighter",
    "skill": 2,
    "points": 16,
-   "loadout": 12,
+   "loadout": 14,
    "keyword": [
     "Droid",
     "Spectre"
@@ -8056,8 +8394,8 @@
    "faction": "Rebel Alliance",
    "ship": "VCX-100 Light Freighter",
    "skill": 2,
-   "points": 15,
-   "loadout": 9,
+   "points": 16,
+   "loadout": 17,
    "slots": [
     "Torpedo",
     "Sensor",
@@ -8241,7 +8579,7 @@
    "ship": "A/SF-01 B-wing",
    "skill": 4,
    "points": 12,
-   "loadout": 12,
+   "loadout": 16,
    "slots": [
     "Talent",
     "Sensor",
@@ -8279,8 +8617,8 @@
    "faction": "Rebel Alliance",
    "ship": "A/SF-01 B-wing",
    "skill": 3,
-   "points": 12,
-   "loadout": 16,
+   "points": 11,
+   "loadout": 15,
    "slots": [
     "Talent",
     "Sensor",
@@ -8504,7 +8842,7 @@
    "faction": "Scum and Villainy",
    "ship": "BTL-A4 Y-wing",
    "skill": 4,
-   "points": 10,
+   "points": 11,
    "loadout": 10,
    "slots": [
     "Talent",
@@ -8523,7 +8861,7 @@
    "ship": "BTL-A4 Y-wing",
    "skill": 2,
    "points": 9,
-   "loadout": 12,
+   "loadout": 13,
    "slots": [
     "Turret",
     "Missile",
@@ -8539,8 +8877,8 @@
    "faction": "Scum and Villainy",
    "ship": "BTL-A4 Y-wing",
    "skill": 1,
-   "points": 7,
-   "loadout": 4,
+   "points": 8,
+   "loadout": 6,
    "slots": [
     "Turret",
     "Missile",
@@ -8725,7 +9063,7 @@
    "ship": "Fang Fighter",
    "skill": 5,
    "points": 12,
-   "loadout": 8,
+   "loadout": 9,
    "keyword": [
     "Mandalorian"
    ],
@@ -8859,8 +9197,8 @@
    "faction": "Scum and Villainy",
    "ship": "Firespray-class Patrol Craft",
    "skill": 4,
-   "points": 15,
-   "loadout": 12,
+   "points": 16,
+   "loadout": 13,
    "slots": [
     "Talent",
     "Cannon",
@@ -8891,8 +9229,7 @@
     "Crew",
     "Device",
     "Illicit",
-    "Modification",
-    "Title"
+    "Modification"
    ]
   },
   {
@@ -8920,8 +9257,8 @@
    "faction": "Scum and Villainy",
    "ship": "Firespray-class Patrol Craft",
    "skill": 2,
-   "points": 14,
-   "loadout": 6,
+   "points": 15,
+   "loadout": 8,
    "keyword": [
     "Bounty Hunter"
    ],
@@ -9005,7 +9342,7 @@
    "faction": "Scum and Villainy",
    "ship": "HWK-290 Light Freighter",
    "skill": 3,
-   "points": 11,
+   "points": 12,
    "loadout": 8,
    "slots": [
     "Talent",
@@ -9220,7 +9557,7 @@
    "ship": "Kihraxz Fighter",
    "skill": 3,
    "points": 10,
-   "loadout": 9,
+   "loadout": 12,
    "slots": [
     "Talent",
     "Missile",
@@ -9237,7 +9574,7 @@
    "ship": "Kihraxz Fighter",
    "skill": 2,
    "points": 9,
-   "loadout": 4,
+   "loadout": 6,
    "slots": [
     "Missile",
     "Illicit",
@@ -9462,7 +9799,7 @@
    "ship": "M3-A Interceptor",
    "skill": 3,
    "points": 8,
-   "loadout": 10,
+   "loadout": 13,
    "slots": [
     "Talent",
     "Illicit",
@@ -9478,7 +9815,7 @@
    "ship": "M3-A Interceptor",
    "skill": 2,
    "points": 8,
-   "loadout": 10,
+   "loadout": 13,
    "slots": [
     "Illicit",
     "Modification",
@@ -9669,7 +10006,7 @@
    "ship": "StarViper-class Attack Platform",
    "skill": 4,
    "points": 12,
-   "loadout": 18,
+   "loadout": 19,
    "slots": [
     "Talent",
     "Sensor",
@@ -9687,7 +10024,7 @@
    "faction": "Scum and Villainy",
    "ship": "StarViper-class Attack Platform",
    "skill": 4,
-   "points": 10,
+   "points": 11,
    "loadout": 10,
    "keyword": [
     "Bounty Hunter"
@@ -9708,7 +10045,7 @@
    "ship": "StarViper-class Attack Platform",
    "skill": 3,
    "points": 11,
-   "loadout": 11,
+   "loadout": 13,
    "slots": [
     "Talent",
     "Sensor",
@@ -9725,7 +10062,7 @@
    "ship": "StarViper-class Attack Platform",
    "skill": 2,
    "points": 10,
-   "loadout": 9,
+   "loadout": 7,
    "slots": [
     "Sensor",
     "Tech",
@@ -9742,8 +10079,8 @@
    "ship": "YV-666 Light Freighter",
    "skill": 4,
    "charge": 2,
-   "points": 15,
-   "loadout": 13,
+   "points": 16,
+   "loadout": 15,
    "slots": [
     "Talent",
     "Crew",
@@ -9940,8 +10277,8 @@
    "faction": "Galactic Empire",
    "ship": "Alpha-Class Star Wing",
    "skill": 3,
-   "points": 11,
-   "loadout": 19,
+   "points": 10,
+   "loadout": 17,
    "slots": [
     "Talent",
     "Sensor",
@@ -9958,7 +10295,7 @@
    "ship": "Alpha-Class Star Wing",
    "skill": 2,
    "points": 9,
-   "loadout": 9,
+   "loadout": 13,
    "slots": [
     "Sensor",
     "Missile",
@@ -9992,8 +10329,8 @@
    "faction": "Galactic Empire",
    "ship": "Lambda-class T-4a Shuttle",
    "skill": 3,
-   "points": 10,
-   "loadout": 5,
+   "points": 11,
+   "loadout": 7,
    "slots": [
     "Sensor",
     "Cannon",
@@ -10045,8 +10382,8 @@
    "faction": "Galactic Empire",
    "ship": "TIE Advanced v1",
    "skill": 5,
-   "points": 13,
-   "loadout": 15,
+   "points": 12,
+   "loadout": 14,
    "force": 2,
    "keyword": [
     "Dark Side"
@@ -10067,7 +10404,7 @@
    "ship": "TIE Advanced v1",
    "skill": 4,
    "points": 11,
-   "loadout": 13,
+   "loadout": 17,
    "force": 2,
    "keyword": [
     "Dark Side"
@@ -10086,7 +10423,7 @@
    "ship": "TIE Advanced v1",
    "skill": 3,
    "points": 10,
-   "loadout": 13,
+   "loadout": 15,
    "force": 1,
    "keyword": [
     "Dark Side"
@@ -10104,12 +10441,11 @@
    "faction": "Galactic Empire",
    "ship": "TIE Advanced v1",
    "skill": 3,
-   "points": 9,
-   "loadout": 10,
+   "points": 8,
+   "loadout": 8,
    "slots": [
     "Talent",
     "Sensor",
-    "Missile",
     "Modification"
    ]
   },
@@ -10251,7 +10587,7 @@
    "ship": "TIE/in Interceptor",
    "skill": 4,
    "points": 9,
-   "loadout": 6,
+   "loadout": 8,
    "slots": [
     "Talent",
     "Modification",
@@ -10265,7 +10601,7 @@
    "ship": "TIE/in Interceptor",
    "skill": 1,
    "points": 8,
-   "loadout": 1,
+   "loadout": 2,
    "slots": [
     "Modification",
     "Configuration"
@@ -10339,7 +10675,7 @@
    "ship": "TIE/ag Aggressor",
    "skill": 4,
    "points": 9,
-   "loadout": 15,
+   "loadout": 17,
    "slots": [
     "Talent",
     "Sensor",
@@ -10358,7 +10694,7 @@
    "ship": "TIE/ag Aggressor",
    "skill": 2,
    "points": 9,
-   "loadout": 17,
+   "loadout": 19,
    "slots": [
     "Sensor",
     "Turret",
@@ -10375,7 +10711,7 @@
    "ship": "TIE/ag Aggressor",
    "skill": 3,
    "points": 8,
-   "loadout": 9,
+   "loadout": 10,
    "slots": [
     "Talent",
     "Sensor",
@@ -10393,12 +10729,10 @@
    "ship": "TIE/ag Aggressor",
    "skill": 2,
    "points": 7,
-   "loadout": 6,
+   "loadout": 8,
    "slots": [
     "Sensor",
     "Turret",
-    "Missile",
-    "Missile",
     "Gunner",
     "Modification"
    ]
@@ -10579,7 +10913,7 @@
    "faction": "Galactic Empire",
    "ship": "TIE/ph Phantom",
    "skill": 4,
-   "points": 13,
+   "points": 12,
    "loadout": 15,
    "slots": [
     "Talent",
@@ -10633,6 +10967,7 @@
     "Talent",
     "Torpedo",
     "Missile",
+    "Gunner",
     "Device",
     "Device",
     "Modification"
@@ -10651,6 +10986,7 @@
     "Talent",
     "Torpedo",
     "Missile",
+    "Gunner",
     "Device",
     "Device",
     "Modification"
@@ -10669,6 +11005,7 @@
     "Talent",
     "Torpedo",
     "Missile",
+    "Gunner",
     "Device",
     "Device",
     "Modification"
@@ -10715,7 +11052,7 @@
    "ship": "TIE/sa Bomber",
    "skill": 2,
    "points": 8,
-   "loadout": 8,
+   "loadout": 11,
    "slots": [
     "Torpedo",
     "Missile",
@@ -10731,11 +11068,12 @@
    "faction": "Galactic Empire",
    "ship": "TIE/sk Striker",
    "skill": 4,
-   "points": 10,
-   "loadout": 12,
+   "points": 9,
+   "loadout": 7,
    "slots": [
     "Gunner",
-    "Device"
+    "Device",
+    "Modification"
    ]
   },
   {
@@ -10761,8 +11099,8 @@
    "faction": "Galactic Empire",
    "ship": "TIE/sk Striker",
    "skill": 5,
-   "points": 11,
-   "loadout": 19,
+   "points": 10,
+   "loadout": 15,
    "slots": [
     "Talent",
     "Gunner",
@@ -10778,7 +11116,7 @@
    "ship": "TIE/sk Striker",
    "skill": 3,
    "points": 9,
-   "loadout": 10,
+   "loadout": 12,
    "slots": [
     "Talent",
     "Gunner",
@@ -10808,7 +11146,7 @@
    "ship": "VT-49 Decimator",
    "skill": 5,
    "points": 19,
-   "loadout": 27,
+   "loadout": 29,
    "slots": [
     "Talent",
     "Torpedo",
@@ -10849,7 +11187,7 @@
    "ship": "VT-49 Decimator",
    "skill": 2,
    "points": 16,
-   "loadout": 9,
+   "loadout": 12,
    "slots": [
     "Torpedo",
     "Crew",
@@ -10931,7 +11269,7 @@
    "recurring": 1,
    "charge": 1,
    "points": 6,
-   "loadout": 2,
+   "loadout": 1,
    "slots": [
     "Modification"
    ]
@@ -10943,8 +11281,8 @@
    "faction": "Galactic Empire",
    "ship": "TIE/ln Fighter",
    "skill": 4,
-   "points": 9,
-   "loadout": 17,
+   "points": 8,
+   "loadout": 15,
    "slots": [
     "Talent",
     "Sensor",
@@ -10978,7 +11316,7 @@
    "ship": "TIE/ln Fighter",
    "skill": 4,
    "points": 8,
-   "loadout": 11,
+   "loadout": 12,
    "slots": [
     "Talent",
     "Sensor",
@@ -10994,8 +11332,8 @@
    "faction": "Galactic Empire",
    "ship": "TIE/ln Fighter",
    "skill": 3,
-   "points": 8,
-   "loadout": 11,
+   "points": 7,
+   "loadout": 8,
    "slots": [
     "Talent",
     "Modification"
@@ -11009,8 +11347,9 @@
    "ship": "TIE/ln Fighter",
    "skill": 2,
    "points": 8,
-   "loadout": 9,
+   "loadout": 14,
    "slots": [
+    "Modification",
     "Modification"
    ]
   },
@@ -11021,10 +11360,9 @@
    "ship": "TIE/ln Fighter",
    "skill": 3,
    "points": 6,
-   "loadout": 4,
+   "loadout": 5,
    "slots": [
-    "Talent",
-    "Modification"
+    "Talent"
    ]
   },
   {
@@ -11033,8 +11371,8 @@
    "faction": "Galactic Empire",
    "ship": "TIE/ln Fighter",
    "skill": 2,
-   "points": 5,
-   "loadout": 0,
+   "points": 6,
+   "loadout": 6,
    "slots": [
     "Modification"
    ]
@@ -11056,7 +11394,7 @@
    "ship": "HWK-290 Light Freighter",
    "skill": 1,
    "points": 7,
-   "loadout": 5,
+   "loadout": 4,
    "slots": [
     "Crew",
     "Device",
@@ -11098,11 +11436,10 @@
    "ship": "TIE/fo Fighter",
    "skill": 6,
    "points": 10,
-   "loadout": 9,
+   "loadout": 10,
    "slots": [
     "Talent",
     "Sensor",
-    "Missile",
     "Tech",
     "Modification",
     "Modification"
@@ -11120,7 +11457,7 @@
    "ship": "TIE/fo Fighter",
    "skill": 2,
    "points": 8,
-   "loadout": 9,
+   "loadout": 13,
    "slots": [
     "Talent",
     "Sensor",
@@ -11238,7 +11575,7 @@
    "ship": "TIE/sf Fighter",
    "skill": 4,
    "points": 11,
-   "loadout": 15,
+   "loadout": 17,
    "slots": [
     "Talent",
     "Sensor",
@@ -11306,7 +11643,7 @@
    "ship": "Scavenged YT-1300",
    "skill": 6,
    "points": 18,
-   "loadout": 19,
+   "loadout": 20,
    "slots": [
     "Talent",
     "Missile",
@@ -11380,7 +11717,7 @@
    "ship": "Modified TIE/ln Fighter",
    "skill": 3,
    "points": 8,
-   "loadout": 11,
+   "loadout": 12,
    "slots": [
     "Talent",
     "Modification",
@@ -11606,7 +11943,7 @@
    "ship": "TIE/fo Fighter",
    "skill": 4,
    "points": 10,
-   "loadout": 14,
+   "loadout": 16,
    "slots": [
     "Talent",
     "Sensor",
@@ -11638,7 +11975,7 @@
    "ship": "TIE/fo Fighter",
    "skill": 4,
    "points": 8,
-   "loadout": 10,
+   "loadout": 12,
    "slots": [
     "Talent",
     "Sensor",
@@ -11654,7 +11991,7 @@
    "ship": "TIE/fo Fighter",
    "skill": 1,
    "points": 7,
-   "loadout": 5,
+   "loadout": 7,
    "slots": [
     "Sensor",
     "Tech",
@@ -11687,7 +12024,7 @@
    "ship": "TIE/fo Fighter",
    "skill": 3,
    "points": 8,
-   "loadout": 9,
+   "loadout": 11,
    "slots": [
     "Talent",
     "Sensor",
@@ -11727,7 +12064,7 @@
    "ship": "RZ-2 A-wing",
    "skill": 4,
    "points": 9,
-   "loadout": 10,
+   "loadout": 12,
    "slots": [
     "Talent",
     "Talent",
@@ -11743,8 +12080,8 @@
    "faction": "Resistance",
    "ship": "RZ-2 A-wing",
    "skill": 3,
-   "points": 10,
-   "loadout": 15,
+   "points": 9,
+   "loadout": 12,
    "slots": [
     "Talent",
     "Talent",
@@ -11835,7 +12172,7 @@
    "skill": 4,
    "force": 1,
    "points": 10,
-   "loadout": 10,
+   "loadout": 12,
    "keyword": [
     "Jedi",
     "Light Side"
@@ -11857,7 +12194,7 @@
    "skill": 3,
    "force": 2,
    "points": 10,
-   "loadout": 8,
+   "loadout": 11,
    "keyword": [
     "Jedi",
     "Light Side"
@@ -12003,7 +12340,7 @@
    "faction": "First Order",
    "ship": "TIE/vn Silencer",
    "skill": 3,
-   "points": 14,
+   "points": 13,
    "loadout": 17,
    "slots": [
     "Tech",
@@ -12021,7 +12358,7 @@
    "ship": "TIE/vn Silencer",
    "skill": 4,
    "points": 13,
-   "loadout": 10,
+   "loadout": 12,
    "slots": [
     "Talent",
     "Tech",
@@ -12070,7 +12407,7 @@
    "ship": "TIE/vn Silencer",
    "skill": 4,
    "points": 12,
-   "loadout": 7,
+   "loadout": 10,
    "slots": [
     "Talent",
     "Tech",
@@ -12257,7 +12594,7 @@
    "ship": "T-70 X-wing",
    "skill": 4,
    "points": 12,
-   "loadout": 11,
+   "loadout": 12,
    "slots": [
     "Talent",
     "Astromech",
@@ -12311,7 +12648,7 @@
    "ship": "RZ-2 A-wing",
    "skill": 3,
    "points": 9,
-   "loadout": 10,
+   "loadout": 11,
    "slots": [
     "Talent",
     "Talent",
@@ -12327,11 +12664,10 @@
    "ship": "RZ-2 A-wing",
    "skill": 1,
    "points": 8,
-   "loadout": 4,
+   "loadout": 6,
    "slots": [
     "Talent",
     "Tech",
-    "Missile",
     "Modification"
    ]
   },
@@ -12553,8 +12889,8 @@
    "ship": "Delta-7 Aethersprite",
    "skill": 4,
    "force": 3,
-   "points": 10,
-   "loadout": 8,
+   "points": 11,
+   "loadout": 9,
    "keyword": [
     "Jedi",
     "Light Side"
@@ -12576,7 +12912,7 @@
    "ship": "V-19 Torrent Starfighter",
    "skill": 4,
    "points": 7,
-   "loadout": 7,
+   "loadout": 9,
    "keyword": [
     "Clone"
    ],
@@ -12594,8 +12930,8 @@
    "faction": "Galactic Republic",
    "ship": "V-19 Torrent Starfighter",
    "skill": 5,
-   "points": 9,
-   "loadout": 16,
+   "points": 8,
+   "loadout": 10,
    "keyword": [
     "Clone"
    ],
@@ -12614,7 +12950,7 @@
    "ship": "V-19 Torrent Starfighter",
    "skill": 3,
    "points": 8,
-   "loadout": 12,
+   "loadout": 16,
    "keyword": [
     "Clone"
    ],
@@ -12633,7 +12969,7 @@
    "ship": "V-19 Torrent Starfighter",
    "skill": 3,
    "points": 7,
-   "loadout": 7,
+   "loadout": 9,
    "keyword": [
     "Clone"
    ],
@@ -12652,7 +12988,7 @@
    "ship": "V-19 Torrent Starfighter",
    "skill": 2,
    "points": 8,
-   "loadout": 8,
+   "loadout": 12,
    "keyword": [
     "Clone"
    ],
@@ -12668,14 +13004,13 @@
    "faction": "Galactic Republic",
    "ship": "V-19 Torrent Starfighter",
    "skill": 3,
-   "points": 9,
-   "loadout": 12,
+   "points": 7,
+   "loadout": 10,
    "keyword": [
     "Clone"
    ],
    "slots": [
     "Talent",
-    "Missile",
     "Missile",
     "Modification",
     "Modification"
@@ -12693,7 +13028,6 @@
     "Clone"
    ],
    "slots": [
-    "Talent",
     "Missile",
     "Modification",
     "Modification"
@@ -12708,7 +13042,7 @@
    "skill": 4,
    "force": 1,
    "points": 9,
-   "loadout": 9,
+   "loadout": 10,
    "keyword": [
     "Light Side"
    ],
@@ -12729,7 +13063,7 @@
    "ship": "Naboo Royal N-1 Starfighter",
    "skill": 2,
    "points": 7,
-   "loadout": 3,
+   "loadout": 4,
    "slots": [
     "Talent",
     "Torpedo",
@@ -12767,12 +13101,13 @@
    "keyword": [
     "Droid"
    ],
-   "points": 9,
-   "loadout": 9,
+   "points": 8,
+   "loadout": 7,
    "slots": [
     "Device",
     "Device",
-    "Modification"
+    "Modification",
+    "Configuration"
    ]
   },
   {
@@ -12783,12 +13118,13 @@
    "ship": "Hyena-class Droid Bomber",
    "skill": 4,
    "points": 9,
-   "loadout": 12,
+   "loadout": 13,
    "keyword": [
     "Droid"
    ],
    "slots": [
     "Torpedo",
+    "Missile",
     "Device",
     "Modification",
     "Configuration"
@@ -12800,8 +13136,8 @@
    "faction": "Separatist Alliance",
    "ship": "Hyena-class Droid Bomber",
    "skill": 3,
-   "points": 9,
-   "loadout": 14,
+   "points": 8,
+   "loadout": 11,
    "keyword": [
     "Droid"
    ],
@@ -12870,7 +13206,7 @@
    "ship": "Naboo Royal N-1 Starfighter",
    "skill": 1,
    "points": 8,
-   "loadout": 4,
+   "loadout": 5,
    "slots": [
     "Talent",
     "Torpedo",
@@ -12888,8 +13224,8 @@
    "faction": "Galactic Republic",
    "ship": "Naboo Royal N-1 Starfighter",
    "skill": 3,
-   "points": 10,
-   "loadout": 16,
+   "points": 9,
+   "loadout": 13,
    "slots": [
     "Talent",
     "Torpedo",
@@ -12947,7 +13283,7 @@
    "skill": 3,
    "force": 3,
    "points": 14,
-   "loadout": 8,
+   "loadout": 10,
    "keyword": [
     "Dark Side",
     "Sith"
@@ -12971,7 +13307,7 @@
    "faction": "Separatist Alliance",
    "ship": "Sith Infiltrator",
    "skill": 3,
-   "points": 12,
+   "points": 11,
    "loadout": 7,
    "keyword": [
     "Droid"
@@ -12995,7 +13331,7 @@
    "ship": "Sith Infiltrator",
    "skill": 2,
    "points": 12,
-   "loadout": 6,
+   "loadout": 10,
    "slots": [
     "Sensor",
     "Tech",
@@ -13051,8 +13387,8 @@
    "faction": "Galactic Republic",
    "ship": "ARC-170 Starfighter",
    "skill": 3,
-   "points": 10,
-   "loadout": 4,
+   "points": 11,
+   "loadout": 7,
    "keyword": [
     "Clone"
    ],
@@ -13218,8 +13554,8 @@
    "faction": "Resistance",
    "ship": "Resistance Transport Pod",
    "skill": 1,
-   "points": 6,
-   "loadout": 5,
+   "points": 7,
+   "loadout": 8,
    "slots": [
     "Tech",
     "Crew",
@@ -13234,7 +13570,7 @@
    "ship": "Resistance Transport Pod",
    "skill": 3,
    "points": 7,
-   "loadout": 9,
+   "loadout": 11,
    "keyword": [
     "Droid"
    ],
@@ -13252,7 +13588,7 @@
    "ship": "Resistance Transport Pod",
    "skill": 2,
    "points": 10,
-   "loadout": 16,
+   "loadout": 23,
    "slots": [
     "Talent",
     "Tech",
@@ -13268,7 +13604,7 @@
    "ship": "Resistance Transport",
    "skill": 4,
    "points": 11,
-   "loadout": 13,
+   "loadout": 15,
    "slots": [
     "Talent",
     "Tech",
@@ -13289,7 +13625,7 @@
    "ship": "Resistance Transport",
    "skill": 2,
    "points": 9,
-   "loadout": 12,
+   "loadout": 14,
    "slots": [
     "Tech",
     "Cannon",
@@ -13306,8 +13642,8 @@
    "faction": "Separatist Alliance",
    "ship": "Nantex-Class Starfighter",
    "skill": 3,
-   "points": 9,
-   "loadout": 5,
+   "points": 8,
+   "loadout": 4,
    "slots": [
     "Talent",
     "Talent",
@@ -13431,7 +13767,7 @@
    "ship": "BTL-B Y-wing",
    "skill": 3,
    "points": 9,
-   "loadout": 13,
+   "loadout": 11,
    "keyword": [
     "Clone"
    ],
@@ -13452,7 +13788,7 @@
    "ship": "BTL-B Y-wing",
    "skill": 2,
    "points": 8,
-   "loadout": 9,
+   "loadout": 6,
    "keyword": [
     "Clone"
    ],
@@ -13473,7 +13809,7 @@
    "ship": "BTL-B Y-wing",
    "skill": 2,
    "points": 10,
-   "loadout": 20,
+   "loadout": 22,
    "keyword": [
     "Droid"
    ],
@@ -13557,8 +13893,8 @@
    "faction": "Galactic Republic",
    "ship": "BTL-B Y-wing",
    "skill": 5,
-   "points": 11,
-   "loadout": 19,
+   "points": 10,
+   "loadout": 15,
    "keyword": [
     "Clone"
    ],
@@ -13865,8 +14201,8 @@
    "unique": true,
    "skill": 6,
    "ship": "TIE/ba Interceptor",
-   "points": 13,
-   "loadout": 14,
+   "points": 14,
+   "loadout": 18,
    "slots": [
     "Talent",
     "Talent",
@@ -13901,7 +14237,7 @@
    "unique": true,
    "skill": 4,
    "ship": "TIE/ba Interceptor",
-   "points": 10,
+   "points": 11,
    "loadout": 10,
    "slots": [
     "Talent",
@@ -13918,7 +14254,7 @@
    "skill": 3,
    "ship": "TIE/ba Interceptor",
    "points": 9,
-   "loadout": 5,
+   "loadout": 3,
    "slots": [
     "Talent",
     "Tech",
@@ -13951,7 +14287,7 @@
    "skill": 2,
    "ship": "TIE/vn Silencer",
    "points": 13,
-   "loadout": 11,
+   "loadout": 12,
    "slots": [
     "Tech",
     "Torpedo",
@@ -13969,8 +14305,8 @@
    "charge": 1,
    "recurring": 1,
    "ship": "RZ-2 A-wing",
-   "points": 10,
-   "loadout": 8,
+   "points": 11,
+   "loadout": 15,
    "slots": [
     "Talent",
     "Talent",
@@ -13987,8 +14323,8 @@
    "unique": true,
    "skill": 2,
    "ship": "RZ-2 A-wing",
-   "points": 8,
-   "loadout": 5,
+   "points": 9,
+   "loadout": 12,
    "slots": [
     "Talent",
     "Missile",
@@ -14068,7 +14404,7 @@
    "skill": 4,
    "ship": "VCX-100 Light Freighter",
    "points": 17,
-   "loadout": 14,
+   "loadout": 15,
    "keyword": [
     "Spectre"
    ],
@@ -14121,7 +14457,7 @@
    ],
    "ship": "TIE Advanced v1",
    "points": 11,
-   "loadout": 12,
+   "loadout": 14,
    "force": 2,
    "slots": [
     "Force",
@@ -14174,8 +14510,8 @@
    "unique": true,
    "skill": 5,
    "ship": "TIE/sf Fighter",
-   "points": 12,
-   "loadout": 20,
+   "points": 11,
+   "loadout": 15,
    "slots": [
     "Talent",
     "Sensor",
@@ -14353,7 +14689,7 @@
    "skill": 3,
    "ship": "HMP Droid Gunship",
    "points": 10,
-   "loadout": 11,
+   "loadout": 12,
    "keyword": [
     "Droid"
    ],
@@ -14436,7 +14772,7 @@
    "max_per_squad": 2,
    "ship": "HMP Droid Gunship",
    "points": 10,
-   "loadout": 9,
+   "loadout": 11,
    "keyword": [
     "Droid"
    ],
@@ -14482,7 +14818,7 @@
    "recurring": 1,
    "ship": "LAAT/i Gunship",
    "points": 10,
-   "loadout": 5,
+   "loadout": 6,
    "keyword": [
     "Clone"
    ],
@@ -14506,8 +14842,8 @@
    "charge": 2,
    "recurring": 1,
    "ship": "LAAT/i Gunship",
-   "points": 12,
-   "loadout": 13,
+   "points": 13,
+   "loadout": 16,
    "keyword": [
     "Clone"
    ],
@@ -14555,8 +14891,8 @@
    "faction": "Galactic Empire",
    "skill": 1,
    "ship": "TIE/rb Heavy",
-   "points": 9,
-   "loadout": 8,
+   "points": 8,
+   "loadout": 4,
    "slots": [
     "Cannon",
     "Cannon",
@@ -14571,7 +14907,7 @@
    "faction": "Galactic Empire",
    "skill": 3,
    "ship": "TIE/rb Heavy",
-   "points": 10,
+   "points": 9,
    "loadout": 11,
    "slots": [
     "Talent",
@@ -14590,7 +14926,7 @@
    "unique": true,
    "ship": "TIE/rb Heavy",
    "points": 10,
-   "loadout": 13,
+   "loadout": 16,
    "slots": [
     "Cannon",
     "Cannon",
@@ -14607,7 +14943,7 @@
    "unique": true,
    "ship": "TIE/rb Heavy",
    "points": 10,
-   "loadout": 15,
+   "loadout": 18,
    "slots": [
     "Talent",
     "Cannon",
@@ -14625,7 +14961,7 @@
    "skill": 3,
    "ship": "Droid Tri-fighter",
    "points": 9,
-   "loadout": 6,
+   "loadout": 7,
    "slots": [
     "Talent",
     "Sensor",
@@ -14775,8 +15111,8 @@
    "skill": 5,
    "charge": 4,
    "ship": "Firespray-class Patrol Craft",
-   "points": 18,
-   "loadout": 12,
+   "points": 19,
+   "loadout": 14,
    "keyword": [
     "Bounty Hunter"
    ],
@@ -14822,7 +15158,7 @@
    "skill": 2,
    "ship": "Nimbus-class V-wing",
    "points": 7,
-   "loadout": 3,
+   "loadout": 5,
    "slots": [
     "Astromech",
     "Modification",
@@ -14836,7 +15172,7 @@
    "skill": 3,
    "ship": "Nimbus-class V-wing",
    "points": 9,
-   "loadout": 10,
+   "loadout": 17,
    "keyword": [
     "Clone"
    ],
@@ -14869,8 +15205,8 @@
    "skill": 4,
    "unique": true,
    "ship": "Nimbus-class V-wing",
-   "points": 10,
-   "loadout": 17,
+   "points": 9,
+   "loadout": 11,
    "charge": 1,
    "recurring": 1,
    "keyword": [
@@ -14891,7 +15227,7 @@
    "unique": true,
    "ship": "Nimbus-class V-wing",
    "points": 8,
-   "loadout": 7,
+   "loadout": 8,
    "keyword": [
     "Clone"
    ],
@@ -14910,7 +15246,7 @@
    "unique": true,
    "ship": "Nimbus-class V-wing",
    "points": 9,
-   "loadout": 11,
+   "loadout": 13,
    "keyword": [
     "Clone"
    ],
@@ -14928,7 +15264,7 @@
    "skill": 4,
    "ship": "Eta-2 Actis",
    "points": 10,
-   "loadout": 9,
+   "loadout": 11,
    "force": 2,
    "keyword": [
     "Jedi",
@@ -14950,7 +15286,7 @@
    "unique": true,
    "ship": "Eta-2 Actis",
    "points": 10,
-   "loadout": 11,
+   "loadout": 7,
    "force": 3,
    "keyword": [
     "Jedi",
@@ -14973,7 +15309,7 @@
    "unique": true,
    "ship": "Eta-2 Actis",
    "points": 11,
-   "loadout": 11,
+   "loadout": 14,
    "force": 2,
    "keyword": [
     "Jedi",
@@ -14996,7 +15332,7 @@
    "unique": true,
    "ship": "Eta-2 Actis",
    "points": 11,
-   "loadout": 14,
+   "loadout": 10,
    "force": 2,
    "keyword": [
     "Jedi",
@@ -15019,8 +15355,8 @@
    "unique": true,
    "ship": "Eta-2 Actis",
    "force": 3,
-   "points": 11,
-   "loadout": 10,
+   "points": 12,
+   "loadout": 13,
    "keyword": [
     "Jedi",
     "Light Side"
@@ -15043,7 +15379,7 @@
    "force": 3,
    "ship": "Eta-2 Actis",
    "points": 12,
-   "loadout": 13,
+   "loadout": 8,
    "keyword": [
     "Jedi",
     "Light Side",
@@ -15108,10 +15444,9 @@
    "skill": 1,
    "ship": "RZ-2 A-wing",
    "points": 8,
-   "loadout": 5,
+   "loadout": 7,
    "slots": [
     "Talent",
-    "Missile",
     "Tech",
     "Modification"
    ]
@@ -15123,8 +15458,8 @@
    "unique": true,
    "skill": 3,
    "ship": "RZ-2 A-wing",
-   "points": 9,
-   "loadout": 8,
+   "points": 8,
+   "loadout": 7,
    "slots": [
     "Talent",
     "Missile",
@@ -15140,10 +15475,9 @@
    "skill": 4,
    "ship": "RZ-2 A-wing",
    "points": 8,
-   "loadout": 4,
+   "loadout": 7,
    "slots": [
     "Talent",
-    "Missile",
     "Tech",
     "Modification"
    ]
@@ -15311,7 +15645,7 @@
    "ship": "TIE/in Interceptor",
    "skill": 6,
    "points": 11,
-   "loadout": 9,
+   "loadout": 12,
    "slots": [
     "Talent",
     "Modification",
@@ -15381,8 +15715,8 @@
    "faction": "Scum and Villainy",
    "ship": "BTL-A4 Y-wing",
    "skill": 4,
-   "points": 10,
-   "loadout": 14,
+   "points": 9,
+   "loadout": 13,
    "slots": [
     "Talent",
     "Turret",
@@ -15418,7 +15752,7 @@
    "ship": "RZ-1 A-wing",
    "skill": 3,
    "points": 9,
-   "loadout": 12,
+   "loadout": 13,
    "slots": [
     "Talent",
     "Missile",
@@ -15490,8 +15824,8 @@
    "faction": "Galactic Empire",
    "ship": "TIE/in Interceptor",
    "skill": 4,
-   "points": 10,
-   "loadout": 4,
+   "points": 11,
+   "loadout": 9,
    "slots": [
     "Talent",
     "Modification",
@@ -15597,13 +15931,14 @@
    "faction": "Scum and Villainy",
    "ship": "BTL-A4 Y-wing",
    "skill": 2,
-   "points": 8,
-   "loadout": 8,
+   "points": 9,
+   "loadout": 11,
    "slots": [
     "Turret",
     "Torpedo",
     "Astromech",
     "Device",
+    "Tech",
     "Modification"
    ]
   },
@@ -15614,7 +15949,7 @@
    "ship": "BTL-A4 Y-wing",
    "skill": 3,
    "points": 10,
-   "loadout": 16,
+   "loadout": 22,
    "slots": [
     "Turret",
     "Torpedo",
@@ -15946,7 +16281,7 @@
    "ship": "TIE/wi Whisper Modified Interceptor",
    "skill": 4,
    "points": 11,
-   "loadout": 11,
+   "loadout": 13,
    "slots": [
     "Talent",
     "Missile",
@@ -15965,7 +16300,7 @@
    "ship": "TIE/wi Whisper Modified Interceptor",
    "skill": 3,
    "points": 11,
-   "loadout": 13,
+   "loadout": 16,
    "slots": [
     "Talent",
     "Missile",
@@ -16133,7 +16468,7 @@
    "ship": "Fang Fighter",
    "skill": 4,
    "points": 12,
-   "loadout": 13,
+   "loadout": 11,
    "keyword": [
     "Mandalorian"
    ],
@@ -16191,8 +16526,8 @@
    "faction": "Rebel Alliance",
    "ship": "Fang Fighter",
    "skill": 3,
-   "points": 10,
-   "loadout": 8,
+   "points": 11,
+   "loadout": 9,
    "max_per_squad": 2,
    "keyword": [
     "Mandalorian"
@@ -16265,8 +16600,8 @@
    "faction": "Separatist Alliance",
    "ship": "Gauntlet Fighter",
    "skill": 3,
-   "points": 16,
-   "loadout": 16,
+   "points": 17,
+   "loadout": 17,
    "charge": 2,
    "recurring": 1,
    "unique": true,
@@ -16290,7 +16625,7 @@
    "faction": "Separatist Alliance",
    "ship": "Gauntlet Fighter",
    "skill": 2,
-   "points": 15,
+   "points": 16,
    "loadout": 18,
    "unique": true,
    "keyword": [
@@ -16314,7 +16649,7 @@
    "ship": "Gauntlet Fighter",
    "skill": 4,
    "points": 16,
-   "loadout": 20,
+   "loadout": 17,
    "charge": 1,
    "recurring": 1,
    "unique": true,
@@ -16341,7 +16676,7 @@
    "ship": "Gauntlet Fighter",
    "skill": 4,
    "points": 16,
-   "loadout": 22,
+   "loadout": 18,
    "unique": true,
    "keyword": [
     "Mandalorian"
@@ -16364,7 +16699,7 @@
    "faction": "Galactic Republic",
    "ship": "Gauntlet Fighter",
    "skill": 2,
-   "points": 15,
+   "points": 16,
    "loadout": 18,
    "unique": true,
    "keyword": [
@@ -16386,7 +16721,7 @@
    "faction": "Scum and Villainy",
    "ship": "Gauntlet Fighter",
    "skill": 5,
-   "points": 18,
+   "points": 19,
    "loadout": 18,
    "unique": true,
    "force": 3,
@@ -16413,7 +16748,7 @@
    "faction": "Scum and Villainy",
    "ship": "Gauntlet Fighter",
    "skill": 1,
-   "points": 15,
+   "points": 16,
    "loadout": 18,
    "keyword": [
     "Mandalorian"
@@ -16458,7 +16793,7 @@
    "ship": "Gauntlet Fighter",
    "skill": 3,
    "points": 16,
-   "loadout": 20,
+   "loadout": 18,
    "unique": true,
    "keyword": [
     "Mandalorian"
@@ -16480,7 +16815,7 @@
    "faction": "Galactic Empire",
    "ship": "Gauntlet Fighter",
    "skill": 2,
-   "points": 15,
+   "points": 16,
    "loadout": 18,
    "keyword": [
     "Mandalorian"
@@ -16502,7 +16837,7 @@
    "ship": "Gauntlet Fighter",
    "skill": 3,
    "points": 17,
-   "loadout": 20,
+   "loadout": 18,
    "charge": 2,
    "recurring": 1,
    "unique": true,
@@ -16526,7 +16861,7 @@
    "faction": "Rebel Alliance",
    "ship": "Gauntlet Fighter",
    "skill": 2,
-   "points": 15,
+   "points": 16,
    "loadout": 18,
    "unique": true,
    "keyword": [
@@ -16602,7 +16937,7 @@
    "ship": "ST-70 Assault Ship",
    "skill": 5,
    "points": 15,
-   "loadout": 10,
+   "loadout": 11,
    "unique": true,
    "keyword": [
     "Droid"
@@ -16686,7 +17021,7 @@
    "skill": 5,
    "force": 2,
    "points": 14,
-   "loadout": 8,
+   "loadout": 10,
    "keyword": [
     "Jedi",
     "Light Side"
@@ -16706,8 +17041,8 @@
    "ship": "Delta-7b Aethersprite",
    "skill": 4,
    "force": 2,
-   "points": 13,
-   "loadout": 8,
+   "points": 12,
+   "loadout": 6,
    "keyword": [
     "Jedi",
     "Light Side"
@@ -16728,7 +17063,7 @@
    "skill": 4,
    "force": 3,
    "points": 13,
-   "loadout": 9,
+   "loadout": 8,
    "keyword": [
     "Jedi",
     "Light Side"
@@ -16830,7 +17165,7 @@
    "skill": 3,
    "force": 1,
    "points": 11,
-   "loadout": 4,
+   "loadout": 6,
    "keyword": [
     "Jedi",
     "Light Side"
@@ -16872,7 +17207,7 @@
    "charge": 2,
    "recurring": 1,
    "points": 12,
-   "loadout": 20,
+   "loadout": 16,
    "keyword": [
     "Bounty Hunter"
    ],
@@ -16916,7 +17251,7 @@
    "ship": "Rogue-class Starfighter",
    "skill": 1,
    "points": 10,
-   "loadout": 12,
+   "loadout": 14,
    "keyword": [
     "Bounty Hunter"
    ],
@@ -17026,7 +17361,6 @@
     "Droid"
    ],
    "slots": [
-    "Talent",
     "Cannon",
     "Cannon",
     "Modification",
@@ -17121,8 +17455,8 @@
    "faction": "Galactic Republic",
    "ship": "Clone Z-95 Headhunter",
    "skill": 4,
-   "points": 8,
-   "loadout": 12,
+   "points": 9,
+   "loadout": 21,
    "keyword": [
     "Clone"
    ],
@@ -17233,15 +17567,14 @@
    "faction": "Galactic Republic",
    "ship": "Clone Z-95 Headhunter",
    "skill": 3,
-   "points": 8,
-   "loadout": 11,
+   "points": 7,
+   "loadout": 9,
    "keyword": [
     "Clone"
    ],
    "slots": [
     "Talent",
     "Sensor",
-    "Modification",
     "VersatileShip"
    ]
   },
@@ -17285,7 +17618,7 @@
    "faction": "Rebel Alliance",
    "ship": "T-65 X-wing",
    "skill": 5,
-   "points": 15,
+   "points": 16,
    "force": 2,
    "chassis": "Hope",
    "upgrades": [
@@ -17303,7 +17636,7 @@
    "faction": "Rebel Alliance",
    "ship": "T-65 X-wing",
    "skill": 4,
-   "points": 12,
+   "points": 11,
    "chassis": "Hope",
    "upgrades": [
     "Adv. Proton Torpedoes",
@@ -17336,7 +17669,7 @@
    "faction": "Rebel Alliance",
    "ship": "T-65 X-wing",
    "skill": 5,
-   "points": 13,
+   "points": 15,
    "chassis": "Hope",
    "upgrades": [
     "Attack Speed (BoY)",
@@ -17435,7 +17768,7 @@
    "faction": "Galactic Empire",
    "ship": "TIE Advanced x1",
    "skill": 6,
-   "points": 17,
+   "points": 18,
    "force": 3,
    "keyword": [
     "Dark Side",
@@ -17512,7 +17845,7 @@
    "skill": 1,
    "charge": 1,
    "recurring": 1,
-   "points": 7,
+   "points": 8,
    "ship_override": {
     "hull": 4,
     "actions": [
@@ -17772,7 +18105,7 @@
    "faction": "Galactic Republic",
    "ship": "Nimbus-class V-wing",
    "skill": 4,
-   "points": 9,
+   "points": 10,
    "charge": 1,
    "recurring": 1,
    "chassis": "Born for This",
@@ -18029,8 +18362,8 @@
    "faction": "Rebel Alliance",
    "ship": "RZ-1 A-wing",
    "skill": 5,
-   "points": 11,
-   "loadout": 15,
+   "points": 10,
+   "loadout": 12,
    "slots": [
     "Talent",
     "Talent",
@@ -18082,7 +18415,7 @@
    "ship": "TIE/rb Heavy",
    "skill": 5,
    "points": 12,
-   "loadout": 13,
+   "loadout": 18,
    "slots": [
     "Talent",
     "Cannon",
@@ -18118,7 +18451,7 @@
    "skill": 4,
    "force": 2,
    "points": 12,
-   "loadout": 12,
+   "loadout": 15,
    "keyword": [
     "Dark Side"
    ],
@@ -18137,7 +18470,7 @@
    "ship": "TIE/ln Fighter",
    "skill": 3,
    "points": 8,
-   "loadout": 9,
+   "loadout": 14,
    "slots": [
     "Talent",
     "Modification"
@@ -18151,7 +18484,7 @@
    "ship": "TIE/ln Fighter",
    "skill": 3,
    "points": 7,
-   "loadout": 8,
+   "loadout": 11,
    "slots": [
     "Talent",
     "Modification"
@@ -18167,7 +18500,7 @@
    "charge": 2,
    "recurring": 1,
    "points": 20,
-   "loadout": 24,
+   "loadout": 25,
    "slots": [
     "Talent",
     "Talent",
@@ -18214,7 +18547,7 @@
    "ship": "T-70 X-wing",
    "skill": 4,
    "points": 13,
-   "loadout": 17,
+   "loadout": 19,
    "slots": [
     "Talent",
     "Missile",
@@ -18269,7 +18602,7 @@
    "ship": "Firespray-class Patrol Craft",
    "skill": 1,
    "points": 16,
-   "loadout": 12,
+   "loadout": 10,
    "slots": [
     "Cannon",
     "Missile",
@@ -18306,8 +18639,8 @@
    "faction": "Scum and Villainy",
    "ship": "Rogue-class Starfighter",
    "skill": 5,
-   "points": 11,
-   "loadout": 13,
+   "points": 13,
+   "loadout": 17,
    "keyword": [
     "Bounty Hunter"
    ],
@@ -18318,7 +18651,8 @@
     "Illicit",
     "Illicit",
     "Modification",
-    "Modification"
+    "Modification",
+    "Title"
    ]
   },
   {
@@ -18398,7 +18732,7 @@
    "skill": 4,
    "force": 1,
    "points": 17,
-   "loadout": 10,
+   "loadout": 9,
    "keyword": [
     "Dark Side",
     "Bounty Hunter"
@@ -18536,7 +18870,7 @@
    "charge": 2,
    "recurring": 1,
    "points": 12,
-   "loadout": 12,
+   "loadout": 13,
    "keyword": [
     "Clone"
    ],
@@ -18584,7 +18918,7 @@
    "charge": 2,
    "recurring": 1,
    "points": 7,
-   "loadout": 7,
+   "loadout": 9,
    "keyword": [
     "Clone"
    ],
@@ -18620,7 +18954,7 @@
    "ship": "TIE/fo Fighter",
    "skill": 5,
    "points": 9,
-   "loadout": 10,
+   "loadout": 13,
    "slots": [
     "Talent",
     "Sensor",
@@ -18658,7 +18992,7 @@
    "ship": "TIE/fo Fighter",
    "skill": 4,
    "points": 9,
-   "loadout": 9,
+   "loadout": 11,
    "slots": [
     "Talent",
     "Sensor",
@@ -18673,8 +19007,8 @@
    "faction": "First Order",
    "ship": "TIE/fo Fighter",
    "skill": 3,
-   "points": 8,
-   "loadout": 9,
+   "points": 7,
+   "loadout": 6,
    "slots": [
     "Talent",
     "Sensor",
@@ -18716,7 +19050,7 @@
    "faction": "Galactic Empire",
    "ship": "TIE Advanced x1",
    "skill": 6,
-   "points": 17,
+   "points": 18,
    "force": 3,
    "keyword": [
     "Dark Side",
@@ -18884,7 +19218,7 @@
    "faction": "Rebel Alliance",
    "ship": "T-65 X-wing",
    "skill": 4,
-   "points": 13,
+   "points": 12,
    "upgrades": [
     "Predator",
     "Proton Torpedoes",
@@ -19298,7 +19632,7 @@
    "faction": "Rebel Alliance",
    "ship": "T-65 X-wing",
    "skill": 4,
-   "points": 10,
+   "points": 11,
    "chassis": "Locked S-Foils",
    "ship_override": {
     "actions": [
@@ -20102,7 +20436,7 @@
    "faction": "First Order",
    "ship": "TIE/vn Silencer",
    "skill": 5,
-   "points": 17,
+   "points": 18,
    "force": 3,
    "upgrades": [
     "Determination (EoD)",
@@ -20150,7 +20484,7 @@
    "faction": "First Order",
    "ship": "TIE/fo Fighter",
    "skill": 6,
-   "points": 9,
+   "points": 10,
    "chassis": "Merciless",
    "upgrades": [
     "Determination (EoD)",
@@ -20232,7 +20566,7 @@
    "faction": "First Order",
    "ship": "TIE/sf Fighter",
    "skill": 3,
-   "points": 10,
+   "points": 11,
    "charge": 2,
    "chassis": "Heavy Weapon Turret (EoD)",
    "ship_override": {
@@ -20487,7 +20821,7 @@
    "faction": "Resistance",
    "ship": "RZ-2 A-wing",
    "skill": 5,
-   "points": 11,
+   "points": 10,
    "charge": 1,
    "recurring": 1,
    "ship_override": {
@@ -20515,7 +20849,7 @@
    "faction": "Resistance",
    "ship": "RZ-2 A-wing",
    "skill": 5,
-   "points": 11,
+   "points": 10,
    "charge": 1,
    "recurring": 1,
    "upgrades": [
@@ -20652,7 +20986,7 @@
    "faction": "Scum and Villainy",
    "ship": "Customized YT-1300 Light Freighter",
    "skill": 6,
-   "points": 15,
+   "points": 16,
    "charge": 1,
    "chassis": "Coaxium Injectors",
    "ship_override": {
@@ -20760,7 +21094,7 @@
    "faction": "Scum and Villainy",
    "ship": "Fang Fighter",
    "skill": 6,
-   "points": 17,
+   "points": 18,
    "ship_override": {
     "hull": 5
    },
@@ -20873,8 +21207,8 @@
    "faction": "Resistance",
    "ship": "BTA-NR2-W Y-wing",
    "skill": 4,
-   "points": 11,
-   "loadout": 17,
+   "points": 10,
+   "loadout": 12,
    "slots": [
     "Tech",
     "Turret",
@@ -20895,7 +21229,7 @@
    "ship": "BTA-NR2-W Y-wing",
    "skill": 3,
    "points": 11,
-   "loadout": 15,
+   "loadout": 18,
    "slots": [
     "Talent",
     "Tech",
@@ -20917,7 +21251,7 @@
    "ship": "BTA-NR2-W Y-wing",
    "skill": 3,
    "points": 10,
-   "loadout": 10,
+   "loadout": 13,
    "slots": [
     "Tech",
     "Missile",
@@ -20959,7 +21293,7 @@
    "ship": "BTA-NR2-W Y-wing",
    "skill": 1,
    "points": 11,
-   "loadout": 18,
+   "loadout": 20,
    "slots": [
     "Tech",
     "Missile",
@@ -21070,8 +21404,8 @@
    "ship": "TIE/in Interceptor",
    "skill": 5,
    "force": 1,
-   "points": 13,
-   "loadout": 16,
+   "points": 11,
+   "loadout": 5,
    "keyword": [
     "Dark Side"
    ],
@@ -21129,7 +21463,7 @@
    "ship": "TIE/fo Fighter",
    "skill": 4,
    "points": 9,
-   "loadout": 8,
+   "loadout": 10,
    "slots": [
     "Talent",
     "Sensor",
@@ -21148,8 +21482,8 @@
    "ship": "Eta-2 Actis",
    "skill": 4,
    "force": 2,
-   "points": 11,
-   "loadout": 14,
+   "points": 10,
+   "loadout": 10,
    "keyword": [
     "Jedi",
     "Light Side",
@@ -21173,7 +21507,7 @@
    "faction": "Galactic Republic",
    "ship": "Gauntlet Fighter",
    "skill": 3,
-   "points": 16,
+   "points": 17,
    "loadout": 17,
    "keyword": [
     "Mandalorian"
@@ -21213,6 +21547,485 @@
     "Missile",
     "Configuration"
    ]
+  },
+  {
+   "name": "Hodo",
+   "id": 740,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Rebel Alliance",
+   "ship": "BTL-S8 K-wing",
+   "skill": 3,
+   "points": 11,
+   "loadout": 13,
+   "slots": [
+    "Torpedo",
+    "Missile",
+    "Missile",
+    "Gunner",
+    "Crew",
+    "Device",
+    "Device",
+    "Modification",
+    "Modification",
+    "Configuration"
+   ]
+  },
+  {
+   "name": "Jojo",
+   "id": 741,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Rebel Alliance",
+   "ship": "BTL-S8 K-wing",
+   "skill": 2,
+   "points": 11,
+   "loadout": 14,
+   "slots": [
+    "Torpedo",
+    "Missile",
+    "Gunner",
+    "Crew",
+    "Device",
+    "Device",
+    "Modification",
+    "Modification",
+    "Configuration"
+   ]
+  },
+  {
+   "name": "Han Solo (Empire)",
+   "id": 742,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Galactic Empire",
+   "ship": "TIE/rb Heavy",
+   "skill": 4,
+   "charge": 1,
+   "recurring": 1,
+   "points": 12,
+   "loadout": 26,
+   "slots": [
+    "Talent",
+    "Talent",
+    "Cannon",
+    "Cannon",
+    "Gunner",
+    "Modification",
+    "Configuration"
+   ]
+  },
+  {
+   "name": "Omega",
+   "id": 743,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Scum and Villainy",
+   "ship": "Omicron-class Attack Shuttle",
+   "skill": 1,
+   "charge": 2,
+   "recurring": 1,
+   "points": 14,
+   "loadout": 14,
+   "chassis": "Powered Up",
+   "keyword": [
+    "Bad Batch"
+   ],
+   "slots": [
+    "Crew",
+    "Crew",
+    "Gunner",
+    "Modification",
+    "Title"
+   ]
+  },
+  {
+   "name": "Bo Keevil",
+   "id": 744,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Resistance",
+   "ship": "Resistance Racer",
+   "skill": 4,
+   "charge": 2,
+   "recurring": 1,
+   "points": 8,
+   "loadout": 6,
+   "chassis": "Stunt Flyer",
+   "slots": [
+    "Talent",
+    "Missile",
+    "Astromech",
+    "Tech",
+    "Modification",
+    "Modification"
+   ]
+  },
+  {
+   "name": "Freya Fenris",
+   "id": 745,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Resistance",
+   "ship": "Resistance Racer",
+   "skill": 4,
+   "charge": 2,
+   "points": 9,
+   "loadout": 10,
+   "chassis": "Vectored Thrusters",
+   "slots": [
+    "Talent",
+    "Missile",
+    "Astromech",
+    "Tech",
+    "Modification",
+    "Modification"
+   ]
+  },
+  {
+   "name": "Griff Halloran",
+   "id": 746,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Resistance",
+   "ship": "Resistance Racer",
+   "skill": 4,
+   "points": 11,
+   "loadout": 10,
+   "chassis": "Modified Ailerons",
+   "slots": [
+    "Talent",
+    "Missile",
+    "Astromech",
+    "Tech",
+    "Modification",
+    "Modification"
+   ]
+  },
+  {
+   "name": "Hype Fazon",
+   "id": 747,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Resistance",
+   "ship": "Resistance Racer",
+   "skill": 6,
+   "charge": 1,
+   "recurring": 1,
+   "points": 12,
+   "loadout": 24,
+   "chassis": "Made for Applause",
+   "slots": [
+    "Talent",
+    "Talent",
+    "Missile",
+    "Astromech",
+    "Tech",
+    "Modification",
+    "Modification"
+   ]
+  },
+  {
+   "name": "Torra Doza",
+   "id": 748,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Resistance",
+   "ship": "Resistance Racer",
+   "skill": 5,
+   "points": 10,
+   "loadout": 8,
+   "chassis": "Made for Speed",
+   "slots": [
+    "Talent",
+    "Missile",
+    "Astromech",
+    "Tech",
+    "Modification",
+    "Modification"
+   ]
+  },
+  {
+   "name": "\"Disruptor\"",
+   "id": 749,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "First Order",
+   "ship": "First Order TIE/rb Heavy",
+   "skill": 4,
+   "charge": 3,
+   "recurring": 1,
+   "points": 11,
+   "loadout": 21,
+   "chassis": "Automated Cannons",
+   "slots": [
+    "Talent",
+    "Cannon",
+    "Cannon",
+    "Gunner",
+    "Tech",
+    "Modification",
+    "Configuration"
+   ]
+  },
+  {
+   "name": "Iota Squadron Pilot",
+   "id": 750,
+   "xwsaddon": "specialoperatives",
+   "faction": "First Order",
+   "ship": "First Order TIE/rb Heavy",
+   "skill": 1,
+   "points": 9,
+   "loadout": 10,
+   "chassis": "Automated Cannons",
+   "slots": [
+    "Cannon",
+    "Cannon",
+    "Gunner",
+    "Tech",
+    "Modification",
+    "Configuration"
+   ]
+  },
+  {
+   "name": "\"Pulse\"",
+   "id": 751,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "First Order",
+   "ship": "First Order TIE/rb Heavy",
+   "skill": 3,
+   "points": 10,
+   "loadout": 11,
+   "chassis": "Automated Cannons",
+   "slots": [
+    "Cannon",
+    "Cannon",
+    "Gunner",
+    "Tech",
+    "Modification",
+    "Configuration"
+   ]
+  },
+  {
+   "name": "\"Screech\"",
+   "id": 752,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "First Order",
+   "ship": "First Order TIE/rb Heavy",
+   "skill": 1,
+   "points": 10,
+   "loadout": 18,
+   "chassis": "Automated Cannons",
+   "slots": [
+    "Cannon",
+    "Cannon",
+    "Gunner",
+    "Tech",
+    "Modification",
+    "Configuration"
+   ]
+  },
+  {
+   "name": "\"Thunderclap\"",
+   "id": 753,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "First Order",
+   "ship": "First Order TIE/rb Heavy",
+   "skill": 2,
+   "points": 11,
+   "loadout": 18,
+   "chassis": "Automated Cannons",
+   "slots": [
+    "Cannon",
+    "Cannon",
+    "Gunner",
+    "Tech",
+    "Modification",
+    "Configuration"
+   ]
+  },
+  {
+   "name": "\"Tormentor\" ",
+   "id": 754,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "First Order",
+   "ship": "First Order TIE/rb Heavy",
+   "skill": 5,
+   "points": 13,
+   "loadout": 22,
+   "chassis": "Automated Cannons",
+   "slots": [
+    "Talent",
+    "Cannon",
+    "Cannon",
+    "Gunner",
+    "Tech",
+    "Modification",
+    "Configuration"
+   ]
+  },
+  {
+   "name": "Hunter",
+   "id": 755,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Galactic Republic",
+   "ship": "Omicron-class Attack Shuttle",
+   "skill": 3,
+   "charge": 3,
+   "recurring": 1,
+   "points": 14,
+   "loadout": 16,
+   "chassis": "Powered Up",
+   "keyword": [
+    "Bad Batch"
+   ],
+   "slots": [
+    "Crew",
+    "Crew",
+    "Gunner",
+    "Modification",
+    "Title"
+   ]
+  },
+  {
+   "name": "Tech",
+   "id": 756,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Galactic Republic",
+   "ship": "Omicron-class Attack Shuttle",
+   "skill": 4,
+   "charge": 2,
+   "recurring": 1,
+   "points": 15,
+   "loadout": 16,
+   "chassis": "Powered Up",
+   "keyword": [
+    "Bad Batch"
+   ],
+   "slots": [
+    "Crew",
+    "Crew",
+    "Gunner",
+    "Modification",
+    "Title"
+   ]
+  },
+  {
+   "name": "Wrecker",
+   "id": 757,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Galactic Republic",
+   "ship": "Omicron-class Attack Shuttle",
+   "skill": 2,
+   "points": 13,
+   "loadout": 13,
+   "chassis": "Powered Up",
+   "keyword": [
+    "Bad Batch"
+   ],
+   "slots": [
+    "Crew",
+    "Crew",
+    "Gunner",
+    "Modification",
+    "Title"
+   ]
+  },
+  {
+   "name": "General Grievous",
+   "id": 758,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Separatist Alliance",
+   "ship": "Sheathipede I-class Shuttle",
+   "skill": 4,
+   "points": 10,
+   "loadout": 15,
+   "slots": [
+    "Talent",
+    "Crew",
+    "Tactical Relay",
+    "Modification"
+   ]
+  },
+  {
+   "name": "Kalani",
+   "id": 759,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Separatist Alliance",
+   "ship": "Sheathipede I-class Shuttle",
+   "skill": 1,
+   "charge": 2,
+   "points": 8,
+   "loadout": 9,
+   "chassis": "Network Crash",
+   "keyword": [
+    "Droid"
+   ],
+   "slots": [
+    "Crew",
+    "Crew",
+    "Modification"
+   ]
+  },
+  {
+   "name": "Nute Gunray",
+   "id": 760,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Separatist Alliance",
+   "ship": "Sheathipede I-class Shuttle",
+   "skill": 3,
+   "points": 8,
+   "loadout": 7,
+   "slots": [
+    "Talent",
+    "Crew",
+    "Tactical Relay",
+    "Modification",
+    "Title"
+   ]
+  },
+  {
+   "name": "Nuvo Vindi",
+   "id": 761,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Separatist Alliance",
+   "ship": "Sheathipede I-class Shuttle",
+   "skill": 3,
+   "points": 7,
+   "loadout": 4,
+   "slots": [
+    "Crew",
+    "Illicit",
+    "Modification"
+   ]
+  },
+  {
+   "name": "Rune Haako",
+   "id": 762,
+   "xwsaddon": "specialoperatives",
+   "unique": true,
+   "faction": "Separatist Alliance",
+   "ship": "Sheathipede I-class Shuttle",
+   "skill": 1,
+   "points": 9,
+   "loadout": 9,
+   "slots": [
+    "Crew",
+    "Tactical Relay",
+    "Modification",
+    "Title"
+   ]
   }
  ],
  "upgradesById": [
@@ -21237,7 +22050,7 @@
    "name": "R2 Astromech",
    "id": 2,
    "slot": "Astromech",
-   "points": 7,
+   "points": 9,
    "charge": 2
   },
   {
@@ -21271,7 +22084,7 @@
    "name": "R5 Astromech",
    "id": 6,
    "slot": "Astromech",
-   "points": 6,
+   "points": 8,
    "charge": 2
   },
   {
@@ -21904,7 +22717,7 @@
    "name": "Seismic Charges",
    "id": 71,
    "slot": "Device",
-   "points": 3,
+   "points": 4,
    "charge": 2
   },
   {
@@ -22143,7 +22956,7 @@
    "name": "Barrage Rockets",
    "id": 97,
    "slot": "Missile",
-   "points": 8,
+   "points": 10,
    "attack": 3,
    "range": "2-3",
    "rangebonus": true,
@@ -22212,7 +23025,7 @@
    "name": "Ablative Plating",
    "id": 103,
    "slot": "Modification",
-   "points": 2,
+   "points": 3,
    "charge": 2,
    "restrictions": [
     [
@@ -22534,7 +23347,7 @@
    "name": "Proton Torpedoes",
    "id": 136,
    "slot": "Torpedo",
-   "points": 14,
+   "points": 15,
    "attack": 4,
    "range": "2-3",
    "rangebonus": true,
@@ -22632,8 +23445,15 @@
    "slot": "Title",
    "points": 0,
    "unique": true,
-   "faction": "Scum and Villainy",
    "ship": "Firespray-class Patrol Craft",
+   "restrictions": [
+    [
+     "IsPilot",
+     [
+      "Emon Azzameen"
+     ]
+    ]
+   ],
    "confersAddons": [
     {
      "slot": "Device"
@@ -22714,9 +23534,16 @@
    "name": "Marauder",
    "id": 153,
    "slot": "Title",
-   "points": 2,
+   "points": 0,
    "unique": true,
-   "faction": "Scum and Villainy",
+   "restrictions": [
+    [
+     "IsPilot",
+     [
+      "Kath Scarlet"
+     ]
+    ]
+   ],
    "ship": "Firespray-class Patrol Craft",
    "confersAddons": [
     {
@@ -22813,8 +23640,16 @@
    "slot": "Title",
    "points": 10,
    "unique": true,
-   "faction": "Scum and Villainy",
    "ship": "Firespray-class Patrol Craft",
+   "restrictions": [
+    [
+     "IsPilot",
+     [
+      "Boba Fett",
+      "Jango Fett"
+     ]
+    ]
+   ],
    "confersAddons": [
     {
      "slot": "Torpedo"
@@ -22984,7 +23819,7 @@
    "name": "Kylo Ren",
    "id": 179,
    "slot": "Crew",
-   "points": 7,
+   "points": 9,
    "force": 1,
    "faction": "First Order",
    "unique": true,
@@ -23633,7 +24468,7 @@
    "unique": true,
    "slot": "Astromech",
    "faction": "Galactic Republic",
-   "points": 7
+   "points": 9
   },
   {
    "name": "Amilyn Holdo",
@@ -23799,7 +24634,7 @@
    "name": "Snap Shot",
    "id": 256,
    "slot": "Talent",
-   "points": 7,
+   "points": 8,
    "attack": 2,
    "range": "2",
    "rangebonus": true
@@ -24810,7 +25645,6 @@
    "id": 329,
    "slot": "Configuration",
    "ship": "TIE/rb Heavy",
-   "faction": "Galactic Empire",
    "points": 0,
    "addActions": [
     "Calculate",
@@ -24901,7 +25735,7 @@
    "id": 337,
    "slot": "Configuration",
    "ship": "Nimbus-class V-wing",
-   "points": 1,
+   "points": 3,
    "confersAddons": [
     {
      "slot": "Device"
@@ -24935,7 +25769,7 @@
   {
    "name": "R2-D2 (Republic)",
    "id": 340,
-   "points": 8,
+   "points": 10,
    "charge": 2,
    "unique": true,
    "xwsaddon": "republic",
@@ -25137,8 +25971,7 @@
    "id": 356,
    "slot": "Configuration",
    "ship": "TIE/rb Heavy",
-   "faction": "Galactic Empire",
-   "points": 0,
+   "points": 2,
    "addActions": [
     "Calculate",
     "*Rotate Arc",
@@ -25288,9 +26121,17 @@
    "points": 0,
    "slot": "Title",
    "unique": true,
-   "faction": [
-    "Scum and Villainy",
-    "Separatist Alliance"
+   "restrictions": [
+    [
+     "IsPilot",
+     [
+      "Boba Fett",
+      "Jango Fett",
+      "Aurra Sing",
+      "Zam Wesell",
+      "Hondo Ohnaka"
+     ]
+    ]
    ],
    "ship": "Firespray-class Patrol Craft",
    "confersAddons": [
@@ -25925,7 +26766,6 @@
    "slot": "Configuration",
    "points": 0,
    "ship": "TIE/wi Whisper Modified Interceptor",
-   "standardized": true,
    "restrictions": [
     [
      "Slot",
@@ -26148,7 +26988,7 @@
   {
    "name": "Korkie Kryze",
    "id": 430,
-   "points": 5,
+   "points": 7,
    "slot": "Crew",
    "faction": "Galactic Republic",
    "unique": true
@@ -26426,7 +27266,7 @@
   {
    "name": "Clan Wren Commandos",
    "id": 450,
-   "points": 8,
+   "points": 9,
    "slot": "Crew",
    "unique": true,
    "charge": 2,
@@ -26663,7 +27503,7 @@
   {
    "name": "Mandalorian Super Commandos",
    "id": 466,
-   "points": 8,
+   "points": 9,
    "slot": "Crew",
    "unique": true,
    "charge": 2,
@@ -26685,7 +27525,7 @@
   {
    "name": "Imperial Super Commandos",
    "id": 467,
-   "points": 8,
+   "points": 9,
    "slot": "Crew",
    "unique": true,
    "charge": 2,
@@ -26707,7 +27547,7 @@
   {
    "name": "Nite Owl Commandos",
    "id": 468,
-   "points": 8,
+   "points": 9,
    "slot": "Crew",
    "unique": true,
    "charge": 2,
@@ -26729,7 +27569,7 @@
   {
    "name": "Death Watch Commandos",
    "id": 469,
-   "points": 8,
+   "points": 9,
    "slot": "Crew",
    "unique": true,
    "charge": 2,
@@ -27626,8 +28466,7 @@
    "id": 590,
    "standard": true,
    "unique": true,
-   "slot": "Gunner",
-   "charge": 2
+   "slot": "Gunner"
   },
   {
    "name": "Dedicated Gunners (EoD)",
@@ -27901,7 +28740,7 @@
    "id": 624,
    "xwsaddon": "legendsandrelics",
    "unique": true,
-   "points": 8,
+   "points": 10,
    "faction": [
     "Galactic Empire",
     "First Order",
@@ -27973,7 +28812,7 @@
    "name": "Unhinged Astromech",
    "id": 629,
    "xwsaddon": "legendsandrelics",
-   "points": 3,
+   "points": 4,
    "slot": "Astromech"
   },
   {
@@ -28011,7 +28850,7 @@
    "name": "Retrofitted Autothrusters",
    "id": 633,
    "xwsaddon": "legendsandrelics",
-   "points": 6,
+   "points": 5,
    "slot": "Modification",
    "charge": 2,
    "restrictions": [
@@ -28091,7 +28930,7 @@
    "name": "Burst Laser Turret",
    "id": 641,
    "xwsaddon": "legendsandrelics",
-   "points": 5,
+   "points": 6,
    "attackt": 2,
    "range": "1-2",
    "slot": "Turret",
@@ -28100,6 +28939,261 @@
    "addActions": [
     "Rotate Arc"
    ]
+  },
+  {
+   "name": "Heavy Twin Laser Turret",
+   "id": 642,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "ship": "BTL-S8 K-wing",
+   "points": 5,
+   "slot": "Modification"
+  },
+  {
+   "name": "Power Diverted",
+   "id": 643,
+   "xwsaddon": "specialoperatives",
+   "ship": "BTL-S8 K-wing",
+   "points": 0,
+   "slot": "Configuration"
+  },
+  {
+   "name": "Defense-Assist MGK-300",
+   "id": 644,
+   "xwsaddon": "specialoperatives",
+   "ship": [
+    "TIE/rb Heavy",
+    "First Order TIE/rb Heavy"
+   ],
+   "points": 5,
+   "slot": "Configuration",
+   "addActions": [
+    "Calculate",
+    "*Reinforce",
+    "> Calculate"
+   ]
+  },
+  {
+   "name": "Crosshair",
+   "id": 645,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "faction": [
+    "Galactic Empire",
+    "Galactic Republic"
+   ],
+   "points": 11,
+   "charge": 2,
+   "recurring": 1,
+   "slot": "Gunner"
+  },
+  {
+   "name": "Echo",
+   "id": 646,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "points": 6,
+   "charge": 2,
+   "recurring": 1,
+   "slot": "Crew",
+   "restrictions": [
+    [
+     "FactionOrKeyword",
+     "Bad Batch",
+     "Galactic Republic"
+    ]
+   ]
+  },
+  {
+   "name": "Gonky",
+   "id": 647,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "points": 8,
+   "charge": 2,
+   "recurring": 1,
+   "slot": "Crew",
+   "restrictions": [
+    [
+     "Keyword",
+     "Bad Batch"
+    ]
+   ]
+  },
+  {
+   "name": "Hunter",
+   "id": 648,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "points": 5,
+   "slot": "Crew",
+   "restrictions": [
+    [
+     "FactionOrKeyword",
+     "Bad Batch",
+     "Galactic Republic"
+    ]
+   ]
+  },
+  {
+   "name": "Omega",
+   "id": 649,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "points": 5,
+   "charge": 2,
+   "slot": "Crew",
+   "restrictions": [
+    [
+     "Keyword",
+     "Bad Batch"
+    ]
+   ]
+  },
+  {
+   "name": "Tech",
+   "id": 650,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "points": 7,
+   "slot": "Crew",
+   "restrictions": [
+    [
+     "FactionOrKeyword",
+     "Bad Batch",
+     "Galactic Republic"
+    ]
+   ]
+  },
+  {
+   "name": "The Marauder",
+   "id": 651,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "points": 0,
+   "slot": "Title",
+   "ship": "Omicron-class Attack Shuttle",
+   "addActions": [
+    "*Focus",
+    "R-> Reinforce"
+   ]
+  },
+  {
+   "name": "Wrecker",
+   "id": 652,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "points": 3,
+   "slot": "Gunner",
+   "restrictions": [
+    [
+     "FactionOrKeyword",
+     "Bad Batch",
+     "Galactic Republic"
+    ]
+   ]
+  },
+  {
+   "name": "Admiral Trench",
+   "id": 653,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "faction": "Separatist Alliance",
+   "points": 6,
+   "charge": 2,
+   "recurring": 1,
+   "slot": "Crew",
+   "restrictions": [
+    [
+     "Slot",
+     "Crew"
+    ]
+   ],
+   "also_occupies_upgrades": [
+    "Crew"
+   ]
+  },
+  {
+   "name": "Lapiz Cutter",
+   "id": 654,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "faction": "Separatist Alliance",
+   "ship": "Sheathipede I-class Shuttle",
+   "points": 0,
+   "slot": "Title",
+   "addActions": [
+    "Jam"
+   ],
+   "unequips_upgrades": [
+    "Tactical Relay"
+   ],
+   "also_occupies_upgrades": [
+    "Tactical Relay"
+   ],
+   "confersAddons": [
+    {
+     "slot": "Crew"
+    }
+   ]
+  },
+  {
+   "name": "Nute Gunray",
+   "id": 655,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "points": 3,
+   "slot": "Crew",
+   "faction": "Separatist Alliance"
+  },
+  {
+   "name": "Poggle the Lesser",
+   "id": 656,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "faction": "Separatist Alliance",
+   "points": 4,
+   "slot": "Crew",
+   "restrictions": [
+    [
+     "Slot",
+     "Crew"
+    ]
+   ],
+   "also_occupies_upgrades": [
+    "Crew"
+   ]
+  },
+  {
+   "name": "Rune Haako",
+   "id": 657,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "points": 2,
+   "slot": "Crew",
+   "faction": "Separatist Alliance"
+  },
+  {
+   "name": "Wat Tambor",
+   "id": 658,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "points": 8,
+   "charge": 2,
+   "slot": "Crew",
+   "faction": "Separatist Alliance"
+  },
+  {
+   "name": "Sarnath",
+   "id": 659,
+   "unique": true,
+   "xwsaddon": "specialoperatives",
+   "points": 4,
+   "charge": 3,
+   "recurring": 1,
+   "slot": "Tactical Relay",
+   "solitary": true,
+   "faction": "Separatist Alliance"
   }
  ],
  "conditionsById": [
@@ -28585,6 +29679,34 @@
   {
    "name": "Adaptative Microthrusters",
    "id": 72
+  },
+  {
+   "name": "Powered Up",
+   "id": 73
+  },
+  {
+   "name": "Stunt Flyer",
+   "id": 74
+  },
+  {
+   "name": "Modified Ailerons",
+   "id": 75
+  },
+  {
+   "name": "Made for Applause",
+   "id": 76
+  },
+  {
+   "name": "Made for Speed",
+   "id": 77
+  },
+  {
+   "name": "Automated Cannons",
+   "id": 78
+  },
+  {
+   "name": "Network Crash",
+   "id": 79
   }
  ],
  "damageById": [
@@ -29121,7 +30243,7 @@
    },
    "General Grievous": {
     "display_name": "General Grievous",
-    "text": "While you perform a primary attack, if you are not in the defender's firing arc, you may reroll up to 2 attack dice."
+    "text": "While you defend or perform an attack, if there is a friendly Droid ship at range 0-1 of the defender, that ship may suffer 1 %HIT%. If it does, you may add 1 %HIT% or 1 %EVADE% result."
    },
    "Genesis Red": {
     "display_name": "Genesis Red",
@@ -30736,6 +31858,94 @@
    "DIS-L9B2": {
     "display_name": "DIS-L9B2",
     "text": "At the start of the Engagement Phase, if there is an enemy ship in your %BULLSEYEARC%, you must spend 1 %CHARGE%. During the Engagement Phase, if your %CHARGE% is active, treat your initiative value as 1."
+   },
+   "Hodo": {
+    "display_name": "Hodo",
+    "text": "While you perform a %MISSILE% or %TORPEDO% attack, you must treat the %FRONTARC% requirement as %SINGLETURRETARC% for that attack."
+   },
+   "Jojo": {
+    "display_name": "Jojo",
+    "text": "Before you would perform a %SLAM% action, if you have not dropped or launched a device this round, you may drop 1 bomb."
+   },
+   "Han Solo (Empire)": {
+    "display_name": "Han Solo",
+    "text": "After you fully execute a maneuver or perform a %BARRELROLL% action, if you are at range 0-1 of an obstacle, you may spend 1 %CHARGE% to perform an action."
+   },
+   "Omega": {
+    "display_name": "Omega",
+    "text": "After you reveal a speed 3 turn (%TURNLEFT% or %TURNRIGHT%) maneuver, you may spend 2 %CHARGE% and gain 1 deplete token to perform it as a white Tallon Roll (%TROLLLEFT% or %TROLLRIGHT%) in the same direction."
+   },
+   "Bo Keevil": {
+    "display_name": "Bo Keevil",
+    "text": "After you fully execute a maneuver, if there is an enemy ship at range 1, you may remove a disarm token."
+   },
+   "Freya Fenris": {
+    "display_name": "Freya Fenris",
+    "text": "At the start of the Engagement Phase, if you are stressed, you may spend 1 %CHARGE%. If you do, you may remove 1 stress token to perform a %BARRELROLL% action."
+   },
+   "Griff Halloran": {
+    "display_name": "Griff Halloran",
+    "text": "While you defend or perform a primary attack, if the attack range is 0-1 and the enemy ship is in your %FRONTARC%, you may add an %EVADE% or %HIT% result."
+   },
+   "Hype Fazon": {
+    "display_name": "Hype Fazon",
+    "text": "After you perform a %BOOST% or %BARRELROLL% action, you must spend 1 %CHARGE%, if able. During the Engagement Phase, if your %CHARGE% is active, treat your initiative value as 3."
+   },
+   "Torra Doza": {
+    "display_name": "Torra Doza",
+    "text": "While you defend or perform a primary attack, if the speed of your revealed maneuver is 3-4, you may roll 1 additional die."
+   },
+   "\"Disruptor\"": {
+    "display_name": "“Disruptor”",
+    "text": "During the System Phase, you may spend 3 %CHARGE%. While all your %CHARGE% are inactive, ships at range 0-1 of you cannot be coordinated or gain jam tokens, and ships may not acquire new locks on them."
+   },
+   "Iota Squadron Pilot": {
+    "display_name": "Iota Squadron Pilot",
+    "text": ""
+   },
+   "\"Pulse\"": {
+    "display_name": "“Pulse”",
+    "text": "Before you engage, you may spend 1 reinforce token. If you do, you may perform an action from your action bar."
+   },
+   "\"Screech\"": {
+    "display_name": "“Screech”",
+    "text": "After an enemy ship overlaps you, you may gain 1 strain token. If you do, that ship gains 1 strain token."
+   },
+   "\"Thunderclap\"": {
+    "display_name": "“Thunderclap”",
+    "text": "After you perform a %CANNON% attack, you may gain 1 ion token to perform a bonus primary attack against the same target."
+   },
+   "\"Tormentor\" ": {
+    "display_name": "“Tormentor”",
+    "text": "While you peform a %CANNON% attack, you may treat the %BULLSEYEARC% requirement as %SINGLETURRETARC% for that attack. If you do, treat the range requirement as 2."
+   },
+   "Hunter": {
+    "display_name": "Hunter",
+    "text": "After you fully execute a maneuver, you may spend 3 %CHARGE%. If you do, you may perform a %BOOST% action. While you have at least 1 inactive %CHARGE%, you may ignore range restrictions while acquiring locks."
+   },
+   "Tech": {
+    "display_name": "Tech",
+    "text": "At the start of the End Phase, if you have no shields, you may spend 2 %CHARGE%. if you do, gain 1 strain token and recover 1 shield."
+   },
+   "Wrecker": {
+    "display_name": "Wrecker",
+    "text": "While you defend or perform an attack, if the attack range is 1, the attacker may gain 1 strain token to change 1 of their %HIT% results to a %CRIT% result."
+   },
+   "Kalani": {
+    "display_name": "Kalani",
+    "text": "<strong>Action:</strong> Spend 1 %CHARGE% and gain 1 stress token to choose an obstacle at range 0-3. Place 1 DRK-1 Probe Droid at range 1 of the chosen obstacle, without overlapping any objects."
+   },
+   "Nute Gunray": {
+    "display_name": "Nute Gunray",
+    "text": "While you defend or perform an attack, if there are 2 or more friendly calculating ships at range 0-1 of you, you may roll 1 additional die. While you defend, if there are no friendly calculating ships in the attack arc, you cannot modify your dice."
+   },
+   "Nuvo Vindi": {
+    "display_name": "Nuvo Vindi",
+    "text": "<strong>Setup:</strong> After placing forces, choose up to 3 friendly Droid ships. Each chosen Droid ship is equipped with a 'Deadman's Switch' upgrade."
+   },
+   "Rune Haako": {
+    "display_name": "Rune Haako",
+    "text": "At the start of the Engagement Phase, you may choose an enemy ship at range 1-2 in your firing arc. That ship may transfer all its green tokens to you. If you don't gain any green tokens this way, you may coordinate."
    },
    "Han Solo (BoY)": {
     "display_name": "Han Solo (BoY)",
@@ -33398,6 +34608,78 @@
     "display_name": "Burst Laser Turret",
     "text": "<strong>Attack:</strong> Spend 1 %CHARGE%. You may spend 1 %CHARGE% to roll 1 additional attack die to a maximum of 3."
    },
+   "Heavy Twin Laser Turret": {
+    "display_name": "Heavy Twin Laser Turret",
+    "text": "While you perform a primary attack at range 2-3, you may roll 1 additional die. If you do and the attack hits, the defender suffers 1 %HIT% damage, then cancel all dice results; if the attack misses, you may perform the same attack as a bonus attack against the same target."
+   },
+   "Power Diverted": {
+    "display_name": "Power Diverted",
+    "text": "<strong>Turrets:</strong> %LINEBREAK% While you have exactly 1 disarm token, you can still perform primary attacks at range 1. %LINEBREAK% After you gain a disarm token, you may flip this card. %LINEBREAK% <strong>Ordinance:</strong> %LINEBREAK% While you have exactly 1 disarm token, you can still perform %MISSILE% and %TORPEDO% attacks against enemies you have locked. If you do, you can only modify your dice by spending your lock. %LINEBREAK% After you gain a disarm token, you may flip this card."
+   },
+   "Defense-Assist MGK-300": {
+    "display_name": "Defense-Assist MGK-300",
+    "text": "While you defend, during the Neutralize Results step, if you are reinforced and the attacker is in the %FULLFRONTARC% or %FULLREARARC% matching your reinforce token, you may change 1 of the attacker's %CRIT% results to a %HIT% result."
+   },
+   "Crosshair": {
+    "display_name": "Crosshair",
+    "text": "While you perform a primary attack against a ship you have locked, you may spend 2 %CHARGE%. While you perform a primary attack, if all your %CHARGE% are inactive, before the Neutralize Results step, you may gain 1 strain token to cancel 1 %EVADE% result."
+   },
+   "Echo": {
+    "display_name": "Echo",
+    "text": "During the System Phase, you may spend 2 %CHARGE%. At the start of the Engagement Phase, if all your %CHARGE% are inactive, you may gain 1 strain token to jam an enemy ship at range 1 of you, or an enemy ship at range 1-3 of you that you have locked."
+   },
+   "Gonky": {
+    "display_name": "Gonky",
+    "text": "After you perform a %REINFORCE% action, if you are not shielded, you may spend 2 %CHARGE% and gain 1 strain token to recover 1 shield."
+   },
+   "Hunter": {
+    "display_name": "Hunter",
+    "text": "While you perform a %LOCK% action, you may gain 1 strain token to ignore range restrictions."
+   },
+   "Omega": {
+    "display_name": "Omega",
+    "text": "After you activate, you may spend 2 %CHARGE% to remove 1 non-lock red token. %LINEBREAK% At the end of the End Phase, you may transfer 1 non-lock red token from a friendly ship at range 1-2 to you. If you do, recover 1 %CHARGE%."
+   },
+   "Tech": {
+    "display_name": "Tech",
+    "text": "After you perform a %REINFORCE% action, you may gain 1 deplete token to repair a faceup damage card. If you do, and that card has the Ship trait, repair that card again."
+   },
+   "The Marauder": {
+    "display_name": "The Marauder",
+    "text": "You are not considered depleted or strained unless you have 2 or more deplete or strain tokens, respectively. (You still remove 1 deplete and 1 strain token after you execute a blue maneuver)."
+   },
+   "Wrecker": {
+    "display_name": "Wrecker",
+    "text": "After an enemy ship at range 0-1 defends, if it spent at least 1 green token and you are not strained, you may gain 1 strain token to assign that ship 1 strain token."
+   },
+   "Admiral Trench": {
+    "display_name": "Admiral Trench",
+    "text": "After a friendly ship at range 0-2 defends, if the attacker was not in the defender's firing arc, you may spend 1 %CHARGE%. If you do, that friendly ship may perform a %BARRELROLL% or %BOOST% action on its action bar."
+   },
+   "Lapiz Cutter": {
+    "display_name": "Lapiz Cutter",
+    "text": ""
+   },
+   "Nute Gunray": {
+    "display_name": "Nute Gunray",
+    "text": "While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 without the <strong>Independent Calculations</strong> ship ability, to change 1 of your %FOCUS% results to an %EVADE% or %HIT% result. After you defend, if there are no calculating friendly ships in the attacking arc, gain 1 strain token."
+   },
+   "Poggle the Lesser": {
+    "display_name": "Poggle the Lesser",
+    "text": "While a friendly Droid or Nantex-class Starfighter performs a primary attack against an enemy in your %FRONTARC%, if the attacker is not stressed, they may change 1 %HIT% result to a %CRIT% result."
+   },
+   "Rune Haako": {
+    "display_name": "Rune Haako",
+    "text": "Before you engage, if your revealed maneuver is white or red, you may choose a friendly ship inside your firing arc and transfer any number of their green tokens to you. For each green token transferred, that ship may remove 1 non-lock red token."
+   },
+   "Wat Tambor": {
+    "display_name": "Wat Tambor",
+    "text": "After a friendly Droid ship at range 1-2 is destroyed, before it is removed, you may spend 1 %CHARGE%. If you do, that ship may perform a bonus attack."
+   },
+   "Sarnath": {
+    "display_name": "Sarnath",
+    "text": "After a friendly ship at range 0-3 with %CALCULATE% on its action bar performs an attack, if the attack missed, you may spend 1 %CHARGE%. If you do, a friendly ship at range 0-1 of the attacker may gain a calculate token."
+   },
    "Admiral Ozzel": {
     "display_name": "Admiral Ozzel",
     "text": "While a friendly large or huge ship at range 0-3 executes a maneuver, it may suffer 1 %HIT% damage to execute a maneuver of the same bearing and difficulty of a speed 1 higher or lower instead."
@@ -34259,6 +35541,34 @@
    "Enduring Limitations": {
     "display_name": "Enduring Limitations",
     "text": "At the end of the Activation Phase, if you have 3 or more stress tokens, you must remove 1 stress token and suffer 1 %HIT% damage."
+   },
+   "Powered Up": {
+    "display_name": "Powered Up",
+    "text": "While you defend, if you are shielded, you may roll 1 additional defense die."
+   },
+   "Stunt Flyer": {
+    "display_name": "Stunt Flyer",
+    "text": "After you reveal a turn [%TURNLEFT% or %TURNRIGHT%] maneuver, you may spend 2 %CHARGE% to perform that maneuver as a sideslip."
+   },
+   "Modified Ailerons": {
+    "display_name": "Modified Ailerons",
+    "text": "Before you reveal your dial, if you are not stressed, you may boost or barrel roll."
+   },
+   "Made for Applause": {
+    "display_name": "Made for Applause",
+    "text": "After you fully execute a blue maneuver, you may perform a %BOOST% action. After you fully execute a white maneuver, you may perform a %BARRELROLL% action."
+   },
+   "Made for Speed": {
+    "display_name": "Made for Speed",
+    "text": "After you perform a %SLAM% action, if you fully executed the maneuver, you may perform a red %BOOST% or red %BARRELROLL% action."
+   },
+   "Automated Cannons": {
+    "display_name": "Automated Cannons",
+    "text": "After you perform an action, you may perform a red %ROTATEARC% action. You can only rotate your %SINGLETURRETARC% to your %FRONTARC% or %REARARC%. You must treat the %FRONTARC% requirement of your equipped %CANNON% upgrades as %SINGLETURRETARC%."
+   },
+   "Network Crash": {
+    "display_name": "Network Crash",
+    "text": "After you are destroyed, all friendly ships with <strong>Networked Calculations</strong> at range 0-2 gain 1 stress token."
    }
   },
   "damage_translations": {

@@ -3,10 +3,10 @@
  "skipThreads": {
   "19": "pinned forum instructions, not a ruling",
   "26": "question about a future CORP update, not a rules question",
-  "97": "about squad points for quick builds; the Archives does not track points",
-  "110": "on hold until Hype Fazon is released and added to the card data (expected around Dec 20, 2026)"
+  "97": "about squad points for quick builds; the Archives does not track points"
  },
  "addCards": {
+  "110": ["hype-fazon-resistance-racer"],
   "106": ["torkil-mux-hwk-290-light-freighter", "corran-horn-e-wing"],
   "99": ["false-transponder-codes-illicit"],
   "95": ["clan-wren-commandos", "death-watch-commandos", "imperial-super-commandos", "mandalorian-super-commandos", "nite-owl-commandos"],

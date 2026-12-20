@@ -1,6 +1,6 @@
 {
  "source": "https://www.xwing.life/forum/rules-questions",
- "fetched": "2026-12-19",
+ "fetched": "2026-12-20",
  "threads": [
   {
    "id": 19,
@@ -18,6 +18,24 @@
      "deleted": false,
      "cards": [],
      "text": "This section of the forums are to solicit the XWA rules team for official rulings input. Please keep your questions clear and concise. If your post was not answered or removed, it is likely because it has already been answered before, or violated general conduct for posting in the forums. Please do not converse or respond to open rules forum questions. Once a member of the XWA rules team responds inside the thread, it will be locked."
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "url": "https://www.xwing.life/forum/rules-questions/119",
+   "title": "Nuvo Vindi - Deadman's switch clarification",
+   "posts": [
+    {
+     "id": "post-292",
+     "author": null,
+     "badges": [
+      "OP"
+     ],
+     "date": "Dec 19, 2026, 11:49 PM",
+     "deleted": false,
+     "cards": [],
+     "text": "Can Nuvo Vindi's setup ability equip Deadman's Switch to Standard Loadout droids?"
     }
    ]
   },

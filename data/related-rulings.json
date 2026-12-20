@@ -1,9 +1,18 @@
 {
  "_readme": "Rulings that may also apply to cards they don't name. Only groups with \"status\": \"approved\" are shown on the site (on card pages, under 'Rulings that may also apply'); \"rejected\" groups stay here so they aren't suggested again; groups with no status are still waiting for review. Each entry: a ruling id, the mechanic it covers, and groups of cards (strong = clearly the same mechanic, possible = worth a look). A group can also have \"match\": {\"pilotPrimaryArcsOnly\": [arcs]} to add every pilot whose primary attacks all use those arcs (at least one besides the bullseye arc), or \"match\": {\"upgradeWithTypes\": 2, \"excludeTypes\": [types]} for every upgrade with two or more types (leaving out the listed types), or \"match\": {\"cardType\": \"Remote\"} for every card of a type, or \"match\": {\"pilotLinkedAfter\": \"focus\"} for pilots with a linked action after that one, or \"match\": {\"pilotAgility\": 0} for every pilot with that agility, or \"match\": {\"pilotBaseSize\": \"Huge\"} for every pilot of that base size. See docs/related-rulings-review.md.",
  "rulings": {
+  "forum-110": {
+   "mechanic": "An effect that fails doesn't trigger effects that happen after it resolves, so after a failed action you can't spend a charge for it.",
+   "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["freya-fenris-resistance-racer", "han-solo-tie-rb-heavy-empire"]}
+   ]
+  },
   "forum-109": {
    "mechanic": "Remotes can be deployed onto obstacles: remotes and obstacles don't interact.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["kalani-sheathipede-i-class-shuttle"]},
     {
      "why": "Is a remote",
      "strength": "strong",
@@ -59,6 +68,8 @@
   "forum-113": {
    "mechanic": "A ship that ends its maneuver overlapping an obstacle still skips its Perform Action step, even if an ability moves it off the obstacle first.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["hype-fazon-resistance-racer", "hunter-omicron-class-attack-shuttle", "han-solo-tie-rb-heavy-empire"]},
     {
      "why": "Moves or turns after executing a maneuver, before the Perform Action step",
      "strength": "strong",
@@ -95,6 +106,8 @@
   "forum-116": {
    "mechanic": "Dead to Rights stops any dice modification that spends green tokens, including through abilities that spend another ship's tokens.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["nute-gunray-crew"]},
     {
      "why": "Modifies dice by spending green tokens through an ability",
      "strength": "strong",
@@ -125,6 +138,8 @@
   "rr-1": {
    "mechanic": "A {frontarc} attack is one that uses the {frontarc} icon on the ship card. Ships with only {singleturretarc} or {fullfrontarc} attacks can't use effects that need one; that's different from checking whether the defender is in your {frontarc}.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["screech-first-order-tie-rb-heavy", "iota-squadron-pilot-first-order-tie-rb-heavy", "thunderclap-first-order-tie-rb-heavy", "pulse-first-order-tie-rb-heavy", "disruptor-first-order-tie-rb-heavy", "tormentor-first-order-tie-rb-heavy", "han-solo-tie-rb-heavy-empire", "jojo-btl-s8-k-wing", "hodo-btl-s8-k-wing"]},
     {"why": "Needs you to perform a {frontarc} attack", "strength": "strong", "status": "approved",
      "cards": ["ancillary-ion-weapons-cannon-soc", "arliz-hadrassian-btl-a4-y-wing", "optimized-prototype",
                "veteran-tail-gunner-gunner", "migs-mayfeld-gunner", "locked-and-loaded"]},
@@ -147,6 +162,8 @@
   "rr-21": {
    "mechanic": "Rerolling dice is not rolling dice: effects that trigger before or after rolling dice don't trigger on a reroll.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["crosshair-gunner"]},
     {"why": "Same ability as the Count Dooku named in the ruling", "strength": "strong", "status": "approved",
      "cards": ["count-dooku-sith-infiltrator-soc"]},
     {"why": "Triggers after dice are rolled", "strength": "strong", "status": "approved",
@@ -162,6 +179,8 @@
   "rr-102": {
    "mechanic": "Gaining two or more tokens from one effect is a single instance of gaining tokens, so \"after you gain a token\" abilities trigger once.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["rune-haako-sheathipede-i-class-shuttle", "rune-haako-crew", "power-diverted-configuration"]},
     {"why": "Triggers after a ship gains or receives a token", "strength": "strong", "status": "approved",
      "cards": ["hound-laat-i-gunship", "dace-bonearm-hwk-290-light-freighter", "dash-rendar-yt-2400-light-freighter-scum", "dash-rendar-yt-2400-light-freighter-ylf-sl",
                "first-order-ordnance-tech-gunner-eod", "gyro-cockpit",
@@ -183,6 +202,8 @@
   "rr-101": {
    "mechanic": "\"While you perform an attack\" effects end when the attack ends: the Aftermath step isn't part of the attack, so a bonus attack made then isn't affected by them.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["thunderclap-first-order-tie-rb-heavy", "heavy-twin-laser-turret-modification"]},
     {
      "why": "Has an effect that lasts \"during this attack\"",
      "strength": "strong",
@@ -237,6 +258,8 @@
   "rr-87": {
    "mechanic": "An ability that refers to an upgrade type also works with upgrades that have that type plus another one (but slots granted like Weapon Hardpoint's don't work this way).",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["hodo-btl-s8-k-wing", "power-diverted-configuration"]},
     {"why": "Refers to an equipped upgrade of a type that some multi-type upgrades share ({missile}, {payload}, {modification})", "strength": "strong", "status": "approved",
      "cards": ["heavy-weapon-turret", "heavy-weapon-turret-eod", "ordnance-team-team", "ordnance-tubes-hardpoint", "theta-4-tie-sf-fighter-eod", "nix-jerd-crew-eod",
                "parting-gift-talent", "parting-gift-talent-boe", "intuitive-interface", "lin-gaava-tie-fo-fighter"]},
@@ -284,6 +307,8 @@
   "rr-56": {
    "mechanic": "An effect that recovers charges only recovers them on its own card, unless it says otherwise.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["omega-crew"]},
     {"why": "Recovers charges without saying which card, so only on itself (like Elusive)", "strength": "strong", "status": "approved",
      "cards": ["bomblet-generator-payload", "chewbacca-crew-resistance", "clan-training-talent", "gnk-gonk-droid-crew", "general-grievous-crew", "seventh-fleet-gunner-gunner",
                "treacherous-talent", "vult-skerris-tie-d-defender", "vult-skerris-tie-in-interceptor-tie-interceptor", "wolffe-arc-170-starfighter", "wolffe-arc-170-starfighter-soc"]},
@@ -295,6 +320,8 @@
   "rr-30": {
    "mechanic": "An ionized ship can only perform the {focus} action, even when an ability grants it a different action after it executes a maneuver.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["hype-fazon-resistance-racer", "hunter-omicron-class-attack-shuttle", "han-solo-tie-rb-heavy-empire"]},
     {"why": "Grants a non-{focus} action after you execute a maneuver", "strength": "strong", "status": "approved",
      "cards": ["cai-threnalli-t-70-x-wing", "cai-threnalli-bta-nr2-y-wing-y-wing", "cai-threnalli-bta-nr2-w-y-wing-wartime", "cai-threnalli-t-70-x-wing-eod", "c1-10p-astromech",
                "computer-assisted-handling-modification-boe", "pinpoint-tractor-array", "stygium-reserve-modification-sl", "stabilizing-astromech-astromech-boe",
@@ -369,6 +396,8 @@
   "rr-104": {
    "mechanic": "Thermal Detonators are dropped one at a time, so each one is its own instance of dropping a device: \"after you drop a device\" abilities trigger for each.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["jojo-btl-s8-k-wing"]},
     {"why": "Triggers after you drop or launch a device", "strength": "strong", "status": "approved",
      "cards": ["cad-bane-crew", "swift-approach-talent-tbe"]},
     {"why": "Triggers after you drop or launch a device (left out in review: these ships can't drop more than 1 device in a round)", "strength": "strong", "status": "rejected",
@@ -424,6 +453,8 @@
   "rr-13": {
    "mechanic": "Mines aren't bombs: an effect that refers to bombs (like Sabine Wren's) doesn't apply to mines.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["jojo-btl-s8-k-wing"]},
     {"why": "Another mine, so Sabine Wren doesn't affect it either", "strength": "strong", "status": "approved",
      "cards": ["cluster-mines-payload", "conner-nets-payload"]},
     {"why": "Refers only to bombs, so it doesn't work with mines", "strength": "possible", "status": "approved",
@@ -443,6 +474,8 @@
   "rr-16": {
    "mechanic": "A ship can't be outside a remote's arcs if the remote has none, so \"while you are not in its arc\" abilities can't be used against it.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["kalani-sheathipede-i-class-shuttle"]},
     {"why": "Needs you to be outside the defender's arc (can't be used against a remote with no arcs)", "strength": "strong", "status": "approved",
      "cards": ["autoblasters-cannon", "blindspot-targeter-sensor", "general-grievous-belbullab-22-starfighter", "outmaneuver-talent", "precision-holo-targeter-tech-eod", "wedge-antilles-gunner"]},
     {"why": "Needs you to be outside the enemy's {bullseyearc} (a remote with no bullseye arc)", "strength": "possible", "status": "approved",
@@ -476,6 +509,8 @@
   "rr-27": {
    "mechanic": "An action whose color isn't stated is white, but one a ship performs \"on its action bar\" uses that action bar's color.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["kalani-sheathipede-i-class-shuttle"]},
     {"why": "Has its own **Action:** with no color, like Lando Calrissian (Crew)", "strength": "strong", "status": "approved",
      "cards": ["agent-terex-crew", "cloaking-device-illicit", "gnk-gonk-droid-crew", "hondo-ohnaka-firespray-class-patrol-craft", "hondo-ohnaka-crew", "ig-11-crew",
                "kuiil-crew", "kylo-ren-crew", "passive-sensors-sensor", "r5-astromech-astromech", "r5-d8-astromech", "r5-d8-astromech-boy", "r5-k6-astromech-boy",
@@ -543,6 +578,8 @@
   "rr-34": {
    "mechanic": "A card's action that needs a target fails if there's no valid target to choose.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["kalani-sheathipede-i-class-shuttle"]},
     {"why": "Has its own **Action:** that must choose a ship or object", "strength": "strong", "status": "approved",
      "cards": ["hondo-ohnaka-crew", "hondo-ohnaka-firespray-class-patrol-craft", "agent-terex-crew", "kylo-ren-crew", "tal-merrik-crew"]}
    ]
@@ -559,6 +596,8 @@
   "rr-3": {
    "mechanic": "A ship isn't in its own firing arc, so \"a friendly ship in your arc\" never means yourself.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["rune-haako-crew"]},
     {"why": "Affects a friendly ship in one of your arcs", "strength": "strong", "status": "approved",
      "cards": ["ahsoka-tano-gunner", "ahsoka-tano-crew-crew", "dt-798-gunner", "jan-ors-hwk-290-light-freighter", "kanan-jarrus-vcx-100-light-freighter", "korkie-kryze-crew",
                "kyle-katarn-hwk-290-light-freighter", "l4e-r5-astromech", "savage-opress-crew", "shasa-zaro-bta-nr2-y-wing", "shasa-zaro-bta-nr2-w-y-wing-wartime",
@@ -568,6 +607,8 @@
   "rr-4": {
    "mechanic": "A firing arc extends to range 3 even if the weapon using it doesn't, so \"in your firing arc\" checks reach range 1-3.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["admiral-trench-crew", "poggle-the-lesser-crew", "rune-haako-crew"]},
     {"why": "Checks whether a ship is in your firing arc, without a range of its own", "strength": "strong", "status": "approved",
      "cards": ["hound-laat-i-gunship", "ben-teene-mg-100-starfortress", "count-dooku-sith-infiltrator", "dt-798-gunner", "dedicated-gunners-gunner-eod", "dengar-gunner", "fenn-rau-sheathipede-class-shuttle-sheathipede", "gamut-key-hwk-290-light-freighter", "jan-ors-hwk-290-light-freighter", "kanan-jarrus-vcx-100-light-freighter", "kanan-jarrus-hwk-290-light-freighter-hwk-290", "kyle-katarn-hwk-290-light-freighter", "l4e-r5-astromech", "nom-lumb-jumpmaster-5000", "notorious-talent", "rey-gunner", "roark-garnet-hwk-290-light-freighter", "seventh-fleet-gunner-gunner", "shadow-caster-title", "theta-4-tie-sf-fighter-eod", "torkil-mux-hwk-290-light-freighter", "t-pusk-hwk-290-light-freighter"]}
    ]
@@ -595,6 +636,8 @@
   "rr-7": {
    "mechanic": "While locking you must choose another valid object if there is one; a lock only fails when there's no valid object.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["hunter-omicron-class-attack-shuttle", "hunter-crew"]},
     {"why": "Changes which objects you can lock, or forces a lock", "strength": "strong", "status": "approved",
      "cards": ["colonel-jendon-lambda-class-t-4a-shuttle", "experimental-scanners", "experimental-scanners-tech-eod", "gar-saxon-gunner-gunner", "tracking-torpedoes"]},
     {"why": "Triggers when you fail an action (added in review: shows when a lock counts as failed)", "strength": "strong", "status": "approved",
@@ -622,6 +665,8 @@
   "rr-10": {
    "mechanic": "A lock is a token of the ship it's assigned to (so it's among that ship's \"your tokens\"), while \"your lock\" means the lock your ship assigned.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["power-diverted-configuration"]},
     {"why": "Refers to \"your tokens\" or your red tokens, which include locks on you", "strength": "strong", "status": "approved",
      "cards": ["holo-tie-ba-interceptor", "vengeful-talent-boy", "count-dooku-sith-infiltrator", "amilyn-holdo-crew"]},
     {"why": "Refers to \"your lock\": the lock you have on another ship", "strength": "strong", "status": "approved",
@@ -797,6 +842,8 @@
   "rr-70": {
    "mechanic": "When another ship modifies a ship's dice for it, the other ship is doing the modifying, so Padme Amidala's 1-{focus}-result limit on that ship doesn't stop it.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["nute-gunray-sheathipede-i-class-shuttle"]},
     {
      "why": "Another ship changes a {focus} result on a friendly ship's attack",
      "strength": "strong",
@@ -961,6 +1008,8 @@
   "rr-82": {
    "mechanic": "Rolling an additional attack die isn't modifying dice, so it still works with attacks whose dice can't be modified.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["nute-gunray-sheathipede-i-class-shuttle"]},
     {
      "why": "Other bonus attacks whose dice can't be modified, like Snap Shot",
      "strength": "strong",
@@ -992,6 +1041,8 @@
   "rr-83": {
    "mechanic": "When \"after you execute a maneuver\" effects and an enemy's \"after an enemy ship executes a maneuver\" attack trigger together, the first player's effects resolve first; if a ship moves out of range or arc first, the attack can't be performed.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["hype-fazon-resistance-racer", "hunter-omicron-class-attack-shuttle", "han-solo-tie-rb-heavy-empire"]},
     {
      "why": "Bonus attack after an enemy ship executes a maneuver, like Snap Shot",
      "strength": "strong",
@@ -1084,6 +1135,8 @@
   "rr-90": {
    "mechanic": "If a ship's initiative changes during the Engagement Phase to a step that has already passed, it engages at the current step, after the other ships at that step.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["hype-fazon-resistance-racer"]},
     {
      "why": "Initiative changes with being damaged, like \"Rush\"",
      "strength": "strong",
@@ -1548,6 +1601,8 @@
   "rr-35": {
    "mechanic": "A Tallon Roll is fully executed if the ship fits at any of the three positions; it must use a valid one if one exists.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["omega-omicron-class-attack-shuttle"]},
     {
      "why": "Performs or changes a Tallon Roll",
      "strength": "strong",
@@ -1602,6 +1657,8 @@
   "rr-40": {
    "mechanic": "Effects that trigger when a ship is destroyed resolve in the Aftermath step if it was destroyed during an attack; otherwise they're queued right away.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["kalani-sheathipede-i-class-shuttle", "nuvo-vindi-sheathipede-i-class-shuttle", "wat-tambor-crew"]},
     {
      "why": "Triggers when you are destroyed",
      "strength": "strong",
@@ -1791,6 +1848,8 @@
   "forum-101": {
    "mechanic": "A lock transferred to a ship that can't be locked is removed from the first ship, then breaks.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["disruptor-first-order-tie-rb-heavy"]},
     {
      "why": "Transfers a lock to another friendly ship, like \"Holo\"",
      "strength": "strong",
@@ -2055,6 +2114,8 @@
   "forum-55": {
    "mechanic": "Remotes can't gain tokens other than locks, so tokens can't be transferred to them.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["rune-haako-sheathipede-i-class-shuttle", "rune-haako-crew"]},
     {
      "why": "Transfers your tokens to an enemy ship, like Cad Bane",
      "strength": "strong",
@@ -2110,6 +2171,8 @@
   "forum-52": {
    "mechanic": "An action on an upgrade's action bar is added to the ship's action bar, even if the ship already has that action, so it triggers Intuitive Interface.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["lapiz-cutter-title", "sarnath-tactical-relay", "the-marauder-title", "defense-assist-mgk-300-configuration"]},
     {
      "why": "Pilots with the Intuitive Interface ship ability",
      "strength": "strong",
@@ -2322,6 +2385,8 @@
   "forum-31": {
    "mechanic": "Spending a die result is a dice modification, so it isn't allowed during a primary attack at range 0 (special attacks are fine).",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["griff-halloran-resistance-racer"]},
     {
      "why": "Other version of Targeting Matrix",
      "strength": "strong",
@@ -2414,7 +2479,10 @@
   "forum-7": {
    "mechanic": "An ability that says you may coordinate a ship isn't a coordinate action, so it works while stressed and doesn't count toward the action limit.",
    "skipped": "Reviewed (Nov 25, 2026): no other cards to link.",
-   "groups": []
+   "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["rune-haako-sheathipede-i-class-shuttle"]}
+   ]
   },
   "epic-team-1": {
    "mechanic": "Only the player whose effect flipped a dial faceup (or who assigned the condition) may view it.",
@@ -2461,6 +2529,8 @@
   "rr-69": {
    "mechanic": "Sets a ship's dial to a new maneuver after it is revealed (the new maneuver becomes the revealed maneuver).",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["torra-doza-resistance-racer", "rune-haako-crew"]},
     {"why": "Sets a dial to a different maneuver after it's revealed", "strength": "strong", "status": "approved",
      "cards": ["saesee-tiin-delta-7-aethersprite", "saesee-tiin-delta-7b-aethersprite-delta-7b", "captain-needa-command", "strategic-commander-command",
                "hera-syndulla-vcx-100-light-freighter-vcx-100", "hera-syndulla-attack-shuttle", "kaydel-connix-crew", "r2-a6-astromech", "slave-i-title"]},
@@ -2475,6 +2545,8 @@
   "rr-84": {
    "mechanic": "When changes to a revealed maneuver's speed, difficulty or bearing apply (Reveal Dial vs Execute Maneuver), and that changing a maneuver without setting the dial doesn't change the revealed maneuver.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["bo-keevil-resistance-racer", "omega-omicron-class-attack-shuttle"]},
     {"why": "Sets a dial to a different maneuver after it's revealed", "strength": "strong", "status": "approved",
      "cards": ["saesee-tiin-delta-7-aethersprite", "saesee-tiin-delta-7b-aethersprite-delta-7b", "captain-needa-command", "strategic-commander-command",
                "hera-syndulla-vcx-100-light-freighter-vcx-100", "kaydel-connix-crew", "r2-a6-astromech", "slave-i-title"]},
@@ -2491,6 +2563,8 @@
   "rr-68": {
    "mechanic": "A revealed maneuver's difficulty, speed and bearing are its printed ones: effects that change the difficulty don't change what's checked.",
    "groups": [
+    {"why": "Special Operatives cards (reviewed December 19, 2026)", "strength": "possible", "status": "approved",
+     "cards": ["torra-doza-resistance-racer", "rune-haako-crew"]},
     {"why": "Checks the speed, bearing or color of your (or another ship's) revealed maneuver", "strength": "strong", "status": "approved",
      "cards": ["contrail-nimbus-class-v-wing", "contrail-nimbus-class-v-wing-soc", "hawk-laat-i-gunship", "hawk-clone-z-95-headhunter-z-95", "accelerated-sensor-array-tech-eod",
                "dinee-ellberger-naboo-royal-n-1-starfighter", "fenn-rau-crew", "gavyn-sykes-naboo-royal-n-1-starfighter", "jango-fett-firespray-class-patrol-craft",

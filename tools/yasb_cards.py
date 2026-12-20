@@ -12,6 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 YASB = ROOT / "data" / "yasb" / "yasb-cards.json"
+EDITS = ROOT / "data" / "card-edits.json"
 
 ICON_WORDS = {
     "ROTATEARC": "rotate", "DEVICE": "payload", "SINGLETURRETARC": "singleturretarc",
@@ -117,9 +118,13 @@ def keyword_list(*lists):
 
 
 def required_keywords(r):
-    """Every ["Keyword", ...] restriction. build_data keeps only real keywords (not ship types or ship abilities)."""
-    return keyword_list(*([str(v) for v in item[1:]] for item in r or []
-                          if isinstance(item, list) and item and item[0] == "Keyword"))
+    """Every ["Keyword", ...] or ["FactionOrKeyword", keyword, faction] restriction. build_data keeps only real keywords (not ship types or ship abilities)."""
+    return keyword_list(*([str(v) for v in (item[1:2] if item[0] == "FactionOrKeyword" else item[1:])] for item in r or []
+                          if isinstance(item, list) and item and item[0] in ("Keyword", "FactionOrKeyword")))
+
+
+FACTION_SHORT = {"Rebel Alliance": "Rebel", "Galactic Empire": "Imperial", "Scum and Villainy": "Scum",
+                 "Galactic Republic": "Republic", "Separatist Alliance": "Separatist"}
 
 
 def restriction_text(r):
@@ -145,6 +150,11 @@ def restriction_text(r):
             parts.append("Limited ship")
         elif kind == "FactionOrUnique":
             parts.append(" or ".join(vals))
+        elif kind == "FactionOrKeyword":        # as printed: "Republic or squad including Bad Batch"
+            parts.append(" or ".join([FACTION_SHORT.get(v, v) for v in vals[1:]] + [f"squad including {vals[0]}"]))
+        elif kind == "IsPilot":                 # as in the points document: "Pilot is Boba Fett or Jango Fett"
+            names = item[1] if isinstance(item[1], list) else vals
+            parts.append("Pilot is " + (", ".join(names[:-1]) + ", or " + names[-1] if len(names) > 2 else " or ".join(names)))
         else:
             parts.append(re.sub(r"([a-z])([A-Z])", r"\1 \2", kind) + (" " + " ".join(vals) if vals else ""))
     return ", ".join(parts) or None
@@ -176,8 +186,12 @@ def yasb_cards(d):
 
     # ship abilities (chassis)
     chassis_ships = {}
+    own = {}                                    # ship -> does every pilot have its own ability instead of the ship's?
+    for p in d["pilotsById"]:
+        if p.get("ship") and not p.get("skip"):
+            own[p["ship"]] = own.get(p["ship"], True) and bool(p.get("chassis"))
     for sname, s in ships.items():
-        if s.get("chassis"):
+        if s.get("chassis") and not own.get(sname):
             chassis_ships.setdefault(s["chassis"], []).append(sname)
     for p in d["pilotsById"]:
         if p.get("chassis") and p.get("ship"):
@@ -241,6 +255,8 @@ def yasb_cards(d):
         slots = [u["slot"]] + [s for s in (u.get("also_occupies_upgrades") or []) if s != u["slot"]]
         fac = u.get("faction")
         factions = fac if isinstance(fac, list) else ([fac] if fac else [])
+        if not factions:                        # "Republic or squad including Bad Batch": listed under Republic
+            factions = [f for r in u.get("restrictions") or [] if r[0] == "FactionOrKeyword" for f in r[2:]]
         slot_names = [SLOT_DISPLAY.get(s, s) for s in slots]
         card = {
             "base": f"{slug(bare(disp))}-{slug(slot_names[0])}", "name": disp, "type": "Upgrade", "slot": slot_names,
@@ -315,6 +331,26 @@ def assign_ids(ycards):
     return groups
 
 
+def apply_edits(ycards):
+    """Corrections from data/card-edits.json. A ship ability's text also changes on the pilots that have it."""
+    if not EDITS.exists():
+        return
+    by_id = {c["id"]: c for c in ycards}
+    for cid, e in json.loads(EDITS.read_text(encoding="utf-8"))["cards"].items():
+        c = by_id.get(cid)
+        if c is None:
+            print(f"WARNING: card-edits.json names unknown card {cid}")
+            continue
+        for k, v in e["set"].items():
+            if c.get(k) == v:
+                print(f"WARNING: card-edits.json: {cid} already has this {k} in YASB, delete it from the entry")
+            c[k] = v
+            if c["type"] == "Ship Ability" and k == "text":
+                for p in ycards:
+                    if (p.get("shipAbility") or {}).get("id") == cid:
+                        p["shipAbility"]["text"] = v
+
+
 def pdf_base(c):
     """Matching key for a card that came from the PDFs."""
     n = slug(c["name"])
@@ -332,12 +368,13 @@ def merge(cards, rulings, errata, curated):
         return cards, None
     ycards = yasb_cards(d)
     groups = assign_ids(ycards)
+    apply_edits(ycards)
     by_name = {}
     for c in ycards:
         by_name.setdefault((norm_name(bare(c["name"])), c["type"]), []).append(c)
     ship_alias = {norm_name(k): v for k, v in curated.get("yasbShipAliases", {}).items()}
 
-    out = {c["id"]: dict(c, rulings=[], errata=[], aliases=[], origin="yasb") for c in ycards}
+    out = {c["id"]: dict(c, rulings=[], errata=[], aliases=list(c.get("aliases") or []), origin="yasb") for c in ycards}
     remap = {}
     unmatched = []
     for old_id, pc in cards.items():

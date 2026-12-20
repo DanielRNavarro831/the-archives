@@ -60,27 +60,30 @@ module.exports = function dataChecks() {
   // ---- values
   const kwEdits = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "keyword-edits.json"), "utf8")).cards;
   const kwWant = (c, list) => { const e = kwEdits[c.id] || {}; return [...new Set([...list.filter((k) => !(e.remove || []).includes(k)), ...(e.add || [])])]; };
+  const edits = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "card-edits.json"), "utf8")).cards;
+  const edited = (id) => (edits[id] || {}).set || {};
   const diff = {};
   const cmp = (what, c, want, got) => { diff[what] = diff[what] || []; if (!same(nil(want), nil(got))) diff[what].push(`${c.id}: YASB ${show(want)}, site ${show(got)}`); };
   for (const [y, c, type, text] of pairs) {
-    cmp("Card text", c, words(text) || null, words(c.text) || null);
+    const ed = edited(c.id);
+    cmp("Card text", c, words(ed.text ?? text) || null, words(c.text) || null);
     if (type !== "Pilot" && type !== "Upgrade") continue;
     cmp("Charges, Force and limits", c, [y.charge, y.force, y.recurring, y.unique ? 1 : y.max_per_squad].map(nil), [c.charge, c.force, c.recurring, c.limited].map(nil));
     if (type === "Pilot") {
       const s = { ...Y.ships[y.ship], ...(y.ship_override || {}) };
-      cmp("Pilot faction, ship and initiative", c, [[y.faction], y.ship, y.skill], [c.factions, c.ship, c.initiative]);
+      cmp("Pilot faction, ship and initiative", c, [[y.faction], y.ship, ed.initiative ?? y.skill], [c.factions, c.ship, c.initiative]);
       cmp("Pilot attack, agility, hull and shields", c,
         [Object.keys(ARCS).filter((k) => k in s).map((k) => `${ARCS[k]} ${s[k]}`).sort(), s.agility, s.hull, s.shields, s.energy].map((v) => v ?? null),
         [c.stats.attacks.map((a) => `${a.arc} ${a.v}`).sort(), c.stats.agility, c.stats.hull, c.stats.shields, c.stats.energy].map((v) => v ?? null));
-      cmp("Pilot actions", c, actions(s.actions), siteActions(c.actions));
+      cmp("Pilot actions", c, ed.actions ? siteActions(ed.actions) : actions(s.actions), siteActions(c.actions));
       cmp("Pilot maneuver dials", c, s.maneuvers, c.dial);
       cmp("Pilot base sizes", c, s.base, c.base_size);
-      cmp("Pilot ship abilities", c, (y.chassis || s.chassis) ? words((T.chassis_translations[y.chassis || s.chassis] || {}).text) : null, c.shipAbility ? words(c.shipAbility.text) : null);
+      cmp("Pilot ship abilities", c, (y.chassis || s.chassis) ? words(edited((c.shipAbility || {}).id).text ?? (T.chassis_translations[y.chassis || s.chassis] || {}).text) : null, c.shipAbility ? words(c.shipAbility.text) : null);
       cmp("Keywords", c, kwWant(c, [...(y.keyword || []), ...(Y.ships[y.ship].keyword || []).filter((k) => k !== "TIE")]), c.keywords);
     } else {
       const slots = [y.slot, ...(y.also_occupies_upgrades || []).filter((s) => s !== y.slot)].map((s) => SLOT[s] || s);
-      cmp("Upgrade slots and factions", c, [slots, [].concat(y.faction || [])], [c.slot, c.factions]);
-      cmp("Upgrade ship restrictions", c, y.ship, c.restrictedShip);
+      cmp("Upgrade slots and factions", c, [ed.slot || slots, ed.factions || [].concat(y.faction || (y.restrictions || []).filter((r) => r[0] === "FactionOrKeyword").flatMap((r) => r.slice(2)))], [c.slot, c.factions]);
+      cmp("Upgrade ship restrictions", c, ed.restrictedShip || y.ship, c.restrictedShip);
       cmp("Upgrade other restrictions are shown", c, !!(y.restrictions && y.restrictions.length) || null, !!c.restriction || null);
       cmp("Keywords", c, kwWant(c, y.keyword || []), c.keywords);
     }

@@ -1,0 +1,224 @@
+{
+ "_readme": "Card corrections on top of YASB's data, where it differs from the printed card or an XWA document. card id -> why (the source) and set (the fields to replace, as they appear in site/data/archives.js). A ship ability's text also changes on its pilots. build_data.py warns when an entry no longer changes anything, e.g. after YASB fixes the card: then delete that field. Keywords have their own file, keyword-edits.json.",
+ "cards": {
+  "general-grievous-belbullab-22-starfighter": {
+   "why": "YASB uses one name for both General Grievous pilots, so this card got the new one's text",
+   "set": {
+    "text": "While you perform a primary attack, if you are not in the defender's firing arc, you may reroll up to 2 attack dice."
+   }
+  },
+  "bo-keevil-resistance-racer": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "After you fully execute a maneuver, if there is an enemy ship at range 1, you may remove 1 disarm token."
+   }
+  },
+  "hype-fazon-resistance-racer": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "After you perform a {boost} or {barrelroll} action, you **must** spend 1 {charge}, if able.\nDuring the Engagement Phase, if your {charge} is active, treat your initiative value as 3."
+   }
+  },
+  "rune-haako-sheathipede-i-class-shuttle": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "At the start of the Engagement Phase, you may choose an enemy ship at range 1-2 in your firing arc. That ship may transfer all its green tokens to you. If you do not gain any green tokens this way, you may coordinate."
+   }
+  },
+  "nuvo-vindi-sheathipede-i-class-shuttle": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "**Setup:** After placing forces, choose up to 3 friendly Droid ships. Each chosen Droid ship is equipped with a **Deadman's Switch** upgrade."
+   }
+  },
+  "nute-gunray-sheathipede-i-class-shuttle": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "While you defend or perform an attack, if there are 2 or more friendly calculating ships at range 0-1 of you, you may roll 1 additional die.\nWhile you defend, if there are no friendly calculating ships in the attack arc, you cannot modify your dice."
+   }
+  },
+  "omega-omicron-class-attack-shuttle": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "After you reveal a speed 3 turn [{turnleft} or {turnright}] maneuver, you may spend 2 {charge} and gain 1 deplete token to perform it as a white Tallon Roll [{trollleft} or {trollright}] in the same direction."
+   }
+  },
+  "hunter-omicron-class-attack-shuttle": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "After you fully execute a maneuver, you may spend 3 {charge}. If you do, you may perform a {boost} action.\nWhile you have at least 1 inactive {charge}, you may ignore range restrictions while acquiring locks."
+   }
+  },
+  "tech-omicron-class-attack-shuttle": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "At the start of the End Phase, if you are not shielded, you may spend 2 {charge}. If you do, gain 1 strain token and recover 1 shield."
+   }
+  },
+  "disruptor-first-order-tie-rb-heavy": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "During the System Phase, you may spend 3 {charge}.\nWhile all your {charge} are inactive, ships at range 0-1 of you cannot be coordinated or gain jam tokens, and ships cannot acquire locks on them."
+   }
+  },
+  "tormentor-first-order-tie-rb-heavy": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "While you perform a {cannon} attack, you may treat the {bullseyearc} requirement as {singleturretarc} for that attack. If you do, treat the range requirement as 2."
+   }
+  },
+  "hodo-btl-s8-k-wing": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "While you perform a {torpedo} or {missile} attack, you **must** treat the {frontarc} requirement as {singleturretarc} for that attack."
+   }
+  },
+  "nute-gunray-crew": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 without the **Independent Calculations** ship ability to change 1 of your {focus} results to an {evade} or {hit} result. After you defend, if there are no calculating friendly ships in the attack arc, gain 1 strain token."
+   }
+  },
+  "crosshair-gunner": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "While you perform a primary attack against a ship you have locked, before rolling dice, you may spend 2 {charge}.\nWhile you perform a primary attack, if all of your {charge} are inactive, before the Neutralize Results step, you may gain 1 strain token to cancel 1 {evade} result."
+   }
+  },
+  "tech-crew": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "After you perform a {reinforce} action, you may gain 1 deplete token to repair a faceup damage card. If you do, and that card has the **Ship** trait, repair that card again."
+   }
+  },
+  "echo-crew": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "During the System Phase, you may spend 2 {charge}.\nAt the start of the Engagement Phase, if all your {charge} are inactive, you may gain 1 strain token to jam an enemy ship at range 1 of you, or an enemy ship at range 1-3 of you that you have locked."
+   }
+  },
+  "the-marauder-title": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "You are not considered depleted or strained unless you have 2 or more deplete or strain tokens, respectively. (You still remove 1 deplete and 1 strain token after you execute a blue maneuver.)"
+   }
+  },
+  "power-diverted-configuration": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "**Turrets:**\nWhile you have exactly 1 disarm token, you can still perform primary attacks at range 1.\nAfter you gain a disarm token, you may flip this card.\n**Ordnance:**\nWhile you have exactly 1 disarm token, you can still perform {torpedo} and {missile} attacks against enemies you have locked. If you do, during the Modify Dice step, you can only modify your dice by spending your lock.\nAfter you gain a disarm token, you may flip this card.",
+    "aliases": [
+     "Power Diverted: Turrets",
+     "Power Diverted: Ordnance"
+    ]
+   }
+  },
+  "automated-cannons": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "text": "After you perform an action, you may perform a red {rotate} action.\nYou can only rotate your {singleturretarc} indicator to your {frontarc} or {reararc}. You must treat the {frontarc} requirement of your equipped {cannon} upgrades as {singleturretarc}."
+   }
+  },
+  "kalani-sheathipede-i-class-shuttle": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "actions": [
+     {
+      "a": "calculate",
+      "c": "white",
+      "linked": false
+     },
+     {
+      "a": "coordinate",
+      "c": "white",
+      "linked": false
+     }
+    ]
+   }
+  },
+  "iota-squadron-pilot-first-order-tie-rb-heavy": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "initiative": 2,
+    "flavor": "Led by both General Hux and Supreme Leader Kylo Ren, Iota Squadron participated in the conquest of Corellia by the First Order."
+   }
+  },
+  "lapiz-cutter-title": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "slot": [
+     "Title"
+    ]
+   }
+  },
+  "omega-crew": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "restriction": "Squad including Bad Batch"
+   }
+  },
+  "gonky-crew": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "restriction": "Squad including Bad Batch"
+   }
+  },
+  "maneuver-assist-mgk-300-configuration": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "restrictedShip": [
+     "TIE/rb Heavy",
+     "First Order TIE/rb Heavy"
+    ]
+   }
+  },
+  "target-assist-mgk-300-configuration": {
+   "why": "Printed card (Special Operatives Reinforcements Pack)",
+   "set": {
+    "restrictedShip": [
+     "TIE/rb Heavy",
+     "First Order TIE/rb Heavy"
+    ]
+   }
+  },
+  "andrasta-title": {
+   "why": "XWA points document 50P 2.2",
+   "set": {
+    "factions": [
+     "Scum and Villainy"
+    ]
+   }
+  },
+  "marauder-title": {
+   "why": "XWA points document 50P 2.2",
+   "set": {
+    "factions": [
+     "Scum and Villainy"
+    ]
+   }
+  },
+  "slave-i-title": {
+   "why": "XWA points document 50P 2.2",
+   "set": {
+    "factions": [
+     "Scum and Villainy"
+    ]
+   }
+  },
+  "slave-i-title-separatist": {
+   "why": "XWA points document 50P 2.2",
+   "set": {
+    "factions": [
+     "Scum and Villainy",
+     "Separatist Alliance"
+    ]
+   }
+  },
+  "enhanced-jamming-suite-configuration": {
+   "why": "XWA points document 50P 2.2",
+   "set": {
+    "standardized": true
+   }
+  }
+ }
+}

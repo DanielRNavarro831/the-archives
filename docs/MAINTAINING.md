@@ -41,6 +41,17 @@ This also fixes cards a document **misnames**. For example, the FAQ says "Admira
 wrong name becomes an alias: it links to the real card and search finds it. A card with no text and no
 stats on the site is usually one of these.
 
+### Corrections on top of YASB
+
+Where YASB differs from the printed card or an XWA document, the fix goes in `data/card-edits.json`:
+card id → `why` (the source) and `set` (the fields to replace, e.g. `text`, `initiative`, `actions`,
+`restriction`, `restrictedShip`, `factions`). Correcting a ship ability's text also corrects its pilots.
+The build warns when YASB has caught up and an entry is no longer needed. The tests expect the corrected values.
+
+Watch for this after a refresh: YASB looks card text up by name, so a new pilot with the same name as an
+older one can overwrite its text (it happened to General Grievous in December 2026). Compare the old and new
+`site/data/archives.js` and check every older card whose text changed.
+
 ### Pilot captions
 
 The line printed under a named pilot's name ("Red Five") isn't in YASB, so it comes from xwing-data2

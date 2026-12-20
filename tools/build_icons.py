@@ -38,6 +38,10 @@ SHIP_FIXES = {"gauntletfighter": "|", "tridentclassassaultship": "6", "rogueclas
               "st70assaultship": "}", "clonez95headhunter": "\u00a1"}
 glyphs["ship"].update(SHIP_FIXES)
 
+# In the ship font, but not in our name table (names and characters from YASB's December 2026 table)
+glyphs["ship"].update({"firstordertierbheavy": "\u00a4", "omicronclassattackshuttle": "\u00a3",
+                       "resistanceracer": "\u00a5", "sheathipedeiclassshuttle": "\u00a2"})
+
 # Ships whose YASB name differs from the font's name (variants share the same silhouette)
 SHIP_ALIASES = {"delta7baethersprite": "delta7aethersprite", "btanr2wywing": "btanr2ywing",
                 "cr90corelliancorvette": "cr90corvette", "tieininterceptor": "tieinterceptor"}

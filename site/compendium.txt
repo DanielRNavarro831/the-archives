@@ -746,6 +746,12 @@ CONTENTS
       Q: Does the Mining Guild TIE's Notched Stabilizers ship ability allow it to barrel roll through or onto asteroids?
       A: Yes.
 
+17.20  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Nov 24, 2026, 7:17 AM — https://www.xwing.life/forum/rules-questions/110]  Cards: Hype Fazon
+      Q: It is not clear to me by the way the ability is worded. Can he fail a boost or barrel roll and still spend his charge? Or does failing an action count as not performing an action?
+      A: Second point under Fail in the RRG clearly explain it:
+         "An effect that fails does not trigger any effects that would occur after a ship resolves that effect."
+         If Hype fails the boost or barrel roll, he cannot spend his s charge.
+
 ========================================================================
 §18  BEARING
 ========================================================================
