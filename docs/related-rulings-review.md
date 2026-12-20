@@ -5,6 +5,188 @@ Nothing here is on the site yet. Tick the cards that should show the ruling (or 
 that shouldn't) and send it back. Approved links would show on a card page under
 "Rulings that may also apply", with a note that the ruling doesn't name that card.
 
+## amg-forum-1: A ship can only perform a scenario action during its own Perform Action step, so an action granted at any other time (including by a coordinate) can't be a scenario action.
+
+> **Q:** Can a ship being coordinated perform a Scenario action?
+>
+> **A:** No, Scenario actions are white actions that are available to every ship in the play area during scenario play. A ship can perform a scenario action only during its Perform Action step. Therefore, a ship cannot perform a scenario action if it is granted an action at any other time.
+
+Already named: none
+
+**Lets a ship perform an unnamed action outside its Perform Action step (reviewed December 20, 2026)** (strong match) — APPROVED, on the site
+
+- [x] **0-66** (Sith Infiltrator): After you defend, you may spend 1 calculate token to perform an action.
+- [x] **Ahsoka Tano** (Delta-7 Aethersprite): After you fully execute a maneuver, you may choose a friendly ship at range 0-1 and spend 1 {force}. That ship may perform an action, even if it is stressed.
+- [x] **Ahsoka Tano** (Delta-7b Aethersprite): After you fully execute a maneuver, you may choose a friendly ship at range 0-1 and spend 1 {force}. That ship may perform an action, even if it is stressed.
+- [x] **Ahsoka Tano** (RZ-1 A-wing): After you fully execute a maneuver, you may choose a friendly ship at range 1-2 and spend 2 {force}. That ship may perform an action, even while stressed.
+- [x] **Airen Cracken** (Z-95-AF4 Headhunter): After you perform an attack, you may choose 1 friendly ship at range 1. That ship may perform an action, treating it as red.
+- [x] **Cad Bane** (Rogue-class Starfighter): During the Engagement Phase, after another ship at range 0-3 is destroyed, you may spend 1 {charge} to perform an action, even while stressed.
+- [x] **Chewbacca** (Scavenged YT-1300): After a friendly ship at range 0-3 is destroyed, before that ship is removed, you may perform an action. Then you may perform a bonus attack. Note:The phrase "before that ship is removed" is not printed on the card, but within the official squad builder.
+- [x] **Count Dooku** (Sith Infiltrator): After you defend, if the attacker is in your firing arc, you may spend 1 {force} to remove 1 of your blue or red tokens. After you perform an attack that hits, you may spend 1 {force} to perform an action.
+- [x] **Edrio Two Tubes** (T-65 X-wing): Before you activate, if you are focused, you may perform an action.
+- [x] **Han Solo** (TIE/rb Heavy): After you fully execute a maneuver or perform a {barrelroll} action, if you are at range 0-1 of an obstacle, you may spend 1 {charge} to perform an action.
+- [x] **Heff Tobber** (UT-60D U-wing): After an enemy ship executes a maneuver, if it is at range 0, you may perform an action.
+- [x] **Lando Calrissian** (Modified YT-1300 Light Freighter): After you fully execute a blue maneuver, you may choose a friendly ship at range 0-3. That ship may perform an action.
+- [x] **Lando Calrissian** (Scavenged YT-1300): After you fully execute a red maneuver or perform a red action, you may spend any number of {charge} to choose that many friendly ships at range 0-2. The chosen ships may perform an action, even while stressed.
+- [x] **Lieutenant Tavson** (Upsilon-Class Command Shuttle): After you suffer damage, you may spend 1 {charge} to perform an action.
+- [x] **Magna Tolvan** (TIE/ln Fighter): While you have 2 or fewer stress tokens, you can perform white actions, even while stressed. After you gain a stress token, you may perform a white action, if able.
+- [x] **Poe Dameron** (T-70 X-wing): After a friendly ship at range 0-2 performs an action during its activation, you may spend 2 {charge}. If you do, that ship may perform a white action, treating it as red.
+- [x] **Tor Phun** (Fang Fighter): After you perform an attack, if the defender was destroyed, you may perform an action, even while stressed. Then you may gain 2 strain tokens to perform a bonus attack.
+- [x] **Valen Rudor** (TIE/ln Fighter): After a friendly ship at range 0-1 defends (after damage is resolved, if any), you may perform an action.
+- [x] **Valen Rudor (SSP)** (TIE/ln Fighter): After a friendly ship at range 0-1 defends (after damage is resolved, if any), you may perform an action.
+- [x] **Vult Skerris** (TIE/d Defender): Action: Gain 1 strain token to recover 1 {charge}. Before you engage, you may spend 1 {charge} to perform an action.
+- [x] **Vult Skerris** (TIE/in Interceptor): Action: Gain 1 strain token to recover 1 {charge}. Before you engage, you may spend 1 {charge} to perform an action.
+- [x] **“Avenger”** (TIE/vn Silencer): After another friendly ship is destroyed, you may perform an action, even while stressed.
+- [x] **“Deathrain”** (TIE/ca Punisher): After you drop or launch a device, you may perform an action.
+
+**Grants a second action right after one the ship performed (reviewed December 20, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Darth Vader** (TIE Advanced x1): After you perform an action, you may spend 1 {force} to perform an action.
+- [x] **Darth Vader (SSP)** (TIE Advanced x1): After you perform an action, you may spend 1 {force} to perform an action.
+- [x] **Poe Dameron** (T-70 X-wing): After you perform an action, you may spend 1 {charge} to perform a white action, treating it as red.
+- [x] **Poe Dameron (EoD)** (T-70 X-wing): After you perform an action, you may spend 1{charge} to perform a white action, treating it as red.
+
+**Pilots with {coordinate} on their action bar (found from each pilot's action bar, so new pilots join automatically)** (strong match) — APPROVED, on the site
+
+- [x] 97 cards: AP-5 (Sheathipede-Class Shuttle), Agent Terex (Xi-class Light Shuttle), Agent Tierny (Xi-class Light Shuttle), Alderaanian Guard (CR90 Corellian Corvette), Asajj Ventress (Trident-class Assault Ship), Aut-0 (Gozanti-class Cruiser), Autopilot Drone (Escape Craft), Benthic Two Tubes (UT-60D U-wing), Blue Squadron Scout (UT-60D U-wing), Bo-Katan Kryze (AaD) (Gauntlet Fighter), Bo-Katan Kryze (Gauntlet Fighter), Bodhi Rook (UT-60D U-wing), Captain Cardinal (Upsilon-Class Command Shuttle), Captain Feroph (TIE Reaper), Captain Hark (Gauntlet Fighter), Captain Kagi (Lambda-class T-4a Shuttle), Captain Oicunn (VT-49 Decimator), Cassian Andor (UT-60D U-wing), Cerra Fellian (Gozanti-class Cruiser), Chopper (Gauntlet Fighter), Cikatro Vizago (C-ROC Cruiser), Colicoid Destroyer (Trident-class Assault Ship), Colonel Jendon (Lambda-class T-4a Shuttle), Commander Malarus (Xi-class Light Shuttle), Cova Nell (Resistance Transport), Death Watch Warrior (Gauntlet Fighter), Echo Base Evacuees (GR-75 Medium Transport), Ezra Bridger (Gauntlet Fighter), Ezra Bridger (Sheathipede-Class Shuttle), Fenn Rau (Sheathipede-Class Shuttle), First Order Collaborators (Raider-class Corvette), First Order Courier (Xi-class Light Shuttle), First Order Sympathizers (Gozanti-class Cruiser), Gar Saxon (Gauntlet Fighter), General Grievous (Sheathipede I-class Shuttle), Gideon Hask (Raider-class Corvette), Gideon Hask (Xi-class Light Shuttle), Heff Tobber (UT-60D U-wing), Iden Versio (Raider-class Corvette), Imperial Super Commando (Gauntlet Fighter), K-2SO (UT-60D U-wing), Kalani (Sheathipede I-class Shuttle), L3-37 (Escape Craft), Lando Calrissian (BoE) (Modified YT-1300 Light Freighter), Lando Calrissian (Escape Craft), Lawless Pirates (Trident-class Assault Ship), Leia Organa (CR90 Corellian Corvette), Lieutenant Dormitz (Upsilon-Class Command Shuttle), Lieutenant Sai (Lambda-class T-4a Shuttle), Lieutenant Tavson (Upsilon-Class Command Shuttle), Logistics Division Pilot (Resistance Transport), Magva Yarro (UT-60D U-wing), Major Mianda (BoE) (TIE/ln Fighter), Major Stridan (Upsilon-Class Command Shuttle), Major Vermeil (TIE Reaper), Mandalorian Resistance Pilot (Gauntlet Fighter), Maul (Gauntlet Fighter), Morna Kee (VT-49 Decimator), New Republic Volunteers (GR-75 Medium Transport), Nite Owl Liberator (Gauntlet Fighter), Nodin Chavdri (Resistance Transport), Nute Gunray (Sheathipede I-class Shuttle), Nuvo Vindi (Sheathipede I-class Shuttle), Omicron Group Pilot (Lambda-class T-4a Shuttle), Oraf Desyk (GR-75 Medium Transport), Outer Rim Garrison (Gozanti-class Cruiser), Outer Rim Patrol (Raider-class Corvette), Outer Rim Pioneer (Escape Craft), Pammich Nerro Goode (EoD) (Resistance Transport), Pammich Nerro Goode (Resistance Transport), Partisan Renegade (UT-60D U-wing), Patrol Leader (VT-49 Decimator), Petty Officer Thanisson (EoD) (Upsilon-Class Command Shuttle), Petty Officer Thanisson (Upsilon-Class Command Shuttle), Pre Vizsla (Gauntlet Fighter), Raymus Antilles (CR90 Corellian Corvette), Rear Admiral Chiraneau (VT-49 Decimator), Republic Judiciary (CR90 Corellian Corvette), Rik Virgilio (Gozanti-class Cruiser), Rook Kast (Gauntlet Fighter), Rune Haako (Sheathipede I-class Shuttle), Saw Gerrera (UT-60D U-wing), Scarif Base Pilot (TIE Reaper), Separatist Privateers (C-ROC Cruiser), Shadow Collective Operator (Gauntlet Fighter), Sorc Tormo (Trident-class Assault Ship), Starkiller Base Pilot (Upsilon-Class Command Shuttle), Syndicate Smugglers (C-ROC Cruiser), Taka Jamoreesa (Resistance Transport), Tallissan Lintra (EoD) (RZ-2 A-wing), Trebor Zednem (GR-75 Medium Transport), Ursa Wren (Gauntlet Fighter), Wez Synat (Gozanti-class Cruiser), “Vizier” (TIE Reaper), “Zeb” Orrelios (Sheathipede-Class Shuttle)
+
+**Pilots whose ability lets them coordinate (reviewed December 20, 2026)** (strong match) — APPROVED, on the site
+
+- [x] **DBS-32C** (Hyena-class Droid Bomber): At the start of the Engagement Phase, you may spend 1 calculate token to perform a {coordinate} action. You cannot coordinate ships that do not have the Networked Calculations ship ability.
+- [x] **Han Solo (BoY)** (Modified YT-1300 Light Freighter): After performing an attack that hits, you may spend 1 {charge} to perform a {coordinate} action.
+- [x] **Hera Syndulla (LaR)** (VCX-100 Light Freighter): After you fully execute a red maneuver, you may coordinate a friendly ship at range 1-3.
+- [x] **Lieutenant Galek** (TIE/fo Fighter): After another friendly ship at range 0-2 is destroyed, you may perform a {coordinate} action, even while stressed. While you coordinate, the ship you choose can perform an action only if that action is also on your action bar.
+- [x] **Shaak Ti (SoC)** (Eta-2 Actis): At the start of the End Phase, you may perform a purple {coordinate} action, even while stressed After you perform a {coordinate} action, if the chosen ship has the Born for This ship ability, you may coordinate 1 additional ship.
+
+## forum-110: An effect that fails doesn't trigger effects that happen after it resolves, so after a failed action you can't spend a charge for it.
+
+> **Q:** It is not clear to me by the way the ability is worded. Can he fail a boost or barrel roll and still spend his charge? Or does failing an action count as not performing an action?
+>
+> **A:** Second point under Fail in the RRG clearly explain it: "An effect that fails does not trigger any effects that would occur after a ship resolves that effect." If Hype fails the boost or barrel roll, he cannot spend his s charge.
+
+Already named: Hype Fazon
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Freya Fenris** (Resistance Racer): At the start of the Engagement Phase, if you are stressed, you may spend 1 {charge}. If you do, you may remove 1 stress token to perform a {barrelroll} action.
+- [x] **Han Solo** (TIE/rb Heavy): After you fully execute a maneuver or perform a {barrelroll} action, if you are at range 0-1 of an obstacle, you may spend 1 {charge} to perform an action.
+
+## forum-109: Remotes can be deployed onto obstacles: remotes and obstacles don't interact.
+
+> **Q:** Can you deploy remotes, like buzz droids, sensor buoys, or mando commandos, onto obstacles?
+>
+> **A:** You can deploy remotes on obstacles, remotes and obstacles don't interact.
+
+Already named: none
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Kalani** (Sheathipede I-class Shuttle): Action: Spend 1 {charge} and gain 1 stress token to choose an obstacle at range 0-3. Place 1 DRK-1 Probe Droid at range 1 of the chosen obstacle, without overlapping any objects.
+
+**Is a remote** (strong match) — APPROVED, on the site
+
+- [x] **Buzz Droid Swarm** (Remote): INIT: 0 AGILITY: 1 HULL: 1 Types: Device, Remote System, Activation, and End Phase: No effect. Engagement Phase: When you engage, each enemy ship at range 0 of the buzz droid swarm suffers 1 {crit} damage. Other Rules: After an enemy ship overlaps or moves through a buzz droid swarm, the swarm's controlling player relocates it by aligning the tab to that ship's front or rear guides (this ship is at range 0 of the swarm). The swarm cannot be aligned to a set of the ship's guides if doing so would cause it to overlap an object. If the swarm cannot be placed at a chosen set of guides, its controlling player must align it to the other set of the ship's guides. If it cannot be aligned to the other set, the swarm and the enemy ship that overlapped or moved through it each suffer 1 {hit} damage.
+- [x] **Sensor Buoy** (Remote): INIT: 0 AGILITY: 3 HULL: 2 Types: Device, Remote Sensor buoys are remotes that come in pairs (one red, and one blue, each with its own remote card), and are placed by the Sensor Buoy Suite upgrade card. Beyond being remotes and interacting with that card, they have no additional rules.
+- [x] **DRK-1 Probe Droid** (Remote): INIT: 0 AGILITY: 3 HULL: 1 Types: Device, Remote System Phase: The DRK-1 probe droid's controlling player may choose a [2 {bankleft}], [2 {straight}] or [2 {bankright}] template and any set of the DRK-1's guides. The player then relocates the remote, placing the DRK-1 at the other end of the template. It can be placed overlapping an object this way. If the DRK-1 overlaps a ship, use the position marker to denote the ship's position, then place the ship on top of the remote. Activation, Engagement, and End Phase: No effect. Other Rules: While a ship locks an object or jams an enemy ship, it may measure range from a friendly DRK-1 probe droid. After an enemy ship executes a maneuver that causes it to overlap a DRK-1 probe droid, the ship's controller rolls 1 attack die. On a {focus} result, the DRK-1 probe droid suffers 1 {hit} damage.
+- [x] **Tracking Torpedoes** (Remote): INIT: 0 AGILITY: 3 HULL: 3 Types: Device, Remote System Phase: At this remote's initiative, its controlling player relocates this remote forward using the [3 {bankleft}], [3 {bankright}], or [4 {straight}] template. Activation Phase: No effect. Engagement Phase: At this remote's initiative, if an object on which it has a lock is in its {frontarc} at range 0-1, this remote detonates. End Phase: During the End Phase, if this remote does not have a lock on any object, this remote must acquire a lock on an object in its {frontarc} at range 1-3, if able. Other Rules: After this remote is destroyed, roll 1 attack die. On a {hit} or {crit} result, this remote detonates. When this remote detonates, each ship, remote, and structure at range 0 or in its {frontarc} at range 1 rolls 4 attack dice and suffers 1 damage for each matching {hit} or {crit} result.
+
+**Puts a remote into the play area** (strong match) — APPROVED, on the site
+
+- [x] **Clan Wren Commandos** (Crew): During the System Phase, you may spend 1 {charge} to drop a Commando Team remote using the [1 {straight}] template. You can place that device using the front or rear guides. This card's {charge} cannot be recovered.
+- [x] **Death Watch Commandos** (Crew): During the System Phase, you may spend 1 {charge} to drop a Commando Team remote using the [1 {straight}] template. You can place that device using the front or rear guides. This card's {charge} cannot be recovered.
+- [x] **Imperial Super Commandos** (Crew): During the System Phase, you may spend 1 {charge} to drop a Commando Team remote using the [1 {straight}] template. You can place that device using the front or rear guides. This card's {charge} cannot be recovered.
+- [x] **Mandalorian Super Commandos** (Crew): During the System Phase, you may spend 1 {charge} to drop a Commando Team remote using the [1 {straight}] template. You can place that device using the front or rear guides. This card's {charge} cannot be recovered.
+- [x] **Nite Owl Commandos** (Crew): During the System Phase, you may spend 1 {charge} to drop a Commando Team remote using the [1 {straight}] template. You can place that device using the front or rear guides. This card's {charge} cannot be recovered.
+- [x] **Discord Missiles** (Missile): At the start of the Engagement Phase, you may spend 1 calculate token and 1 {charge} to launch 1 buzz droid swarm using the [3 {bankleft}], [3 {straight}], or [3 {bankright}] template. This card's {charge} cannot be recovered.
+- [x] **DRK-1 Probe Droids** (Payload): During the End Phase, you may spend 1 {charge} to drop or launch 1 DRK-1 probe droid using a speed 3 template. This card's {charge} cannot be recovered.
+- [x] **Sensor Buoy Suite** (Tech): Setup: Before placing forces, place 2 sensor buoy remotes beyond range 2 of any edge. Before you engage, you may acquire a lock on a ship at range 0-1 of a friendly sensor buoy, ignoring range restrictions.
+
+**Changes how a remote is dropped** (possible match) — APPROVED, on the site
+
+- [x] **Drop-Seat Bay** (Modification / Payload): If you would drop a {crew} remote using a [{straight}] template, you may use a bank [{bankleft} or {bankright}] template of the same speed instead and can align that template's middle line with the hashmark on your ship's left or right side instead of your rear guides.
+- [x] **Combat Boarding Tube** (Command / Configuration): During the System Phase, if you would drop a {crew} remote and there is an enemy medium, large, or huge ship at range 0-1 in your {reararc}, you may place that device in the play area in your {reararc} at range 0-1 so that it is at range 0 of that enemy ship instead. Then, that enemy ship gains 1 deplete, strain, or stress token of your choice.
+
+## forum-111: Removing a fused device removes the device: the fuse only matters when the device would detonate.
+
+> **Q:** Does republic R2 astromech remove the fuse or the device, if the device is fused?
+>
+> **A:** R2-D2 removes the device because fuse triggers only when the device detonates.
+
+Already named: R2-D2
+
+**Puts fuse markers on devices** (strong match) — APPROVED, on the site
+
+- [x] **Delayed Fuses** (Modification): After you drop, launch or place a bomb or mine, you may place 1 fuse marker on that device.
+- [x] **Electro-Proton Bomb** (Payload / Modification): Bomb During the System Phase, you may spend 1 {charge} to drop an Electro-Proton Bomb with the [1 {straight}] template. Then place 1 fuse marker on that device. This card's {charge} cannot be recovered.
+- [x] **Electro-Chaff Missiles** (Missile / Payload): During the System Phase, you may spend 1 {charge} from this card to launch 1 electro-chaff cloud using the [3 {bankleft}], [3 {bankright}], or [4 {straight}] template. Then place 1 fuse marker on it. This card's {charge} cannot be recovered..
+
+## forum-113: A ship that ends its maneuver overlapping an obstacle still skips its Perform Action step, even if an ability moves it off the obstacle first.
+
+> **Q:** Following situation:
+The ship ends it maneuver on an obstacle. Then has the ability via afterburner or similar timed abilities to move off the obstacle.
+Does the ship still skip it perform action step when it is not r0 to the obstacle?
+>
+> **A:** Yes, when a ship ends a maneuver overlapping an obstacle it automatically skips its perform action step, even if the ship repositions with an ability.
+
+Already named: Afterburners
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Hype Fazon** (Resistance Racer): After you perform a {boost} or {barrelroll} action, you must spend 1 {charge}, if able. During the Engagement Phase, if your {charge} is active, treat your initiative value as 3.
+- [x] **Hunter** (Omicron-class Attack Shuttle): After you fully execute a maneuver, you may spend 3 {charge}. If you do, you may perform a {boost} action. While you have at least 1 inactive {charge}, you may ignore range restrictions while acquiring locks.
+- [x] **Han Solo** (TIE/rb Heavy): After you fully execute a maneuver or perform a {barrelroll} action, if you are at range 0-1 of an obstacle, you may spend 1 {charge} to perform an action.
+
+**Moves or turns after executing a maneuver, before the Perform Action step** (strong match) — APPROVED, on the site
+
+- [x] **Fine-Tuned Controls** (Delta-7 Aethersprite, Delta-7b Aethersprite): After you fully execute a maneuver, you may spend 1 {force} to perform a {boost} or {barrelroll} action.
+- [x] **Computer-Assisted Handling** (Modification): After you fully execute a maneuver, you may spend 1 {charge} to perform a {boost} or {barrelroll} action.
+- [x] **Stygium Reserve** (Modification): After you fully execute a maneuver, you may spend 1 {charge} to perform a {boost} action, even while stressed.
+- [x] **Coaxium Injectors** (Customized YT-1300 Light Freighter): After you fully execute a speed 3 or 4 maneuver, you may spend 1 {charge} to perform a red {slam} action, even while stressed. After you perform a {slam} action, you suffer 1 {crit} unless you expose 1 of your damage cards.
+- [x] **Ion Limiter Override** (Talent): After you fully execute a red maneuver, you may perform a {barrelroll} action, even while stressed. If you do, roll an attack die: On a {hit} result gain 1 strain token, and on a {crit} result gain 1 ion token.
+- [x] **Sigma 6 (BoY)** (TIE/in Interceptor): After you fully execute a speed 3-5 maneuver, you may spend 1 {charge} to perform a {slam} action.
+- [x] **Temmin Wexley** (T-70 X-wing): After you fully execute a speed 2-4 maneuver, you may perform a {boost} action.
+- [x] **Q9-0** (ST-70 Assault Ship): After you fully execute an advanced maneuver, you may perform a {calculate} or {barrelroll} action, even while stressed. If you do, gain 1 strain token.
+
+**Rotates after executing a maneuver** (possible match) — APPROVED, on the site
+
+- [x] **Pinpoint Tractor Array** (Nantex-Class Starfighter): You cannot rotate your {singleturretarc} to your {reararc}. After you fully execute a maneuver, you may gain 1 tractor token to perform a {rotate} action.
+
+**Performs an action while executing a red maneuver (covered by forum-22)** (possible match) — SKIPPED
+
+- [-] **Pattern Analyzer** (Tech): While you fully execute a red maneuver, before the Check Difficulty step, you may perform 1 action.
+
+## forum-116: Dead to Rights stops any dice modification that spends green tokens, including through abilities that spend another ship's tokens.
+
+> **Q:** Does dead to rights stop Lando scum crew from spending the green token?
+>
+> **A:** Yes, Dead to Rights denies any dice modification spending green tokens, even through an effect different from base ones like Lando's ability.
+
+Already named: Dead to Rights, Durge, Lando Calrissian
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Nute Gunray** (Crew): While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 without the Independent Calculations ship ability to change 1 of your {focus} results to an {evade} or {hit} result. After you defend, if there are no calculating friendly ships in the attack arc, gain 1 strain token.
+
+**Modifies dice by spending green tokens through an ability** (strong match) — APPROVED, on the site
+
+- [x] **Networked Calculations** (Vulture-class Droid Fighter, Hyena-class Droid Bomber, Droid Tri-fighter, Rogue-class Starfighter): While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 {focus} result to an {evade} or {hit} result.
+- [x] **Born for This** (ARC-170 Starfighter, Nimbus-class V-wing, V-19 Torrent Starfighter): While another friendly ship at range 0-2 defends, if you are not strained, it may spend your focus and evade tokens as if that ship has them. If it does, you gain 1 strain token.
+- [x] **Esege Tuketu** (BTL-S8 K-wing): While a friendly ship at range 0-2 defends or performs an attack, it may spend your focus tokens as if that ship has them.
+
+## forum-117: An upgrade that requires a lock action can be equipped by a ship with a white, red or purple lock on its action bar.
+
+> **Q:** Is it an intended change that the XWA points doc specifically lists "white" target lock as a requirement for the Synchronized Console modification? That is not on the card, in contrast to, say, Expert Handling's specification of a red barrel roll. Yet Another Squad Builder permits an Actis to equip Synchronized Console because the card does not specify a color for target lock.
+>
+> **A:** Thank you for the feedback, there is an error in XWA Points document that will be fixed with the next release. You can equip Synchronized Console on any ship with a white, red or purple lock on its actions bar.
+
+Already named: Synchronized Console
+
+**Also requires a lock action** (possible match) — APPROVED, on the site
+
+- [x] **Biohexacrypt Codes** (Tech): While you coordinate or jam, if you have a lock on a ship, you may spend that lock to choose that ship, ignoring range restrictions.
+- [x] **Grand Moff Tarkin** (Crew): During the System Phase, you may spend 2 {charge}. If you do, each friendly ship may acquire a lock on a ship that you have locked.
+- [x] **Targeting Synchronizer** (Tech): While a friendly ship at range 1-2 performs an attack against a target you have locked, that ship ignores the {lock} attack requirement.
+
 ## rr-1: A {frontarc} attack is one that uses the {frontarc} icon on the ship card. Ships with only {singleturretarc} or {fullfrontarc} attacks can't use effects that need one; that's different from checking whether the defender is in your {frontarc}.
 
 > **Q:** Can ships that only use {singleturretarc} or {fullfrontarc} attacks use effects that require the ship to perform a {frontarc} attack? (i.e. Fearless, Outmaneuver)
@@ -12,6 +194,18 @@ that shouldn't) and send it back. Approved links would show on a card page under
 > **A:** No. Note the differences between the requirement of Fearless: “While you perform a {frontarc} primary attack…” and Punishing One: “While you perform a primary attack, if the defender is in your {frontarc}…” A {frontarc} attack uses the {frontarc} icon above the attack value as shown on its ship card. This is different from an attack that is performed against a ship in it’s {frontarc}.
 
 Already named: Fearless, Outmaneuver, Punishing One
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **“Screech”** (First Order TIE/rb Heavy): After an enemy ship overlaps you, you may gain 1 strain token. If you do, that ship gains 1 strain token.
+- [x] **Iota Squadron Pilot** (First Order TIE/rb Heavy): 
+- [x] **“Thunderclap”** (First Order TIE/rb Heavy): After you perform a {cannon} attack, you may gain 1 ion token to perform a bonus primary attack against the same target.
+- [x] **“Pulse”** (First Order TIE/rb Heavy): Before you engage, you may spend 1 reinforce token. If you do, you may perform an action from your action bar.
+- [x] **“Disruptor”** (First Order TIE/rb Heavy): During the System Phase, you may spend 3 {charge}. While all your {charge} are inactive, ships at range 0-1 of you cannot be coordinated or gain jam tokens, and ships cannot acquire locks on them.
+- [x] **“Tormentor”** (First Order TIE/rb Heavy): While you perform a {cannon} attack, you may treat the {bullseyearc} requirement as {singleturretarc} for that attack. If you do, treat the range requirement as 2.
+- [x] **Han Solo** (TIE/rb Heavy): After you fully execute a maneuver or perform a {barrelroll} action, if you are at range 0-1 of an obstacle, you may spend 1 {charge} to perform an action.
+- [x] **Jojo** (BTL-S8 K-wing): Before you would perform a {slam} action, if you have not dropped or launched a device this round, you may drop 1 bomb.
+- [x] **Hodo** (BTL-S8 K-wing): While you perform a {torpedo} or {missile} attack, you must treat the {frontarc} requirement as {singleturretarc} for that attack.
 
 **Needs you to perform a {frontarc} attack** (strong match) — APPROVED, on the site
 
@@ -35,7 +229,7 @@ Already named: Fearless, Outmaneuver, Punishing One
 
 **Pilots whose primary attacks are only {singleturretarc}, {doubleturretarc} or {fullfrontarc} (added in review; found from each pilot's attack arcs, so new pilots join automatically)** (strong match) — APPROVED, on the site
 
-- [x] 107 cards: "Hawk" (LAAT/i Gunship), "Hound" (LAAT/i Gunship), "Nightfall" (TIE/wi Whisper Modified Interceptor), "Rampage" (TIE/rb Heavy), "Warthog" (LAAT/i Gunship), "Whirlwind" (TIE/wi Whisper Modified Interceptor), "Wrath" (TIE/wi Whisper Modified Interceptor), 212th Battalion Pilot (LAAT/i Gunship), 709th Legion Ace (TIE/wi Whisper Modified Interceptor), Baktoid Drone (HMP Droid Gunship), Berwer Kret (Nantex-Class Starfighter), Blue Squadron Recruit (RZ-2 A-wing), Bossk (AaD) (YV-666 Light Freighter), Bossk (YV-666 Light Freighter), Captain Oicunn (VT-49 Decimator), Carida Academy Cadet (TIE/rb Heavy), Chertek (Nantex-Class Starfighter), Chewbacca (Modified YT-1300 Light Freighter), Chewbacca (Scavenged YT-1300), Contracted Scout (JumpMaster 5000), DGS-047 (HMP Droid Gunship), DGS-286 (HMP Droid Gunship), Dace Bonearm (HWK-290 Light Freighter), Dash Rendar (SL) (YT-2400 Light Freighter), Dash Rendar (YLF) (YT-2400 Light Freighter), Dash Rendar (YLF-SL) (YT-2400 Light Freighter), Dash Rendar (YT-2400 Light Freighter), Dengar (AaD) (JumpMaster 5000), Dengar (JumpMaster 5000), Doctor Aphra (YV-666 Light Freighter), Esege Tuketu (BTL-S8 K-wing), First Order Collaborators (Raider-class Corvette), Flight Leader Ubbel (TIE/rb Heavy), Freighter Captain (Customized YT-1300 Light Freighter), Gamut Key (HWK-290 Light Freighter), Geonosian Prototype (HMP Droid Gunship), Gideon Hask (Raider-class Corvette), Gorgol (Nantex-Class Starfighter), Green Squadron Expert (RZ-2 A-wing), Greer Sonnel (RZ-2 A-wing), Han Solo (AaD) (Customized YT-1300 Light Freighter), Han Solo (BoY) (Modified YT-1300 Light Freighter), Han Solo (Customized YT-1300 Light Freighter), Han Solo (Modified YT-1300 Light Freighter), Han Solo (Scavenged YT-1300), Iden Versio (Raider-class Corvette), Jan Ors (HWK-290 Light Freighter), Kanan Jarrus (HWK-290 Light Freighter), Kashyyyk Defender (Auzituck Gunship), Kyle Katarn (HWK-290 Light Freighter), Kylo Ren (TIE/wi Whisper Modified Interceptor), L'ulo L'ampar (RZ-2 A-wing), L3-37 (Customized YT-1300 Light Freighter), Lando Calrissian (BoE) (Modified YT-1300 Light Freighter), Lando Calrissian (Customized YT-1300 Light Freighter), Lando Calrissian (Modified YT-1300 Light Freighter), Lando Calrissian (Scavenged YT-1300), Latts Razzi (YV-666 Light Freighter), Leia Organa (Modified YT-1300 Light Freighter), Lowhhrick (Auzituck Gunship), Lyttan Dree (TIE/rb Heavy), Manaroo (JumpMaster 5000), Merl Cobben (RZ-2 A-wing), Miranda Doni (BTL-S8 K-wing), Moralo Eval (YV-666 Light Freighter), Morna Kee (VT-49 Decimator), Nom Lumb (JumpMaster 5000), Onderon Oppressor (HMP Droid Gunship), Onyx Squadron Sentry (TIE/rb Heavy), Outer Rim Patrol (Raider-class Corvette), Outer Rim Smuggler (Modified YT-1300 Light Freighter), Palob Godalhi (HWK-290 Light Freighter), Patrol Leader (VT-49 Decimator), Petranaki Arena Ace (Nantex-Class Starfighter), Poe Dameron (Scavenged YT-1300), Rear Admiral Chiraneau (VT-49 Decimator), Rebel Scout (HWK-290 Light Freighter), Red Fury Zealot (TIE/wi Whisper Modified Interceptor), Resistance Sympathizer (Scavenged YT-1300), Rey (Scavenged YT-1300), Roark Garnet (HWK-290 Light Freighter), Ronith Blario (EoD) (RZ-2 A-wing), Ronith Blario (RZ-2 A-wing), Seftin Vanik (RZ-2 A-wing), Separatist Predator (HMP Droid Gunship), Spice Runner (HWK-290 Light Freighter), Stalgasin Hive Guard (Nantex-Class Starfighter), Sun Fac (Nantex-Class Starfighter), Suralinda Javos (RZ-2 A-wing), Tallissan Lintra (EoD) (RZ-2 A-wing), Tallissan Lintra (RZ-2 A-wing), Tel Trevura (JumpMaster 5000), Torkil Mux (HWK-290 Light Freighter), Trandoshan Slaver (YV-666 Light Freighter), Tápusk (HWK-290 Light Freighter), Warden Squadron Pilot (BTL-S8 K-wing), Wild Space Fringer (YT-2400 Light Freighter), Wrobie Tyce (RZ-2 A-wing), Wullffwarro (Auzituck Gunship), Zari Bangel (RZ-2 A-wing), Zizi Tlo (EoD) (RZ-2 A-wing), Zizi Tlo (RZ-2 A-wing), “Leebo” (SL) (YT-2400 Light Freighter), “Leebo” (YLF) (YT-2400 Light Freighter), “Leebo” (YLF-SL) (YT-2400 Light Freighter), “Leebo” (YT-2400 Light Freighter), “Sicko” (LAAT/i Gunship)
+- [x] 116 cards: "Hawk" (LAAT/i Gunship), "Hound" (LAAT/i Gunship), "Nightfall" (TIE/wi Whisper Modified Interceptor), "Rampage" (TIE/rb Heavy), "Warthog" (LAAT/i Gunship), "Whirlwind" (TIE/wi Whisper Modified Interceptor), "Wrath" (TIE/wi Whisper Modified Interceptor), 212th Battalion Pilot (LAAT/i Gunship), 709th Legion Ace (TIE/wi Whisper Modified Interceptor), Baktoid Drone (HMP Droid Gunship), Berwer Kret (Nantex-Class Starfighter), Blue Squadron Recruit (RZ-2 A-wing), Bossk (AaD) (YV-666 Light Freighter), Bossk (YV-666 Light Freighter), Captain Oicunn (VT-49 Decimator), Carida Academy Cadet (TIE/rb Heavy), Chertek (Nantex-Class Starfighter), Chewbacca (Modified YT-1300 Light Freighter), Chewbacca (Scavenged YT-1300), Contracted Scout (JumpMaster 5000), DGS-047 (HMP Droid Gunship), DGS-286 (HMP Droid Gunship), Dace Bonearm (HWK-290 Light Freighter), Dash Rendar (SL) (YT-2400 Light Freighter), Dash Rendar (YLF) (YT-2400 Light Freighter), Dash Rendar (YLF-SL) (YT-2400 Light Freighter), Dash Rendar (YT-2400 Light Freighter), Dengar (AaD) (JumpMaster 5000), Dengar (JumpMaster 5000), Doctor Aphra (YV-666 Light Freighter), Esege Tuketu (BTL-S8 K-wing), First Order Collaborators (Raider-class Corvette), Flight Leader Ubbel (TIE/rb Heavy), Freighter Captain (Customized YT-1300 Light Freighter), Gamut Key (HWK-290 Light Freighter), Geonosian Prototype (HMP Droid Gunship), Gideon Hask (Raider-class Corvette), Gorgol (Nantex-Class Starfighter), Green Squadron Expert (RZ-2 A-wing), Greer Sonnel (RZ-2 A-wing), Han Solo (AaD) (Customized YT-1300 Light Freighter), Han Solo (BoY) (Modified YT-1300 Light Freighter), Han Solo (Customized YT-1300 Light Freighter), Han Solo (Modified YT-1300 Light Freighter), Han Solo (Scavenged YT-1300), Han Solo (TIE/rb Heavy), Hodo (BTL-S8 K-wing), Iden Versio (Raider-class Corvette), Iota Squadron Pilot (First Order TIE/rb Heavy), Jan Ors (HWK-290 Light Freighter), Jojo (BTL-S8 K-wing), Kanan Jarrus (HWK-290 Light Freighter), Kashyyyk Defender (Auzituck Gunship), Kyle Katarn (HWK-290 Light Freighter), Kylo Ren (TIE/wi Whisper Modified Interceptor), L'ulo L'ampar (RZ-2 A-wing), L3-37 (Customized YT-1300 Light Freighter), Lando Calrissian (BoE) (Modified YT-1300 Light Freighter), Lando Calrissian (Customized YT-1300 Light Freighter), Lando Calrissian (Modified YT-1300 Light Freighter), Lando Calrissian (Scavenged YT-1300), Latts Razzi (YV-666 Light Freighter), Leia Organa (Modified YT-1300 Light Freighter), Lowhhrick (Auzituck Gunship), Lyttan Dree (TIE/rb Heavy), Manaroo (JumpMaster 5000), Merl Cobben (RZ-2 A-wing), Miranda Doni (BTL-S8 K-wing), Moralo Eval (YV-666 Light Freighter), Morna Kee (VT-49 Decimator), Nom Lumb (JumpMaster 5000), Onderon Oppressor (HMP Droid Gunship), Onyx Squadron Sentry (TIE/rb Heavy), Outer Rim Patrol (Raider-class Corvette), Outer Rim Smuggler (Modified YT-1300 Light Freighter), Palob Godalhi (HWK-290 Light Freighter), Patrol Leader (VT-49 Decimator), Petranaki Arena Ace (Nantex-Class Starfighter), Poe Dameron (Scavenged YT-1300), Rear Admiral Chiraneau (VT-49 Decimator), Rebel Scout (HWK-290 Light Freighter), Red Fury Zealot (TIE/wi Whisper Modified Interceptor), Resistance Sympathizer (Scavenged YT-1300), Rey (Scavenged YT-1300), Roark Garnet (HWK-290 Light Freighter), Ronith Blario (EoD) (RZ-2 A-wing), Ronith Blario (RZ-2 A-wing), Seftin Vanik (RZ-2 A-wing), Separatist Predator (HMP Droid Gunship), Spice Runner (HWK-290 Light Freighter), Stalgasin Hive Guard (Nantex-Class Starfighter), Sun Fac (Nantex-Class Starfighter), Suralinda Javos (RZ-2 A-wing), Tallissan Lintra (EoD) (RZ-2 A-wing), Tallissan Lintra (RZ-2 A-wing), Tel Trevura (JumpMaster 5000), Torkil Mux (HWK-290 Light Freighter), Trandoshan Slaver (YV-666 Light Freighter), Tápusk (HWK-290 Light Freighter), Warden Squadron Pilot (BTL-S8 K-wing), Wild Space Fringer (YT-2400 Light Freighter), Wrobie Tyce (RZ-2 A-wing), Wullffwarro (Auzituck Gunship), Zari Bangel (RZ-2 A-wing), Zizi Tlo (EoD) (RZ-2 A-wing), Zizi Tlo (RZ-2 A-wing), “Disruptor” (First Order TIE/rb Heavy), “Leebo” (SL) (YT-2400 Light Freighter), “Leebo” (YLF) (YT-2400 Light Freighter), “Leebo” (YLF-SL) (YT-2400 Light Freighter), “Leebo” (YT-2400 Light Freighter), “Pulse” (First Order TIE/rb Heavy), “Screech” (First Order TIE/rb Heavy), “Sicko” (LAAT/i Gunship), “Thunderclap” (First Order TIE/rb Heavy), “Tormentor” (First Order TIE/rb Heavy)
 
 **Checks whether the defender is in your {frontarc} (the other half of the ruling)** (possible match) — APPROVED, on the site
 
@@ -65,6 +259,10 @@ Already named: Fearless, Outmaneuver, Punishing One
 > **A:** No. While rerolls do include the physical act of picking up one or more dice and rolling them again, "rerolling dice" is considered distinct from "rolling dice" from a mechanics standpoint.
 
 Already named: Count Dooku
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Crosshair** (Gunner): While you perform a primary attack against a ship you have locked, before rolling dice, you may spend 2 {charge}. While you perform a primary attack, if all of your {charge} are inactive, before the Neutralize Results step, you may gain 1 strain token to cancel 1 {evade} result.
 
 **Same ability as the Count Dooku named in the ruling** (strong match) — APPROVED, on the site
 
@@ -104,6 +302,12 @@ Already named: Count Dooku
 > **A:** It resolves as a single instance of gaining two or more tokens. Thus, if a ship is instructed to gain two or more tokens from a single effect like Admiral Sloane, this only triggers abilities that occur “after you gain a token” once.
 
 Already named: Admiral Sloane
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Rune Haako** (Sheathipede I-class Shuttle): At the start of the Engagement Phase, you may choose an enemy ship at range 1-2 in your firing arc. That ship may transfer all its green tokens to you. If you do not gain any green tokens this way, you may coordinate.
+- [x] **Rune Haako** (Crew): Before you engage, if your revealed maneuver is white or red, you may choose a friendly ship inside your firing arc and transfer any number of their green tokens to you. For each green token transferred, that ship may remove 1 non-lock red token.
+- [x] **Power Diverted** (Configuration): Turrets: While you have exactly 1 disarm token, you can still perform primary attacks at range 1. After you gain a disarm token, you may flip this card. Ordnance: While you have exactly 1 disarm token, you can still perform {torpedo} and {missile} attacks against enemies you have locked. If you do, during the Modify Dice step, you can only modify your dice by spending your lock. After you gain a disarm token, you may flip this card.
 
 **Triggers after a ship gains or receives a token** (strong match) — APPROVED, on the site
 
@@ -167,48 +371,51 @@ Already named: Admiral Sloane
 
 Already named: Fire-Control System
 
-**ON HOLD:** Waiting on the rules team (Nov 21, 2026): nothing here is linked until they answer.
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
 
-**Has an effect that lasts "during this attack"** (strong match)
+- [x] **“Thunderclap”** (First Order TIE/rb Heavy): After you perform a {cannon} attack, you may gain 1 ion token to perform a bonus primary attack against the same target.
+- [x] **Heavy Twin Laser Turret** (Modification): While you perform a primary attack at range 2-3, you may roll 1 additional die. If you do and the attack hits, the defender suffers 1 {hit} damage, then cancel all dice results; if the attack misses, you may perform the same attack as a bonus attack against the same target.
 
-- [ ] **4-LOM** (Crew): While you perform an attack, after rolling attack dice, you may name a type of green token. If you do, gain 2 ion tokens and, during this attack, the defender cannot spend tokens of the named type.
-- [ ] **Moff Gideon** (TIE/ln Fighter): While an enemy ship at range 1-3 defends, before attack dice are rolled, you may spend 1 {charge} and choose a friendly ship at range 0-1 of the defender. If you do, defense dice cannot be modified during this attack and the chosen friendly ship gains 1 strain token.
-- [ ] **Os-1 Arsenal Loadout** (Configuration): While you have exactly 1 disarm token, you can still perform {torpedo} and {missile} attacks against targets you have locked. If you do, you cannot spend your lock during the attack.
+**Has an effect that lasts "during this attack"** (strong match) — APPROVED, on the site
 
-**Gives a bonus attack after an attack or after defending (in the Aftermath step)** (strong match)
+- [x] **4-LOM** (Crew): While you perform an attack, after rolling attack dice, you may name a type of green token. If you do, gain 2 ion tokens and, during this attack, the defender cannot spend tokens of the named type.
+- [x] **Moff Gideon** (TIE/ln Fighter): While an enemy ship at range 1-3 defends, before attack dice are rolled, you may spend 1 {charge} and choose a friendly ship at range 0-1 of the defender. If you do, defense dice cannot be modified during this attack and the chosen friendly ship gains 1 strain token.
+- [x] **Os-1 Arsenal Loadout** (Configuration): While you have exactly 1 disarm token, you can still perform {torpedo} and {missile} attacks against targets you have locked. If you do, you cannot spend your lock during the attack.
 
-- [ ] **"Wrath"** (TIE/wi Whisper Modified Interceptor): After you perform a {bullseyearc} attack, if you have 1 or more non-lock red or orange tokens, you may perform a bonus attack against a different target.
-- [ ] **Advanced Fire Control** (Ship Ability): After you perform a {cannon} or {missile} attack, if you have a lock on the defender, you may perform a bonus primary attack against the defender.
-- [ ] **TIE Defender Elite** (Configuration): Decrease the difficulty of your turn ({turnleft} or {turnright}) maneuvers. Increase the difficulty of your Koiogran Turn ({kturn}) maneuvers. Replace your Full Throttle ship ability with the following: Advanced Fire Control: After you perform a {cannon} or {missile} attack, if you have a lock on the defender, you may perform a bonus primary attack against the defender.
-- [ ] **Bistan** (Gunner): After you perform a primary attack, if you are focused, you may perform a bonus {singleturretarc} attack against a ship you have not already attacked this round.
-- [ ] **Boba Fett (AaD)** (Firespray-class Patrol Craft): After another friendly ship defends, if you have a lock on the attacker, you may perform a bonus attack against the attacker.
-- [ ] **Bossk** (Gunner): After you perform a primary attack that misses, if you are not stressed, you must receive 1 stress token to perform a bonus primary attack against the same target.
-- [ ] **Captain Yorr (BoE)** (TIE/d Defender): After you perform a primary attack that hits, you may spend 1 {charge} to perform a bonus {cannon} attack.
-- [ ] **Darth Maul** (Sith Infiltrator): After you perform an attack, you may spend 2 {force} to perform a bonus primary attack against a different target. If your attack missed, you may perform that bonus primary attack against the same target instead.
-- [ ] **Dedicated Gunners** (Gunner): While you perform a primary attack, if the defender is in your {singleturretarc}, you may spend 1 focus token to roll 1 additional attack die. After you perform a primary attack, you may perform a bonus {singleturretarc} attack using a {singleturretarc} you did not already attack from this round.
-- [ ] **Dengar** (JumpMaster 5000): After you defend, if the attacker is in your {frontarc}, you may spend 1 {charge} to perform a bonus attack against the attacker.
-- [ ] **Dengar (AaD)** (JumpMaster 5000): After you defend, if the attacker is in your {frontarc}, you may spend 1 {charge} to perform a bonus attack against the attacker.
-- [ ] **Ezra Bridger** (Gunner): After you perform a primary attack, you may spend 1 {force} to perform a bonus {singleturretarc} attack from a {singleturretarc} you have not attacked from this round. If you do and you are stressed, you may reroll 1 attack die.
-- [ ] **Ghost Company** (Crew / Gunner): After you perform a primary attack, if you are focused, you may perform a {singleturretarc} attack against a ship you have not attacked this round as a bonus attack.
-- [ ] **IG-88B** (Aggressor Assault Fighter): After you perform an attack that misses, you may perform a bonus {cannon} attack.
-- [ ] **Locked and Loaded** (Attack Shuttle): While you are docked, after your carrier ship performs a primary {frontarc} or {turret} attack, it may perform a bonus primary {reararc} attack.
-- [ ] **Major Vynder (SL)** (Alpha-Class Star Wing): After you perform a {missile} attack, you may perform a bonus {cannon} attack. While you perform this bonus attack, you may change 1 {focus} result to a {hit} result.
-- [ ] **Migs Mayfeld** (Gunner): After you perform a {frontarc} attack, you may perform a {reararc} or {singleturretarc} attack as a bonus attack against a different target with 1 or more red or orange tokens.
-- [ ] **Mist Hunter** (Title): After you perform a {cannon} attack, you may gain 1 strain token to perform a bonus primary attack against the same target.
-- [ ] **Special Forces Gunner** (Gunner): While you perform a primary {frontarc} attack, if your {singleturretarc} is in your {frontarc}, you may roll 1 additional attack die. After you perform a primary {frontarc} attack, if your {singleturretarc} is in your {reararc}, you may perform a bonus primary {singleturretarc} attack.
-- [ ] **Stabilized S-Foils** (Configuration): Closed:{reload}, {barrelroll} {linked} {evade} Before you activate, if you are not critically damaged, you may flip this card. Open: {barrelroll} {linked} {lock} After you perform an attack, you may spend your lock on the defender to perform a bonus {cannon} attack against that ship using a {cannon} upgrade you have not attacked with this turn. Before you activate, if you are not critically damaged, you may flip this card.
-- [ ] **Stealth Gambit** (Talent): After a friendly ship performs an attack that hits an enemy ship in your {frontarc}, if you are cloaked, you may gain a strain token to remove your cloak token and perform a bonus primary attack against the defender. At the end of the Engagement Phase, if you are strained, gain an evade token.
-- [ ] **Veteran Tail Gunner** (Gunner): After you perform a primary {frontarc} attack, you may perform a bonus primary {reararc} attack.
-- [ ] **Veteran Turret Gunner** (Gunner): After you perform a primary attack, you may perform a bonus {singleturretarc} attack using a {singleturretarc} you did not already attack from this round.
-- [ ] **“Double Edge”** (TIE/ag Aggressor): After you perform a {turret} or {missile} attack that misses, you may perform a bonus attack using a different weapon.
-- [ ] **Airen Cracken** (Gunner): After defending, if the attack hit, you may gain 1 deplete token to perform a bonus primary attack targeting the attacker.
-- [ ] **Bodica Venj** (Fang Fighter): After another friendly ship defends, if you are not depleted, you may perform a bonus primary attack against the attacker. If you do, after performing that attack, gain 1 deplete token.
-- [ ] **Cluster Missiles** (Missile): Attack ({lock}): Spend 1 {charge}. After this attack, you may perform this attack as a bonus attack against a different target at range 0-1 of the defender, ignoring the {lock} requirement.
-- [ ] **Flight Leader Ubbel** (TIE/rb Heavy): After a friendly ship at range 0-2 defends, if it was dealt a damage card, you may perform a bonus attack against the attacker.
-- [ ] **Nien Nunb** (Command): Bonus Attack: After performing a primary attack, you may spend 2 {energy} and 1 {charge} to perform a bonus primary attack against a different target.
-- [ ] **Saturation Rockets** (Missile): Attack: Spend 2 {charge}. If the defender is in your {frontarc}, you may spend 1 additional {charge} to roll 1 additional attack die. After this attack, you may spend 1 {charge} to perform this attack as a bonus attack against a different target at range 0-1 of the defender without paying the {charge} cost.
-- [ ] **Tor Phun** (Fang Fighter): After you perform an attack, if the defender was destroyed, you may perform an action, even while stressed. Then you may gain 2 strain tokens to perform a bonus attack.
-- [ ] **You'd Better Mean Business** (Condition): This condition is assigned facedown. Reveal it after you defend. After you defend, you may spend 2 {charge} from Zam Wesell. If you do, perform a bonus attack against the attacker. At the end of the Engagement Phase, if this card is facedown and you are in an enemy ship's firing arc, you may reveal this card. If you do, Zam Wesell recovers 2 {charge}. At the start of the System Phase, remove this condition.
+**Gives a bonus attack after an attack or after defending (in the Aftermath step)** (strong match) — APPROVED, on the site
+
+- [x] **"Wrath"** (TIE/wi Whisper Modified Interceptor): After you perform a {bullseyearc} attack, if you have 1 or more non-lock red or orange tokens, you may perform a bonus attack against a different target.
+- [x] **Advanced Fire Control** (Ship Ability): After you perform a {cannon} or {missile} attack, if you have a lock on the defender, you may perform a bonus primary attack against the defender.
+- [x] **TIE Defender Elite** (Configuration): Decrease the difficulty of your turn ({turnleft} or {turnright}) maneuvers. Increase the difficulty of your Koiogran Turn ({kturn}) maneuvers. Replace your Full Throttle ship ability with the following: Advanced Fire Control: After you perform a {cannon} or {missile} attack, if you have a lock on the defender, you may perform a bonus primary attack against the defender.
+- [x] **Bistan** (Gunner): After you perform a primary attack, if you are focused, you may perform a bonus {singleturretarc} attack against a ship you have not already attacked this round.
+- [x] **Boba Fett (AaD)** (Firespray-class Patrol Craft): After another friendly ship defends, if you have a lock on the attacker, you may perform a bonus attack against the attacker.
+- [x] **Bossk** (Gunner): After you perform a primary attack that misses, if you are not stressed, you must receive 1 stress token to perform a bonus primary attack against the same target.
+- [x] **Captain Yorr (BoE)** (TIE/d Defender): After you perform a primary attack that hits, you may spend 1 {charge} to perform a bonus {cannon} attack.
+- [x] **Darth Maul** (Sith Infiltrator): After you perform an attack, you may spend 2 {force} to perform a bonus primary attack against a different target. If your attack missed, you may perform that bonus primary attack against the same target instead.
+- [x] **Dedicated Gunners** (Gunner): While you perform a primary attack, if the defender is in your {singleturretarc}, you may spend 1 focus token to roll 1 additional attack die. After you perform a primary attack, you may perform a bonus {singleturretarc} attack using a {singleturretarc} you did not already attack from this round.
+- [x] **Dengar** (JumpMaster 5000): After you defend, if the attacker is in your {frontarc}, you may spend 1 {charge} to perform a bonus attack against the attacker.
+- [x] **Dengar (AaD)** (JumpMaster 5000): After you defend, if the attacker is in your {frontarc}, you may spend 1 {charge} to perform a bonus attack against the attacker.
+- [x] **Ezra Bridger** (Gunner): After you perform a primary attack, you may spend 1 {force} to perform a bonus {singleturretarc} attack from a {singleturretarc} you have not attacked from this round. If you do and you are stressed, you may reroll 1 attack die.
+- [x] **Ghost Company** (Crew / Gunner): After you perform a primary attack, if you are focused, you may perform a {singleturretarc} attack against a ship you have not attacked this round as a bonus attack.
+- [x] **IG-88B** (Aggressor Assault Fighter): After you perform an attack that misses, you may perform a bonus {cannon} attack.
+- [x] **Locked and Loaded** (Attack Shuttle): While you are docked, after your carrier ship performs a primary {frontarc} or {turret} attack, it may perform a bonus primary {reararc} attack.
+- [x] **Major Vynder (SL)** (Alpha-Class Star Wing): After you perform a {missile} attack, you may perform a bonus {cannon} attack. While you perform this bonus attack, you may change 1 {focus} result to a {hit} result.
+- [x] **Migs Mayfeld** (Gunner): After you perform a {frontarc} attack, you may perform a {reararc} or {singleturretarc} attack as a bonus attack against a different target with 1 or more red or orange tokens.
+- [x] **Mist Hunter** (Title): After you perform a {cannon} attack, you may gain 1 strain token to perform a bonus primary attack against the same target.
+- [x] **Special Forces Gunner** (Gunner): While you perform a primary {frontarc} attack, if your {singleturretarc} is in your {frontarc}, you may roll 1 additional attack die. After you perform a primary {frontarc} attack, if your {singleturretarc} is in your {reararc}, you may perform a bonus primary {singleturretarc} attack.
+- [x] **Stabilized S-Foils** (Configuration): Closed:{reload}, {barrelroll} {linked} {evade} Before you activate, if you are not critically damaged, you may flip this card. Open: {barrelroll} {linked} {lock} After you perform an attack, you may spend your lock on the defender to perform a bonus {cannon} attack against that ship using a {cannon} upgrade you have not attacked with this turn. Before you activate, if you are not critically damaged, you may flip this card.
+- [x] **Stealth Gambit** (Talent): After a friendly ship performs an attack that hits an enemy ship in your {frontarc}, if you are cloaked, you may gain a strain token to remove your cloak token and perform a bonus primary attack against the defender. At the end of the Engagement Phase, if you are strained, gain an evade token.
+- [x] **Veteran Tail Gunner** (Gunner): After you perform a primary {frontarc} attack, you may perform a bonus primary {reararc} attack.
+- [x] **Veteran Turret Gunner** (Gunner): After you perform a primary attack, you may perform a bonus {singleturretarc} attack using a {singleturretarc} you did not already attack from this round.
+- [x] **“Double Edge”** (TIE/ag Aggressor): After you perform a {turret} or {missile} attack that misses, you may perform a bonus attack using a different weapon.
+- [x] **Airen Cracken** (Gunner): After defending, if the attack hit, you may gain 1 deplete token to perform a bonus primary attack targeting the attacker.
+- [x] **Bodica Venj** (Fang Fighter): After another friendly ship defends, if you are not depleted, you may perform a bonus primary attack against the attacker. If you do, after performing that attack, gain 1 deplete token.
+- [x] **Cluster Missiles** (Missile): Attack ({lock}): Spend 1 {charge}. After this attack, you may perform this attack as a bonus attack against a different target at range 0-1 of the defender, ignoring the {lock} requirement.
+- [x] **Flight Leader Ubbel** (TIE/rb Heavy): After a friendly ship at range 0-2 defends, if it was dealt a damage card, you may perform a bonus attack against the attacker.
+- [x] **Nien Nunb** (Command): Bonus Attack: After performing a primary attack, you may spend 2 {energy} and 1 {charge} to perform a bonus primary attack against a different target.
+- [x] **Saturation Rockets** (Missile): Attack: Spend 2 {charge}. If the defender is in your {frontarc}, you may spend 1 additional {charge} to roll 1 additional attack die. After this attack, you may spend 1 {charge} to perform this attack as a bonus attack against a different target at range 0-1 of the defender without paying the {charge} cost.
+- [x] **Tor Phun** (Fang Fighter): After you perform an attack, if the defender was destroyed, you may perform an action, even while stressed. Then you may gain 2 strain tokens to perform a bonus attack.
+- [x] **You'd Better Mean Business** (Condition): This condition is assigned facedown. Reveal it after you defend. After you defend, you may spend 2 {charge} from Zam Wesell. If you do, perform a bonus attack against the attacker. At the end of the Engagement Phase, if this card is facedown and you are in an enemy ship's firing arc, you may reveal this card. If you do, Zam Wesell recovers 2 {charge}. At the start of the System Phase, remove this condition.
 
 ## rr-87: An ability that refers to an upgrade type also works with upgrades that have that type plus another one (but slots granted like Weapon Hardpoint's don't work this way).
 
@@ -217,6 +424,11 @@ Already named: Fire-Control System
 > **A:** Yes. For example, Captain Jonus' pilot ability can be used with a friendly ship's Barrage Rockets [{missile}{missile}], and Paige Tico [{gunner}]'s ability can be used with Electro-Proton Bomb [{payload}{modification}]. Each of these upgrades has the qualifying type ({missile} for Barrage Rockets and {payload} for Electro-Proton Bomb) in addition to its other type. Note that the Weapon Hardpoint ability does not behave this way, as it grants a special upgrade slot.
 
 Already named: Barrage Rockets, Captain Jonus, Electro-Proton Bomb, Paige Tico, Weapon Hardpoint
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Hodo** (BTL-S8 K-wing): While you perform a {torpedo} or {missile} attack, you must treat the {frontarc} requirement as {singleturretarc} for that attack.
+- [x] **Power Diverted** (Configuration): Turrets: While you have exactly 1 disarm token, you can still perform primary attacks at range 1. After you gain a disarm token, you may flip this card. Ordnance: While you have exactly 1 disarm token, you can still perform {torpedo} and {missile} attacks against enemies you have locked. If you do, during the Modify Dice step, you can only modify your dice by spending your lock. After you gain a disarm token, you may flip this card.
 
 **Refers to an equipped upgrade of a type that some multi-type upgrades share ({missile}, {payload}, {modification})** (strong match) — APPROVED, on the site
 
@@ -327,6 +539,10 @@ Already named: Grand Inquisitor, Proton Rockets
 
 Already named: Elusive, “Chopper”
 
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Omega** (Crew): After you activate, you may spend 2 {charge} to remove 1 non-lock red token. At the end of the End Phase, you may transfer 1 non-lock red token from a friendly ship at range 1-2 to you. If you do, recover 1 {charge}.
+
 **Recovers charges without saying which card, so only on itself (like Elusive)** (strong match) — APPROVED, on the site
 
 - [x] **Bomblet Generator** (Payload): Bomb During the System Phase, you may spend 1 {charge} to drop a Bomblet with the [1 {straight}] template. At the start of the Activation Phase, you may spend 1 shield to recover 2 {charge}.
@@ -362,6 +578,12 @@ Already named: Elusive, “Chopper”
 > **A:** No. An ionized ship is limited to performing only the {focus} action.
 
 Already named: Fine-Tuned Controls, Full Throttle
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Hype Fazon** (Resistance Racer): After you perform a {boost} or {barrelroll} action, you must spend 1 {charge}, if able. During the Engagement Phase, if your {charge} is active, treat your initiative value as 3.
+- [x] **Hunter** (Omicron-class Attack Shuttle): After you fully execute a maneuver, you may spend 3 {charge}. If you do, you may perform a {boost} action. While you have at least 1 inactive {charge}, you may ignore range restrictions while acquiring locks.
+- [x] **Han Solo** (TIE/rb Heavy): After you fully execute a maneuver or perform a {barrelroll} action, if you are at range 0-1 of an obstacle, you may spend 1 {charge} to perform an action.
 
 **Grants a non-{focus} action after you execute a maneuver** (strong match) — APPROVED, on the site
 
@@ -546,6 +768,10 @@ Already named: Edon Kappehl, Paige Tico, “Deathfire”, “Genius”
 
 Already named: Cluster Mines, Delayed Fuses, Paige Tico, Thermal Detonators, Trajectory Simulator, “Deathrain”
 
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Jojo** (BTL-S8 K-wing): Before you would perform a {slam} action, if you have not dropped or launched a device this round, you may drop 1 bomb.
+
 **Triggers after you drop or launch a device** (strong match) — APPROVED, on the site
 
 - [x] **Cad Bane** (Crew): After you drop or launch a device, you may perform a red {boost} action.
@@ -670,6 +896,10 @@ Already named: none
 
 Already named: Proximity Mines, Sabine Wren
 
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Jojo** (BTL-S8 K-wing): Before you would perform a {slam} action, if you have not dropped or launched a device this round, you may drop 1 bomb.
+
 **Another mine, so Sabine Wren doesn't affect it either** (strong match) — APPROVED, on the site
 
 - [x] **Cluster Mines** (Payload): Mine During the System Phase, you may spend 1 {charge} to drop a Cluster Mine set using the [1 {straight}] template. This card's {charge} cannot be recovered.
@@ -714,6 +944,10 @@ Already named: none
 > **A:** No. A ship cannot be outside of any of a remote’s arcs if that remote has no arcs.
 
 Already named: none
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Kalani** (Sheathipede I-class Shuttle): Action: Spend 1 {charge} and gain 1 stress token to choose an obstacle at range 0-3. Place 1 DRK-1 Probe Droid at range 1 of the chosen obstacle, without overlapping any objects.
 
 **Needs you to be outside the defender's arc (can't be used against a remote with no arcs)** (strong match) — APPROVED, on the site
 
@@ -807,6 +1041,10 @@ Already named: none
 > **A:** White. However, note that if a ship is instructed to perform an action “on its action bar” this way, it uses the difficulty of the action on its action bar.
 
 Already named: Lando Calrissian, “Vizier”
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Kalani** (Sheathipede I-class Shuttle): Action: Spend 1 {charge} and gain 1 stress token to choose an obstacle at range 0-3. Place 1 DRK-1 Probe Droid at range 1 of the chosen obstacle, without overlapping any objects.
 
 **Has its own **Action:** with no color, like Lando Calrissian (Crew)** (strong match) — APPROVED, on the site
 
@@ -903,7 +1141,7 @@ Already named: none
 
 **Pilots whose action bar links another action after {focus} (found from each pilot's action bar, so new pilots join automatically)** (strong match) — SKIPPED
 
-- [-] 71 cards: "Nightfall" (TIE/wi Whisper Modified Interceptor), "Whirlwind" (TIE/wi Whisper Modified Interceptor), "Wrath" (TIE/wi Whisper Modified Interceptor), 709th Legion Ace (TIE/wi Whisper Modified Interceptor), Adon Fox (BoE) (A/SF-01 B-wing), Blade Squadron Veteran (A/SF-01 B-wing), Blue Squadron Pilot (A/SF-01 B-wing), Braylen Stramm (A/SF-01 B-wing), Braylen Stramm (BoE) (A/SF-01 B-wing), C'ai Threnalli (EoD) (T-70 X-wing), Cad Bane (AaD) (Rogue-class Starfighter), Cad Bane (Rogue-class Starfighter), Captain Phasma (TIE/sf Fighter), Contracted Scout (JumpMaster 5000), Dace Bonearm (HWK-290 Light Freighter), Darth Vader (BoY) (TIE Advanced x1), Darth Vader (SSP) (TIE Advanced x1), Darth Vader (TIE Advanced x1), Dengar (AaD) (JumpMaster 5000), Dengar (JumpMaster 5000), Durge (Rogue-class Starfighter), Gamut Key (HWK-290 Light Freighter), Gina Moonsong (A/SF-01 B-wing), Gina Moonsong (BoE) (A/SF-01 B-wing), Hera Syndulla (A/SF-01 B-wing), IG-101 (Rogue-class Starfighter), IG-102 (Rogue-class Starfighter), IG-111 (Rogue-class Starfighter), Jan Ors (HWK-290 Light Freighter), Jaycris Tubbs (EoD) (T-70 X-wing), Juno Eclipse (TIE Advanced x1), Kanan Jarrus (HWK-290 Light Freighter), Kendy Idele (BoE) (T-65 X-wing), Kyle Katarn (HWK-290 Light Freighter), Kylo Ren (TIE/wi Whisper Modified Interceptor), Lieutenant LeHuse (TIE/sf Fighter), Maarek Stele (SSP) (TIE Advanced x1), Maarek Stele (TIE Advanced x1), MagnaGuard Executioner (Rogue-class Starfighter), MagnaGuard Protector (Rogue-class Starfighter), Manaroo (JumpMaster 5000), Netrem Pollard (A/SF-01 B-wing), Nom Lumb (JumpMaster 5000), Nom Lumb (Rogue-class Starfighter), Omega Squadron Expert (TIE/sf Fighter), Outer Rim Hunter (Rogue-class Starfighter), Palob Godalhi (HWK-290 Light Freighter), Poe Dameron (EoD) (T-70 X-wing), Rebel Scout (HWK-290 Light Freighter), Red Fury Zealot (TIE/wi Whisper Modified Interceptor), Roark Garnet (HWK-290 Light Freighter), Spice Runner (HWK-290 Light Freighter), Stomeroni Starck (EoD) (T-70 X-wing), Storm Squadron Ace (TIE Advanced x1), Tallissan Lintra (EoD) (RZ-2 A-wing), Tel Trevura (JumpMaster 5000), Tempest Squadron Pilot (TIE Advanced x1), Ten Numb (A/SF-01 B-wing), Torkil Mux (HWK-290 Light Freighter), Tycho Celchu (BoE) (RZ-1 A-wing), Tápusk (HWK-290 Light Freighter), Ved Foslo (TIE Advanced x1), Viktor Hel (Rogue-class Starfighter), Wedge Antilles (BoE) (T-65 X-wing), Yendor (BoE) (T-65 X-wing), Zertik Strom (TIE Advanced x1), Zeta Squadron Survivor (TIE/sf Fighter), “Backdraft” (TIE/sf Fighter), “Quickdraw” (TIE/sf Fighter)
+- [-] 66 cards: "Nightfall" (TIE/wi Whisper Modified Interceptor), "Whirlwind" (TIE/wi Whisper Modified Interceptor), "Wrath" (TIE/wi Whisper Modified Interceptor), 709th Legion Ace (TIE/wi Whisper Modified Interceptor), Adon Fox (BoE) (A/SF-01 B-wing), Blade Squadron Veteran (A/SF-01 B-wing), Blue Squadron Pilot (A/SF-01 B-wing), Braylen Stramm (A/SF-01 B-wing), Braylen Stramm (BoE) (A/SF-01 B-wing), C'ai Threnalli (EoD) (T-70 X-wing), Cad Bane (AaD) (Rogue-class Starfighter), Cad Bane (Rogue-class Starfighter), Captain Phasma (TIE/sf Fighter), Contracted Scout (JumpMaster 5000), Dace Bonearm (HWK-290 Light Freighter), Darth Vader (BoY) (TIE Advanced x1), Darth Vader (SSP) (TIE Advanced x1), Darth Vader (TIE Advanced x1), Dengar (AaD) (JumpMaster 5000), Dengar (JumpMaster 5000), Durge (Rogue-class Starfighter), Gamut Key (HWK-290 Light Freighter), Gina Moonsong (A/SF-01 B-wing), Gina Moonsong (BoE) (A/SF-01 B-wing), Hera Syndulla (A/SF-01 B-wing), Jan Ors (HWK-290 Light Freighter), Jaycris Tubbs (EoD) (T-70 X-wing), Juno Eclipse (TIE Advanced x1), Kanan Jarrus (HWK-290 Light Freighter), Kendy Idele (BoE) (T-65 X-wing), Kyle Katarn (HWK-290 Light Freighter), Kylo Ren (TIE/wi Whisper Modified Interceptor), Lieutenant LeHuse (TIE/sf Fighter), Maarek Stele (SSP) (TIE Advanced x1), Maarek Stele (TIE Advanced x1), Manaroo (JumpMaster 5000), Netrem Pollard (A/SF-01 B-wing), Nom Lumb (JumpMaster 5000), Nom Lumb (Rogue-class Starfighter), Omega Squadron Expert (TIE/sf Fighter), Outer Rim Hunter (Rogue-class Starfighter), Palob Godalhi (HWK-290 Light Freighter), Poe Dameron (EoD) (T-70 X-wing), Rebel Scout (HWK-290 Light Freighter), Red Fury Zealot (TIE/wi Whisper Modified Interceptor), Roark Garnet (HWK-290 Light Freighter), Spice Runner (HWK-290 Light Freighter), Stomeroni Starck (EoD) (T-70 X-wing), Storm Squadron Ace (TIE Advanced x1), Tallissan Lintra (EoD) (RZ-2 A-wing), Tel Trevura (JumpMaster 5000), Tempest Squadron Pilot (TIE Advanced x1), Ten Numb (A/SF-01 B-wing), Torkil Mux (HWK-290 Light Freighter), Tycho Celchu (BoE) (RZ-1 A-wing), Tápusk (HWK-290 Light Freighter), Ved Foslo (TIE Advanced x1), Viktor Hel (Rogue-class Starfighter), Wedge Antilles (BoE) (T-65 X-wing), Yendor (BoE) (T-65 X-wing), Zertik Strom (TIE Advanced x1), Zeta Squadron Survivor (TIE/sf Fighter), “Backdraft” (TIE/sf Fighter), “Quickdraw” (TIE/sf Fighter)
 
 ## rr-31: The {force} for a purple action is a cost to attempt it, so it's spent even if the action fails.
 
@@ -981,6 +1219,10 @@ Already named: Sense
 
 Already named: Spacetug Tractor Array
 
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Kalani** (Sheathipede I-class Shuttle): Action: Spend 1 {charge} and gain 1 stress token to choose an obstacle at range 0-3. Place 1 DRK-1 Probe Droid at range 1 of the chosen obstacle, without overlapping any objects.
+
 **Has its own **Action:** that must choose a ship or object** (strong match) — APPROVED, on the site
 
 - [x] **Hondo Ohnaka** (Crew): Action: Choose 2 ships at range 1-3 of you that are friendly to each other. Coordinate one of the chosen ships, then jam the other, ignoring range restrictions.
@@ -1016,6 +1258,10 @@ Already named: Veteran Turret Gunner
 
 Already named: none
 
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Rune Haako** (Crew): Before you engage, if your revealed maneuver is white or red, you may choose a friendly ship inside your firing arc and transfer any number of their green tokens to you. For each green token transferred, that ship may remove 1 non-lock red token.
+
 **Affects a friendly ship in one of your arcs** (strong match) — APPROVED, on the site
 
 - [x] **Ahsoka Tano** (Gunner): After you execute a maneuver, you may spend 1 {force} and choose a friendly ship at range 1-3 in your firing arc. If you do, it may perform a red {focus} action, even while stressed.
@@ -1042,6 +1288,12 @@ Already named: none
 > **A:** Yes. For example, if Drea Renthal (Scum, BTL-A4 Y-wing) is equipped with a Dorsal Turret [{turret}], she can use her ability on ships at range 1–3 in her turret arc.
 
 Already named: Dorsal Turret, Drea Renthal
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Admiral Trench** (Crew): After a friendly ship at range 0-2 defends, if the attacker was not in the defender's firing arc, you may spend 1 {charge}. If you do, that friendly ship may perform a {barrelroll} or {boost} action on its action bar.
+- [x] **Poggle the Lesser** (Crew): While a friendly Droid or Nantex-class Starfighter performs a primary attack against an enemy in your {frontarc}, if the attacker is not stressed, they may change 1 {hit} result to a {crit} result.
+- [x] **Rune Haako** (Crew): Before you engage, if your revealed maneuver is white or red, you may choose a friendly ship inside your firing arc and transfer any number of their green tokens to you. For each green token transferred, that ship may remove 1 non-lock red token.
 
 **Checks whether a ship is in your firing arc, without a range of its own** (strong match) — APPROVED, on the site
 
@@ -1115,6 +1367,11 @@ Already named: Barrage Rockets, Weapon Hardpoint
 
 Already named: none
 
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Hunter** (Omicron-class Attack Shuttle): After you fully execute a maneuver, you may spend 3 {charge}. If you do, you may perform a {boost} action. While you have at least 1 inactive {charge}, you may ignore range restrictions while acquiring locks.
+- [x] **Hunter** (Crew): While you perform a {lock} action, you may gain 1 strain token to ignore range restrictions.
+
 **Changes which objects you can lock, or forces a lock** (strong match) — APPROVED, on the site
 
 - [x] **Colonel Jendon** (Lambda-class T-4a Shuttle): At the start of the Activation Phase, you may spend 1 {charge}. If you do, while friendly ships acquire locks this round, they must acquire locks beyond range 3 instead of at range 0-3.
@@ -1170,6 +1427,10 @@ Already named: Petty Officer Thanisson
 > **A:** For effects that refer to a "your tokens," the lock is always the red token of the ship to which it has been assigned. For example, if Ship A acquires a lock on Ship B, the lock is Ship B's red token, not Ship A's red token. Any effect that refers to "your tokens" from Ship A does not refer to the lock. Any effect that refers to "your tokens," from Ship B does refer to the lock. Note that if an effect refers to "your lock," it means the lock over which your ship has possession (the one it assigned). So if Ship A had an effect that referred to "your lock," this would refer to the lock Ship A has on Ship B. For Ship B's effects, however, that same lock would not be "your lock."
 
 Already named: none
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Power Diverted** (Configuration): Turrets: While you have exactly 1 disarm token, you can still perform primary attacks at range 1. After you gain a disarm token, you may flip this card. Ordnance: While you have exactly 1 disarm token, you can still perform {torpedo} and {missile} attacks against enemies you have locked. If you do, during the Modify Dice step, you can only modify your dice by spending your lock. After you gain a disarm token, you may flip this card.
 
 **Refers to "your tokens" or your red tokens, which include locks on you** (strong match) — APPROVED, on the site
 
@@ -1419,6 +1680,10 @@ Already named: Amilyn Holdo
 
 Already named: Emperor Palpatine, Padmé Amidala
 
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Nute Gunray** (Sheathipede I-class Shuttle): While you defend or perform an attack, if there are 2 or more friendly calculating ships at range 0-1 of you, you may roll 1 additional die. While you defend, if there are no friendly calculating ships in the attack arc, you cannot modify your dice.
+
 **Another ship changes a {focus} result on a friendly ship's attack** (strong match) — APPROVED, on the site
 
 - [x] **Barriss Offee** (Delta-7 Aethersprite): While a friendly ship at range 0-2 performs an attack, if the defender is in its {bullseyearc}, you may spend 1 {force} to change 1 {focus} result to a {hit} result or 1 {hit} result to a {crit} result.
@@ -1562,6 +1827,10 @@ Already named: Foresight, Snap Shot
 
 Already named: Snap Shot, “Scourge” Skutu
 
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Nute Gunray** (Sheathipede I-class Shuttle): While you defend or perform an attack, if there are 2 or more friendly calculating ships at range 0-1 of you, you may roll 1 additional die. While you defend, if there are no friendly calculating ships in the attack arc, you cannot modify your dice.
+
 **Other bonus attacks whose dice can't be modified, like Snap Shot** (strong match) — APPROVED, on the site
 
 - [x] **Foresight** (Force Power): After an enemy ship executes a maneuver, you may spend 1 {force} to perform this attack against it as a bonus attack. Attack: You may change 1 {focus} result to a {hit} result; your dice cannot be modified otherwise.
@@ -1587,6 +1856,12 @@ Already named: Snap Shot, “Scourge” Skutu
 > **A:** This is resolved one of several ways depending on which player is first player. In all cases, both abilities ("After you fully execute a maneuver, you may spend 1 force charge to perform a boost or barrel roll action" and "After an enemy ship executes a maneuver, you may perform this attack against it as a bonus attack") are added to the ability queue. If the first player controls the ship with Fine-Tune Controls, that player resolves this ability before Snap Shot is resolved. If, after performing a boost or barrel roll, the ship with Fine-Tuned Controls is no longer in range or arc to be chosen as a target for Snap Shot, Snap Shot cannot be resolved and is removed from the queue. If the second player controls the ship with Fine-Tuned Controls, their opponent resolves Snap Shot first.
 
 Already named: Fine-Tuned Controls, Snap Shot
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Hype Fazon** (Resistance Racer): After you perform a {boost} or {barrelroll} action, you must spend 1 {charge}, if able. During the Engagement Phase, if your {charge} is active, treat your initiative value as 3.
+- [x] **Hunter** (Omicron-class Attack Shuttle): After you fully execute a maneuver, you may spend 3 {charge}. If you do, you may perform a {boost} action. While you have at least 1 inactive {charge}, you may ignore range restrictions while acquiring locks.
+- [x] **Han Solo** (TIE/rb Heavy): After you fully execute a maneuver or perform a {barrelroll} action, if you are at range 0-1 of an obstacle, you may spend 1 {charge} to perform an action.
 
 **Bonus attack after an enemy ship executes a maneuver, like Snap Shot** (strong match) — APPROVED, on the site
 
@@ -1623,14 +1898,12 @@ Already named: Fine-Tuned Controls, Snap Shot
 
 Already named: Pinpoint Tractor Array
 
-**ON HOLD:** Waiting on the rules team (Nov 22, 2026): part of this ruling is outdated (a tractored ship can no longer be barrel rolled onto an obstacle); nothing here is linked until they decide how to handle it.
+**Has a ship gain a tractor token by choice** (possible match) — SKIPPED
 
-**Has a ship gain a tractor token by choice** (possible match)
-
-- [ ] **Interloper Turn** (Talent): Before you execute a speed 1-2 turn ({turnleft} or {turnright}) or speed 1-2 Koiogran Turn ({kturn}), if you are at range 0-1 of an asteroid, structure, or huge ship, you may gain 1 tractor token.
-- [ ] **Thweek** (StarViper-class Attack Platform): During the System Phase, you may gain 1 tractor token. At the start of the Engagement Phase, you may gain 1 deplete token to remove 1 tractor token.
-- [ ] **Unkar Plutt** (Quadrijet Transfer Spacetug): At the start of the Engagement Phase, if there are one or more other ships at range 0, you and each other ship at range 0 gain 1 tractor token.
-- [ ] **Gorgol** (Nantex-Class Starfighter): During the System Phase, you may gain 1 disarm token and choose a friendly ship at range 1-2. If you do, it gains 1 tractor token, then repairs 1 of its faceup Ship trait damage cards.
+- [-] **Interloper Turn** (Talent): Before you execute a speed 1-2 turn ({turnleft} or {turnright}) or speed 1-2 Koiogran Turn ({kturn}), if you are at range 0-1 of an asteroid, structure, or huge ship, you may gain 1 tractor token.
+- [-] **Thweek** (StarViper-class Attack Platform): During the System Phase, you may gain 1 tractor token. At the start of the Engagement Phase, you may gain 1 deplete token to remove 1 tractor token.
+- [-] **Unkar Plutt** (Quadrijet Transfer Spacetug): At the start of the Engagement Phase, if there are one or more other ships at range 0, you and each other ship at range 0 gain 1 tractor token.
+- [-] **Gorgol** (Nantex-Class Starfighter): During the System Phase, you may gain 1 disarm token and choose a friendly ship at range 1-2. If you do, it gains 1 tractor token, then repairs 1 of its faceup Ship trait damage cards.
 
 ## rr-86: An attack that can be used as a bonus attack after an enemy maneuver can also be chosen for a normal attack in the Engagement Phase.
 
@@ -1673,6 +1946,10 @@ Already named: Explosion with Wings
 > **A:** "Rush" engages at the current initiative step, after all other ships at that step have engaged.
 
 Already named: "Rush"
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Hype Fazon** (Resistance Racer): After you perform a {boost} or {barrelroll} action, you must spend 1 {charge}, if able. During the Engagement Phase, if your {charge} is active, treat your initiative value as 3.
 
 **Initiative changes with being damaged, like "Rush"** (strong match) — APPROVED, on the site
 
@@ -1789,7 +2066,7 @@ Already named: "Holo"
 >
 > **A:** The "closest valid attack range" is the closest attack range for a given attack that has one or more potential valid defenders. A valid defender is a ship at the proper attack range in arc that meets the requirements for the chosen attack (such as Attack [{lock}]). For example, consider a TIE/sf fighter equipped with Concussion Missiles that has one enemy ship outside its {frontarc} at range 0, one enemy ship outside its {frontarc} at range 1, two enemy ships in its {frontarc} at range 2, and one enemy ship in its {frontarc} at range 3 (on which it has a lock). Its {singleturretarc} is in its {frontarc}. The TIE/sf fighter measures range (determining the above information) and chooses a weapon as normal. If it chooses its primary weapon, it determines the closest valid attack range as follows: Range 0: The enemy ship outside its {frontarc} at attack range 0 is not in arc, so it cannot be selected. As there are no potential valid defenders at range 0, range 0 is not a valid attack range. Range 1: The enemy ship outside its {frontarc} at attack range 1 is not in arc, so it cannot be selected. As there are no potential valid defenders at range 1, range 1 is not a valid attack range. Range 2: There are 2 enemy ships in its {frontarc} at range 2. The attack does not have any special requirements. Thus, range 2 is a valid attack range. The attacking player can choose either of these two ships as the defender, regardless of which one is physically closer. Range 3: There was at least one valid target at range 2, so range 3 cannot be the closest valid attack range. It cannot choose the ship in its {frontarc} at range 3. It chooses its Concussion Missiles, it determines the closest valid attack range as follows: Range 0: Range 0 is not a valid attack range for Concussion Missiles, so the enemy ship in its {frontarc} at range 0 cannot be selected. Range 1: Range 1 is not a valid attack range for Concussion Missiles. Even if the enemy ship at range 1 was in arc, could not be selected. Range 2: There are 2 enemy ships in its {frontarc} at range 2. However, Concussion Missiles has a special requirement of Attack ({lock}), and the attacker does not have a lock on either ship at range 2. Thus, range 2 is not a valid attack range for Concussion Missiles. Range 3: There is an enemy ship in the attacker's {frontarc} at range 3, on which the attacker has a lock. Thus, attack range 3 is a valid attack range, and the ship at range 3 can be selected as the defender. Note that if the TIE/sf had two locks, one on the ship at range 2 and the other on the ship at range 3, Range 2 would be the closest valid attack range and thus it would be required to choose the ship on which it had a lock at Range 2.
 
-Already named: Automated Target Priority
+Already named: Automated Target Priority, Concussion Missiles
 
 **SKIPPED:** Reviewed (Nov 23, 2026): no other cards to link.
 
@@ -2106,6 +2383,10 @@ Already named: Wounded Pilot
 
 Already named: none
 
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Omega** (Omicron-class Attack Shuttle): After you reveal a speed 3 turn [{turnleft} or {turnright}] maneuver, you may spend 2 {charge} and gain 1 deplete token to perform it as a white Tallon Roll [{trollleft} or {trollright}] in the same direction.
+
 **Performs or changes a Tallon Roll** (strong match) — APPROVED, on the site
 
 - [x] **Winged Reversal** (Gauntlet Fighter): After you reveal a turn [{turnleft} or {turnright}] maneuver, you may spend 1 {charge}, gain 1 strain token and increase its difficulty. If you do, perform that maneuver as a Tallon Roll [{trollleft} or {trollright}] maneuver in the same direction instead.
@@ -2146,7 +2427,7 @@ Already named: none
 >
 > **A:** Abilities are applied at the step in the attack at which they take effect. For example, in the case of Predator, as this is a dice modification, it is applied at Step 2b: Modify Attack Dice. Note, however, that effects resolved during Step 2b: Modify Attack Dice and 3b: Modify Defense Dice do not use the ability queue, as they are resolved in the order described in that section of the rules reference.
 
-Already named: none
+Already named: Predator
 
 **SKIPPED:** Reviewed (Nov 24, 2026): general rule, applies to too many cards to link.
 
@@ -2157,6 +2438,12 @@ Already named: none
 > **A:** If it was destroyed during an attack, these are resolved during Step 6: Aftermath. Otherwise, these effects are added to the ability queue immediately (even if the ship would not yet be removed, such as due to the Simultaneous Fire rule or a card effect).
 
 Already named: none
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Kalani** (Sheathipede I-class Shuttle): Action: Spend 1 {charge} and gain 1 stress token to choose an obstacle at range 0-3. Place 1 DRK-1 Probe Droid at range 1 of the chosen obstacle, without overlapping any objects.
+- [x] **Nuvo Vindi** (Sheathipede I-class Shuttle): Setup: After placing forces, choose up to 3 friendly Droid ships. Each chosen Droid ship is equipped with a Deadman's Switch upgrade.
+- [x] **Wat Tambor** (Crew): After a friendly Droid ship at range 1-2 is destroyed, before it is removed, you may spend 1 {charge}. If you do, that ship may perform a bonus attack.
 
 **Triggers when you are destroyed** (strong match) — APPROVED, on the site
 
@@ -2358,6 +2645,10 @@ Already named: Mining Guild Sentry, Notched Stabilizers
 > **A:** The solution to this interaction is similar to the one related to Amylin Holdo and self-locking defined in the FAQs of the RRG. Holo can transfer the lock token to a friendly cloaked ship equipped with Sensor Scramblers, the token is removed from Holo and a new lock acquisition on the friendly ship is triggered but SS makes that ship a not valid target then the lock breaks.
 
 Already named: "Holo", Sensor Scramblers
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **“Disruptor”** (First Order TIE/rb Heavy): During the System Phase, you may spend 3 {charge}. While all your {charge} are inactive, ships at range 0-1 of you cannot be coordinated or gain jam tokens, and ships cannot acquire locks on them.
 
 **Transfers a lock to another friendly ship, like "Holo"** (strong match) — APPROVED, on the site
 
@@ -2713,6 +3004,11 @@ Already named: Contraband Cybernetics, Proud Tradition, Tycho Celchu
 
 Already named: Cad Bane, Cad Bane (AaD)
 
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Rune Haako** (Sheathipede I-class Shuttle): At the start of the Engagement Phase, you may choose an enemy ship at range 1-2 in your firing arc. That ship may transfer all its green tokens to you. If you do not gain any green tokens this way, you may coordinate.
+- [x] **Rune Haako** (Crew): Before you engage, if your revealed maneuver is white or red, you may choose a friendly ship inside your firing arc and transfer any number of their green tokens to you. For each green token transferred, that ship may remove 1 non-lock red token.
+
 **Transfers your tokens to an enemy ship, like Cad Bane** (strong match) — APPROVED, on the site
 
 - [x] **4-LOM** (G-1A Starfighter): After you fully execute a red maneuver, gain 1 calculate token. At the start of the End Phase, you may choose 1 ship at range 0-1. If you do, transfer 1 of your stress tokens to that ship.
@@ -2765,6 +3061,13 @@ And side note, this list looks like good cause for looking into limiting non-uni
 > **A:** Second point under Actions in RRG specifically says: "Some upgrade cards have an action bar that lists one or more actions. These actions are added to the ship’s action bar and therefore are standard actions that the ship can perform." Therefore, Targeting Computer adds a white target lock action to the Resistance Y Wing action bar and it can be used in combination with Intuitive Interface. For the rest of the question we suggest to report it under Feedback & Bugs section of the forum: https://www.xwing.life/forum/feedback
 
 Already named: Burst Laser Turret, Intuitive Interface, Targeting Computer
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Lapiz Cutter** (Title): 
+- [x] **Sarnath** (Tactical Relay): After a friendly ship at range 0-3 with {calculate} on its action bar performs an attack, if the attack missed, you may spend 1 {charge}. If you do, a friendly ship at range 0-1 of the attacker may gain a calculate token.
+- [x] **The Marauder** (Title): You are not considered depleted or strained unless you have 2 or more deplete or strain tokens, respectively. (You still remove 1 deplete and 1 strain token after you execute a blue maneuver.)
+- [x] **Defense-Assist MGK-300** (Configuration): While you defend, during the Neutralize Results step, if you are reinforced and the attacker is in the {fullfrontarc} or {fullreararc} matching your reinforce token, you may change 1 of the attacker's {crit} results to a {hit} result.
 
 **Pilots with the Intuitive Interface ship ability** (strong match) — APPROVED, on the site
 
@@ -2968,7 +3271,7 @@ Already named: none
 
 > **Q:** Lando has Loose Stabilizer and does a blue bank, then adds his pilot ability to the queue first, and then Loose Stabilizer. He uses his ability to repair Loose Stabilizer. Does Loose Stabilizer still resolve now that it is no longer present?
 >
-> **A:** Yes, you can do that because Damage Cards with "Action:" are considered player's abilities and you can choose the order of resolution. In this case Loose Stabilizer does not resolve because it's not in play anymore.
+> **A:** Damage Cards with "Action:" are considered player's abilities and you can choose the order of resolution. In this case Loose Stabilizer does not resolve because it's not in play anymore.
 
 Already named: Lando Calrissian, Loose Stabilizer
 
@@ -2986,6 +3289,10 @@ b)it counts as Modify dice and is forbidden in R0?
 > **A:** You cannot spend a result with Targeting Matrix while performing a primary attack at range 0. Although the ability does not resolve during the Dice Modification step, it is still a dice modification effect that takes place during an attack, and the attacker is not permitted to modify the attack dice while performing a primary attack at range 0. Note that this only applies to primary attacks; if you are performing a special attack at range 0 (for example, using the Hotshot Tail Blaster upgrade), you may modify the attack dice, including spending a result with Targeting Matrix.
 
 Already named: Hotshot Tail Blaster, Targeting Matrix
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Griff Halloran** (Resistance Racer): While you defend or perform a primary attack, if the attack range is 0-1 and the enemy ship is in your {frontarc}, you may add an {evade} or {hit} result.
 
 **Other version of Targeting Matrix** (strong match) — APPROVED, on the site
 
@@ -3090,6 +3397,10 @@ Already named: Hera Syndulla (LaR)
 
 **SKIPPED:** Reviewed (Nov 25, 2026): no other cards to link.
 
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Rune Haako** (Sheathipede I-class Shuttle): At the start of the Engagement Phase, you may choose an enemy ship at range 1-2 in your firing arc. That ship may transfer all its green tokens to you. If you do not gain any green tokens this way, you may coordinate.
+
 ## epic-team-1: Only the player whose effect flipped a dial faceup (or who assigned the condition) may view it.
 
 > **Q:** In an Epic game, when an effect flips a ship's dial faceup, who can view that dial?
@@ -3153,6 +3464,11 @@ Already named: Major Vynder (SL), Stealth Gambit
 
 Already named: Seasoned Navigator
 
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Torra Doza** (Resistance Racer): While you defend or perform a primary attack, if the speed of your revealed maneuver is 3-4, you may roll 1 additional die.
+- [x] **Rune Haako** (Crew): Before you engage, if your revealed maneuver is white or red, you may choose a friendly ship inside your firing arc and transfer any number of their green tokens to you. For each green token transferred, that ship may remove 1 non-lock red token.
+
 **Sets a dial to a different maneuver after it's revealed** (strong match) — APPROVED, on the site
 
 - [x] **Saesee Tiin** (Delta-7 Aethersprite): After a friendly ship at range 0-2 reveals its dial, you may spend 1 {force}. If you do, set its dial to another maneuver of the same speed and difficulty.
@@ -3194,6 +3510,11 @@ Already named: Seasoned Navigator
 > **A:** R4 Astromech and Damaged Engine (and other effects that alter the difficulty of a maneuver, such as Nien Nunb [{crew}], L3-37's Programming, and Leia Organa [Rebel and Resistance {crew}]) apply only during the Execute Maneuver step, for effects that trigger "before a ship executes a maneuver" (e.g. BB Astromech), and for effects that trigger "after that ship executes a maneuver" (e.g. Elusive). After Hera's dial is revealed, Hera's player may add Hera's pilot ability and Seasoned Navigator's ability to the ability queue in either order. Both abilities resolve, and if Seasoned Navigator's ability is resolved, the difficulty of the maneuver is increased during the Execute Maneuver step (i.e. the difficulty has not yet been increased when Hera's pilot ability is resolved). Then, during the Execute Maneuver step, all abilities that alter the difficulty of the maneuver are cumulative as normal. Note that abilities that alter a maneuver without causing the ship to select a new maneuver on its dial do not affect the ship's "revealed maneuver" as referenced by abilities such as Ric Olié's pilot ability.
 
 Already named: BB Astromech, Damaged Engine, Elusive, Hera Syndulla, L3-37, L3-37's Programming, Leia Organa, Nien Nunb, R4 Astromech, Ric Olié, Seasoned Navigator
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Bo Keevil** (Resistance Racer): After you fully execute a maneuver, if there is an enemy ship at range 1, you may remove 1 disarm token.
+- [x] **Omega** (Omicron-class Attack Shuttle): After you reveal a speed 3 turn [{turnleft} or {turnright}] maneuver, you may spend 2 {charge} and gain 1 deplete token to perform it as a white Tallon Roll [{trollleft} or {trollright}] in the same direction.
 
 **Sets a dial to a different maneuver after it's revealed** (strong match) — APPROVED, on the site
 
@@ -3242,6 +3563,11 @@ Already named: BB Astromech, Damaged Engine, Elusive, Hera Syndulla, L3-37, L3-3
 > **A:** No. The difficulty of a revealed maneuver matches its printed color. The speed and bearing of a revealed maneuver also match their printed value and type, respectively.
 
 Already named: Cova Nell, Leia Organa, R4 Astromech
+
+**Special Operatives cards (reviewed December 19, 2026)** (possible match) — APPROVED, on the site
+
+- [x] **Torra Doza** (Resistance Racer): While you defend or perform a primary attack, if the speed of your revealed maneuver is 3-4, you may roll 1 additional die.
+- [x] **Rune Haako** (Crew): Before you engage, if your revealed maneuver is white or red, you may choose a friendly ship inside your firing arc and transfer any number of their green tokens to you. For each green token transferred, that ship may remove 1 non-lock red token.
 
 **Checks the speed, bearing or color of your (or another ship's) revealed maneuver** (strong match) — APPROVED, on the site
 

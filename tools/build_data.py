@@ -572,6 +572,10 @@ def related_group_cards(group, cards):
     if size:
         ids += [c["id"] for c in cards.values() if c.get("type") == "Pilot"
                 and c.get("base_size") == size and c["id"] not in ids]
+    act = (group.get("match") or {}).get("pilotAction")                # e.g. "coordinate": every pilot with it on its action bar
+    if act:
+        ids += [c["id"] for c in cards.values() if c.get("type") == "Pilot" and c["id"] not in ids
+                and any(x.get("a") == act for x in c.get("actions") or [])]
     if (group.get("match") or {}).get("cardType"):
         ids += [c["id"] for c in cards.values() if c.get("type") == group["match"]["cardType"] and c["id"] not in ids]
     return ids
