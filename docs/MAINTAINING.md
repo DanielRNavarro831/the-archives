@@ -170,7 +170,7 @@ After changing either, run `python tools/build_data.py`.
   font version, replace both files and re-run that script.
 - Five ships sit at different characters in our ship font than in that table (`SHIP_FIXES` in
   `tools/build_icons.py`). Check them again if you replace the font.
-- Resistance uses the font's outlined starbird (`rebel-outline`). Hyperdrive, Mission Point and the
+- Resistance uses the font's outlined starbird (`rebel-outline`). Mission Point and the
   Epic objective marker have no icon in the font and fall back to text labels.
 - **Background picture:** `site/img/archives-bg.webp`. Its brightness is set by `--bg-dim` and
   `--main-dim` under `.bg-archives` in `site/css/style.css` (higher is dimmer).
