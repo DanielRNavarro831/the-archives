@@ -175,6 +175,8 @@ def write_text(sections, rules, rulings, errata, src_by_id, cards, edition):
     out.append("")
 
     def cite(r):
+        if r["source"] == "team":          # answers given outside a document: who, where, when
+            return f'{r.get("via") or r.get("team")}, {r.get("date")} › {r.get("topic")}'
         if r["source"] == "forum":
             who = ", ".join(f'{p["name"]} ({p["role"]})' for p in r.get("answeredBy", []))
             return f'XWA Rules Forum, answered by {who}, {r.get("date") or ""} — {r.get("url")}'

@@ -459,6 +459,10 @@ Add new ones at the end and never change a published id. A ruling from the X-Win
 and `answeredBy` (e.g. Maui, XWA Rules Lead); the site cites it as "X-Wing: The Miniatures Game Discord, <date>" linking to the message
 (only Discord members can open it). Leave out the name of whoever asked.
 
+An older Atomic Mass Games answer that still stands under XWA's rules (confirm with the XWA lead first) goes here too, with
+`"team": "Atomic Mass Games"`, `"via": "AMG Rules Forum"`, the thread link in `url` and the moderator in `answeredBy`. The site labels it
+"Atomic Mass Games answer" and cites it as "AMG Rules Forum, <date>". Ids for these start with `amg-forum-`.
+
 ## Bombs, mines, obstacles and remotes
 
 YASB lists each bomb and mine device (Proximity Mine, Seismic Charge, …) as its own "condition" card. They

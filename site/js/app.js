@@ -228,7 +228,7 @@
   /** Rule citations open the XWA's official PDF at the cited page (#page=N). */
   function sourceLink(item) {
     if (item.source === "team" && item.url)
-      return `<a href="${esc(item.url)}" target="_blank" rel="noopener" title="Open the message on the X-Wing: The Miniatures Game Discord (you need to join the server to see it)">${esc(sourceLabel(item))}</a>`;
+      return `<a href="${esc(item.url)}" target="_blank" rel="noopener" title="${/discord/i.test(item.via || "") ? `Open the message on the ${esc(item.via)} (you need to join the server to see it)` : `Open the thread on the ${esc(item.via || "forum")}`}">${esc(sourceLabel(item))}</a>`;
     if (item.source === "playtest" || item.source === "team") return esc(sourceLabel(item));
     if (item.source === "forum")
       return `<a href="${esc(item.url)}" target="_blank" rel="noopener" title="Open the thread on the XWA forum">${esc(sourceLabel(item))}</a>`;
@@ -352,6 +352,9 @@
       ${replRule ? ` See the current rule: <a href="#/rule/${esc(replRule.id)}">${esc(replRule.title)}</a>.` : ""}</span></div>`;
   }
 
+  /** "Rules team answer", or "Atomic Mass Games answer" for an AMG ruling that still stands. */
+  const teamAnswer = (r) => (r.team && !/^XWA/.test(r.team) ? `${r.team} answer` : "Rules team answer");
+
   function rulingHtml(r, opts = {}) {
     const cards = r.cards.filter((id) => id !== opts.self && CARDS[id]);
     const forum = r.source === "forum";
@@ -366,7 +369,7 @@
       ${dep ? outdatedBanner(r, dep) : ""}
       ${r.playtest ? `<p class="kicker"><span class="pt-tag">Playtest</span> Playtest ruling · subject to change</p>` : ""}
       ${r.epic ? `<p class="kicker">${epicTag(r)}</p>` : ""}
-      ${forum || chat ? `<p class="kicker">Rules team answer · ${esc(r.topic)}</p>` : ""}
+      ${forum || chat ? `<p class="kicker">${esc(teamAnswer(r))} · ${esc(r.topic)}</p>` : ""}
       <div class="q">${forum ? r.q.split("\n").map((p) => `<p>${fmt(p, { cards: r.cards, self: opts.self, hl: opts.hl })}</p>`).join("")
                              : fmt(r.q, { cards: r.cards, self: opts.self, hl: opts.hl })}</div>
       <div class="a">${r.a.map(para).join("")}</div>
@@ -818,7 +821,7 @@
     const groups = [];
     DB.rulings.forEach((r) => {
       // forum answers are one group ("XWA Rules Forum"), newest first
-      const topic = r.source === "forum" ? "Rules team answers (XWA forum)" : r.source === "team" && r.via ? `Rules team answers (${r.via})`
+      const topic = r.source === "forum" ? "Rules team answers (XWA forum)" : r.source === "team" && r.via ? `${teamAnswer(r)}s (${r.via})`
         : r.playtest ? "Playtest rulings" : r.topic;
       const key = r.section + " › " + topic;
       let g = groups.find((x) => x.key === key);

@@ -1,5 +1,5 @@
 {
- "_readme": "Rulings given directly by an XWA team member (not from a document or the forum), e.g. the Epic team or the rules team on the X-Wing: The Miniatures Game Discord (the public players' server, not the XWA's internal one). Each ruling: id, team, date, topic, q (question), a (list of answer paragraphs), cards (card ids it applies to); optional via (where it was given, e.g. 'X-Wing: The Miniatures Game Discord'), url (link to the message), answeredBy ([{name, role, date}], shown as the 'Answered by' badge), and epic: true for Epic-only rulings. Don't include the name of the person who asked. Add new ones at the end; never change an id once published.",
+ "_readme": "Rulings given directly by an XWA team member (not from a document or the forum), or an Atomic Mass Games answer the user confirmed still stands under XWA's rules (team 'Atomic Mass Games', via 'AMG Rules Forum'), e.g. the Epic team or the rules team on the X-Wing: The Miniatures Game Discord (the public players' server, not the XWA's internal one). Each ruling: id, team, date, topic, q (question), a (list of answer paragraphs), cards (card ids it applies to); optional via (where it was given, e.g. 'X-Wing: The Miniatures Game Discord'), url (link to the message), answeredBy ([{name, role, date}], shown as the 'Answered by' badge), and epic: true for Epic-only rulings. Don't include the name of the person who asked. Add new ones at the end; never change an id once published.",
  "_readmeErrata": "errata: card corrections given directly by an XWA team. Each: id, team, date, category (e.g. 'Upgrade Cards'), names (card names as printed), qualifier (optional, e.g. the slot or ship), text (list of paragraphs: the correction), note (optional), cards (card ids it applies to); optional cardText (the card's full wording after the correction, shown as the card text); epic: true hides it outside Epic mode. Add new ones at the end; never change an id once published.",
  "rulings": [
   {
@@ -111,6 +111,26 @@
     "major-vynder-alpha-class-star-wing-ssl",
     "stealth-gambit-talent-sl"
    ]
+  },
+  {
+   "id": "amg-forum-1",
+   "team": "Atomic Mass Games",
+   "via": "AMG Rules Forum",
+   "url": "https://forums.atomicmassgames.com/topic/5662-coordinated-scenario-actions/",
+   "date": "Mar 27, 2022",
+   "topic": "Coordinated Scenario Actions",
+   "q": "Can a ship being coordinated perform a Scenario action?",
+   "a": [
+    "No, Scenario actions are white actions that are available to every ship in the play area during scenario play. A ship can perform a scenario action only during its Perform Action step. Therefore, a ship cannot perform a scenario action if it is granted an action at any other time."
+   ],
+   "answeredBy": [
+    {
+     "name": "Kris M",
+     "role": "AMG Rules Moderator",
+     "date": "Mar 27, 2022"
+    }
+   ],
+   "cards": []
   }
  ],
  "errata": [

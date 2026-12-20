@@ -838,7 +838,7 @@ CONTENTS
       Q: If a ship executes a stationary maneuver in arc at range 2 of an enemy ship with Snap Shot equipped (or in the bullseye arc of an enemy ship with Foresight equipped), can the ship with Snap Shot (or Foresight) perform the bonus attack?
       A: Yes.
 
-22.10  RULING [None vNone, p. None, X-Wing: The Miniatures Game Discord › Order of bonus attacks]  Cards: Major Vynder (SL), Stealth Gambit
+22.10  RULING [X-Wing: The Miniatures Game Discord, Jul 14, 2026 › Order of bonus attacks]  Cards: Major Vynder (SL), Stealth Gambit
       Q: Can I decide in which order I do what bonus attack? After I shot a missile with Vynder and hit the target. Also does the attack from Ion cannon have to hit for stealth gambit to be viable, when I choose to shoot ion before gambit? Because I added the bonus attack already to the q beforehand...
       A: yeah you pick the order to do the bonus attacks
 
@@ -1046,9 +1046,13 @@ CONTENTS
          Is this considered an action?
       A: No; Hera's ability specifies that she may coordinate a friendly ship. This is different from performing a coordinate action, so she can do it while stressed and it does not count against her limit of 1 coordinate action per round.
 
-32.12  RULING [None vNone, p. None, X-Wing: The Miniatures Game Discord › Colonel Jendon and ST-321]  Cards: Colonel Jendon, ST-321
+32.12  RULING [X-Wing: The Miniatures Game Discord, Sep 9, 2026 › Colonel Jendon and ST-321]  Cards: Colonel Jendon, ST-321
       Q: Does Colonel Jendon's ability work with ST-321 coordinate to acquire lock beyond range 3?
       A: You ignore the range restrictions of acquiring a lock but not the restriction that you must choose an enemy ship at r0-3 of the coordinated ship
+
+32.13  RULING [AMG Rules Forum, Mar 27, 2022 › Coordinated Scenario Actions]
+      Q: Can a ship being coordinated perform a Scenario action?
+      A: No, Scenario actions are white actions that are available to every ship in the play area during scenario play. A ship can perform a scenario action only during its Perform Action step. Therefore, a ship cannot perform a scenario action if it is granted an action at any other time.
 
 ========================================================================
 §33  DAMAGE
@@ -1530,7 +1534,7 @@ CONTENTS
          Can I spend a focus result before all results are cancelled by the tracers as the two effects seem to take place at the same time?
       A: You cannot use Targeting Matrix because dice results are cancelled before the End of Neutralize Results step. Once you find out that the attack hits, you activate Tracers effect to gain locks on the target and you must cancel all remaining dice results. You can activate Targeting Matrix only after that because it occurs at the End of that step, but there are no dice results left.
 
-62.11  RULING [None vNone, p. None, X-Wing: The Miniatures Game Discord › Seyn Marana and Targeting Matrix]  Cards: Seyn Marana, Targeting Matrix, Targeting Matrix
+62.11  RULING [X-Wing: The Miniatures Game Discord, Aug 1, 2026 › Seyn Marana and Targeting Matrix]  Cards: Seyn Marana, Targeting Matrix, Targeting Matrix
       Q: When I perform an attack with Seyn Marana, what is the timing of her ability to spend a [Crit] to deal a damage card directly to a ship? Can I spend an [Focus] result via Targeting Matrix to throw a strain, then spend a [Crit] for Seyn's ability?
       A: Seyn Marana happens during the dice mod step; you cannot then use targeting matrix
 
@@ -2022,7 +2026,7 @@ CONTENTS
       A: No, it will not skip its perform action step.
          The effect of skipping your perform action step is triggered by ending your maneuver on an obstacle. Pattern Analyzer triggers while a ship is executing a red maneuver, meaning that the ship has not yet ended its maneuver, so using the action granted by Pattern Analyzer to reposition away from the obstacle will prevent you from suffering that effect. However, you will still suffer all the other effects of moving through or overlapping that obstacle.
 
-93.32  RULING [None vNone, p. None, X-Wing: The Miniatures Game Discord › Multiple Tactical Scramblers]  Cards: Tactical Scrambler
+93.32  RULING [X-Wing: The Miniatures Game Discord, Nov 6, 2026 › Multiple Tactical Scramblers]  Cards: Tactical Scrambler
       Q: If you have 2 friendly ships with Tactical Scrambler between you and the attacking ship do you roll two extra defense dice? I know that doesn't work for two obstacles, but this says: “While you obstruct an enemy ship's attack, the defender rolls 1 additional defense die.” And there will be two cases of you.
       A: Yes, you'd roll 1 extra for each tactical scrambler obstructing the attack
 
