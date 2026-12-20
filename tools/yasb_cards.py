@@ -237,6 +237,11 @@ def yasb_cards(d):
             "dial": merged.get("maneuvers"), "shipAbility": None, "standardUpgrades": p.get("upgrades"),
             "base_size": merged.get("base"),
         }
+        # YASB stores a Droid pilot's ship actions with Focus and shows them as Calculate, as printed on the card
+        if "Droid" in (p.get("keyword") or []):
+            for a in card["actions"]:
+                if a["a"] == "focus":
+                    a["a"] = "calculate"
         if chassis:
             ct = chassis_text.get(chassis, {})
             card["shipAbility"] = {"name": ct.get("display_name") or chassis, "text": convert_text(ct.get("text"))[0],

@@ -119,23 +119,6 @@
     "text": "After you perform an action, you may perform a red {rotate} action.\nYou can only rotate your {singleturretarc} indicator to your {frontarc} or {reararc}. You must treat the {frontarc} requirement of your equipped {cannon} upgrades as {singleturretarc}."
    }
   },
-  "kalani-sheathipede-i-class-shuttle": {
-   "why": "Printed card (Special Operatives Reinforcements Pack)",
-   "set": {
-    "actions": [
-     {
-      "a": "calculate",
-      "c": "white",
-      "linked": false
-     },
-     {
-      "a": "coordinate",
-      "c": "white",
-      "linked": false
-     }
-    ]
-   }
-  },
   "iota-squadron-pilot-first-order-tie-rb-heavy": {
    "why": "Printed card (Special Operatives Reinforcements Pack)",
    "set": {

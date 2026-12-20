@@ -75,7 +75,8 @@ module.exports = function dataChecks() {
       cmp("Pilot attack, agility, hull and shields", c,
         [Object.keys(ARCS).filter((k) => k in s).map((k) => `${ARCS[k]} ${s[k]}`).sort(), s.agility, s.hull, s.shields, s.energy].map((v) => v ?? null),
         [c.stats.attacks.map((a) => `${a.arc} ${a.v}`).sort(), c.stats.agility, c.stats.hull, c.stats.shields, c.stats.energy].map((v) => v ?? null));
-      cmp("Pilot actions", c, ed.actions ? siteActions(ed.actions) : actions(s.actions), siteActions(c.actions));
+      cmp("Pilot actions", c, ed.actions ? siteActions(ed.actions)
+        : actions(s.actions).map((a) => ((y.keyword || []).includes("Droid") ? a.replace("focus", "calculate") : a)), siteActions(c.actions));
       cmp("Pilot maneuver dials", c, s.maneuvers, c.dial);
       cmp("Pilot base sizes", c, s.base, c.base_size);
       cmp("Pilot ship abilities", c, (y.chassis || s.chassis) ? words(edited((c.shipAbility || {}).id).text ?? (T.chassis_translations[y.chassis || s.chassis] || {}).text) : null, c.shipAbility ? words(c.shipAbility.text) : null);
