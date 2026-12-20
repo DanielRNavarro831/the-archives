@@ -58,6 +58,25 @@ Already named: none
 - [x] **Lieutenant Galek** (TIE/fo Fighter): After another friendly ship at range 0-2 is destroyed, you may perform a {coordinate} action, even while stressed. While you coordinate, the ship you choose can perform an action only if that action is also on your action bar.
 - [x] **Shaak Ti (SoC)** (Eta-2 Actis): At the start of the End Phase, you may perform a purple {coordinate} action, even while stressed After you perform a {coordinate} action, if the chosen ship has the Born for This ship ability, you may coordinate 1 additional ship.
 
+**Upgrades that let a ship perform an unnamed action outside its Perform Action step (reviewed December 20, 2026)** (strong match) — APPROVED, on the site
+
+- [x] **Advanced Sensors** (Sensor): After you reveal your dial, you may perform 1 action. If you do, you cannot perform another action during your activation.
+- [x] **Contingency Protocol** (Modification): After this ship is destroyed another friendly ship at range 0-3 with Contingency Protocol may perform an action, even while stressed.
+- [x] **Dauntless** (Title): After you partially execute a maneuver, you may perform 1 white action, treating that action as red.
+- [x] **Ion Maneuvering Jet** (Modification): After you fully execute a Koiogran Turn [{kturn}], you may spend 1 {charge} to perform an action, even while stressed.
+- [x] **Pattern Analyzer** (Tech): While you fully execute a red maneuver, before the Check Difficulty step, you may perform 1 action.
+- [x] **R4-P17** (Astromech): After you fully execute a red maneuver, you may spend 1 {charge} to perform an action, even while stressed.
+- [x] **Stabilizing Astromech** (Astromech): After you fully execute a maneuver, you may spend 1 {charge} to perform a white action, even while stressed.
+- [x] **Unkar Plutt** (Crew): After you partially execute a maneuver, you may suffer 1 {hit} damage to perform 1 white action.
+
+**Upgrades that give a ship a coordinate or another way to coordinate (reviewed December 20, 2026)** (strong match) — APPROVED, on the site
+
+- [x] **Comms Shuttle** (Sheathipede-Class Shuttle): While you are docked, your carrier ship gains {coordinate}. Before your carrier ship activates, it may perform a {coordinate} action.
+- [x] **Hondo Ohnaka** (Crew): Action: Choose 2 ships at range 1-3 of you that are friendly to each other. Coordinate one of the chosen ships, then jam the other, ignoring range restrictions.
+- [x] **Thrawn** (Crew): While you perform a {jam} or {coordinate} action, you may spend 1 {charge} to increase the range requirement for that action by 1. After you perform a {jam} or {coordinate} action, you may spend 2 {charge} to perform a {jam} or {coordinate} action, treating it as red.
+- [x] **Larma D'Acy** (Crew): While you have 2 or fewer stress tokens, you can perform {reinforce}, {coordinate}, and {jam} actions, even while stressed. While you perform a white {reinforce}, {coordinate}, or {jam} action, if you are stressed, treat that action as red.
+- [x] **R0-GR** (Crew): While you have 2 or fewer stress tokens, you may perform {coordinate} and {jam} actions, even while stressed. After you perform a {coordinate} or {jam} action, gain 1 calculate token.
+
 ## forum-110: An effect that fails doesn't trigger effects that happen after it resolves, so after a failed action you can't spend a charge for it.
 
 > **Q:** It is not clear to me by the way the ability is worded. Can he fail a boost or barrel roll and still spend his charge? Or does failing an action count as not performing an action?

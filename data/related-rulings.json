@@ -11,7 +11,11 @@
     {"why": "Pilots with {coordinate} on their action bar (found from each pilot's action bar, so new pilots join automatically)", "strength": "strong", "status": "approved",
      "match": {"pilotAction": "coordinate"}, "cards": []},
     {"why": "Pilots whose ability lets them coordinate (reviewed December 20, 2026)", "strength": "strong", "status": "approved",
-     "cards": ["dbs-32c-hyena-class-droid-bomber", "han-solo-modified-yt-1300-light-freighter-boy", "hera-syndulla-vcx-100-light-freighter-lar", "lieutenant-galek-tie-fo-fighter", "shaak-ti-eta-2-actis-soc"]}
+     "cards": ["dbs-32c-hyena-class-droid-bomber", "han-solo-modified-yt-1300-light-freighter-boy", "hera-syndulla-vcx-100-light-freighter-lar", "lieutenant-galek-tie-fo-fighter", "shaak-ti-eta-2-actis-soc"]},
+    {"why": "Upgrades that let a ship perform an unnamed action outside its Perform Action step (reviewed December 20, 2026)", "strength": "strong", "status": "approved",
+     "cards": ["advanced-sensors-sensor", "contingency-protocol-modification-soc", "dauntless-title", "ion-maneuvering-jet-modification-boe", "pattern-analyzer-tech", "r4-p17-astromech", "stabilizing-astromech-astromech-boe", "unkar-plutt-crew"]},
+    {"why": "Upgrades that give a ship a coordinate or another way to coordinate (reviewed December 20, 2026)", "strength": "strong", "status": "approved",
+     "cards": ["comms-shuttle", "hondo-ohnaka-crew", "thrawn-crew", "larma-dacy-crew", "r0-gr-crew-eod"]}
    ]
   },
   "forum-110": {
