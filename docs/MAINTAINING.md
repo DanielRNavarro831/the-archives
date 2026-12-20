@@ -56,6 +56,31 @@ Named pilots it can't match are listed under `"missing"`. Add or correct a capti
 (card id → caption); hand-written ones win and survive a re-import. Playtest pilots get theirs as `"caption"`
 in `data/playtest-private.json`.
 
+## Testing the site
+
+Run this before publishing, and always after a YASB refresh:
+
+```powershell
+node tests/run.js
+```
+
+It takes about a minute and a half, uses the Edge or Chrome already on the computer, and sends nothing over
+the internet. `node tests/run.js data` runs only the first part, in about a second. Add `--all` to list every problem.
+
+- **Data:** every card's text, stats, actions, dial, charges, slots and keywords against YASB (read separately
+  from the import, so import mistakes show up); all links between cards, rulings, errata and rules; no points
+  or upgrade bars; no private playtest text in any file that gets published.
+- **Pages:** opens every page on desktop and phone sizes, as the live site, staging in Epic mode and the
+  playtest site (only if `data/playtest-private.json` is here). Looks for errors, broken text, dead links and
+  pages too wide for a phone, and uses search, the filters, the theme and Epic switches and the Judge Quiz.
+- **Pictures:** ship icons, card icons and rules diagrams are approved once by eye, then locked in
+  `tests/approved-pictures.json`. When something changes, the test draws sheets of only those pictures in
+  `build/picture-sheets/`. Look at them, then lock the ones that are right:
+  `node tests/run.js pictures --approve=ships,icons,diagrams` (name only the kinds you checked).
+
+`tests/known.json` lists things that are known and accepted, with the reason. One-time setup: `npm install`
+inside the `tools` folder.
+
 ## Keywords
 
 The Keywords pages (`#/keywords`), the links on card pages and the keyword filter use YASB's tags exactly

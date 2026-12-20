@@ -68,7 +68,8 @@ def convert_text(t):
     t = re.sub(r"%([A-Z_]+)%", lambda m: "\n" if m.group(1) == "LINEBREAK"
                else "{" + ICON_WORDS.get(m.group(1), m.group(1).lower()) + "}", t)
     t = re.sub(r'<i class="xwing-miniatures-font xwing-miniatures-font-([a-z]+)"[^>]*></i>', r"{\1}", t)
-    t = re.sub(r"<(strong|b)>(.*?)</\1>", lambda m: "**" + m.group(2).strip() + "**", t, flags=re.S)
+    t = re.sub(r"<(strong|b)>(.*?)</\1>", lambda m: "\n".join(f"**{x.strip()}**" if x.strip() else "" for x in m.group(2).split("\n")),
+               t, flags=re.S)   # bold over several lines: each line gets its own ** pair
     t = re.sub(r"<br\s*/?>", "\n", t)
     t = re.sub(r"<[^>]+>", "", t)
     t = re.sub(r"[ \t]+", " ", t)
@@ -219,8 +220,8 @@ def yasb_cards(d):
             "recurring": p.get("recurring"), "engagement": p.get("engagement"),
             "keywords": keyword_list(p.get("keyword"), [k for k in ship.get("keyword") or [] if k not in SKIP_SHIP_KEYWORDS]),
             "stats": stat_block(merged), "actions": action_list(merged.get("actions")),
-            "dial": ship.get("maneuvers"), "shipAbility": None, "standardUpgrades": p.get("upgrades"),
-            "base_size": ship.get("base"),
+            "dial": merged.get("maneuvers"), "shipAbility": None, "standardUpgrades": p.get("upgrades"),
+            "base_size": merged.get("base"),
         }
         if chassis:
             ct = chassis_text.get(chassis, {})

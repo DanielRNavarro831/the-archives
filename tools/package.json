@@ -11,5 +11,8 @@
   "license": "ISC",
   "dependencies": {
     "coffeescript": "^2.7.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
   }
 }

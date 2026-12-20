@@ -376,6 +376,7 @@ h1, h2, .brand-text { letter-spacing: .04em; }
 .cpara { display: grid; grid-template-columns: 3.6em minmax(0, 1fr); gap: 10px; align-items: start; border-radius: 8px; padding: 2px 6px; margin: 0 -6px; }
 .cpara .pnum { font-family: var(--font-head); font-size: .82rem; color: var(--muted); padding-top: .2em; text-align: right; text-decoration: none; }
 .cpara .pnum:hover { color: var(--accent); }
+.ruling, .erratum, .rule-body { overflow-wrap: anywhere; }   /* long web addresses wrap instead of widening the page on phones */
 .cpara .ctext > p { margin: 0 0 10px; }
 .cpara .ctext .ruling, .cpara .ctext .erratum { margin: 4px 0 12px; box-shadow: none; }
 .cpara.target { background: color-mix(in srgb, var(--accent) 14%, transparent); outline: 1px solid color-mix(in srgb, var(--accent) 50%, transparent); }

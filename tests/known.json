@@ -1,0 +1,9 @@
+{
+ "_readme": "Things the tests would flag but that are known. Give a reason for each; remove the line once it's dealt with.",
+ "unusedFigures": {
+  "figures/rr-p30-1.webp": "Ordnance icon from the errata pages: not shown anywhere yet",
+  "figures/rr-p33-1.webp": "Corrected CR90 dial from the errata pages: not shown anywhere yet",
+  "figures/rr-p33-2.webp": "Corrected CR90 maneuver chart from the errata pages: not shown anywhere yet",
+  "figures/rr-p48-1.webp": "Huge ship hardpoint arc example: not placed in a rule yet (the crop also catches the next heading)"
+ }
+}

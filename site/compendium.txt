@@ -2964,7 +2964,6 @@ CONTENTS
 178.5  The swarm cannot be aligned to a set of the ship’s guides if doing so would cause it to overlap an object. If the swarm cannot be placed at a chosen set of guides, its controlling player must align it to the other set of the ship’s guides.
 178.6  [FIGURE — see the site or the PDF, p. 28]
 178.7  If it cannot be aligned to the other set, the swarm and the enemy ship that overlapped or moved through it each suffer 1 [Hit] damage.
-178.8  [FIGURE — see the site or the PDF, p. 28]
 
 ========================================================================
 §179  SENSOR BUOY
@@ -2972,6 +2971,7 @@ CONTENTS
 [Rules Reference v1.4.6, p. 28 — Appendix: Examples]
 179.1  [FIGURE — see the site or the PDF, p. 28]
 179.2  Types: Device, Remote Sensor buoys are remotes that come in pairs (one red, and one blue, each with its own remote card), and are placed by the Sensor Buoy Suite upgrade card. Beyond being remotes and interacting with that card, they have no additional rules.
+179.3  [FIGURE — see the site or the PDF, p. 28]
 
 ========================================================================
 §180  DARK EYE PROBE DROID
