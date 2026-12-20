@@ -163,45 +163,6 @@
      "First Order TIE/rb Heavy"
     ]
    }
-  },
-  "andrasta-title": {
-   "why": "XWA points document 50P 2.2",
-   "set": {
-    "factions": [
-     "Scum and Villainy"
-    ]
-   }
-  },
-  "marauder-title": {
-   "why": "XWA points document 50P 2.2",
-   "set": {
-    "factions": [
-     "Scum and Villainy"
-    ]
-   }
-  },
-  "slave-i-title": {
-   "why": "XWA points document 50P 2.2",
-   "set": {
-    "factions": [
-     "Scum and Villainy"
-    ]
-   }
-  },
-  "slave-i-title-separatist": {
-   "why": "XWA points document 50P 2.2",
-   "set": {
-    "factions": [
-     "Scum and Villainy",
-     "Separatist Alliance"
-    ]
-   }
-  },
-  "enhanced-jamming-suite-configuration": {
-   "why": "XWA points document 50P 2.2",
-   "set": {
-    "standardized": true
-   }
   }
  }
 }
