@@ -56,6 +56,14 @@ Named pilots it can't match are listed under `"missing"`. Add or correct a capti
 (card id → caption); hand-written ones win and survive a re-import. Playtest pilots get theirs as `"caption"`
 in `data/playtest-private.json`.
 
+## Keywords
+
+The Keywords pages (`#/keywords`), the links on card pages and the keyword filter use YASB's tags exactly
+as they are: `keyword` on a pilot, its ship or an upgrade becomes the card's `keywords`, and an upgrade's
+keyword restriction becomes `needsKeywords`. Nothing is guessed. The "TIE" tag is left out: YASB puts it
+only on the Nimbus-class V-wing and recognizes other TIEs by ship name. Playtest cards can carry
+`keywords` and `needsKeywords` directly in their file.
+
 ## Updating to a new version of a document
 
 1. Put the new PDF in the `pdfs/` folder (e.g. `rules-reference-v1.5.0.pdf`). This folder is **not** published; the site only cites the documents.

@@ -1001,6 +1001,15 @@ def main():
                                                           encoding="utf-8")
     print(f"Compendium: {len(comp['sections'])} sections, {len(comp['refs'])} numbered paragraphs")
 
+    # 7b. keywords: an upgrade's needsKeywords keeps only real keywords (ones a pilot is tagged with),
+    #     not the ship types and ship abilities that YASB also lists as "Keyword" restrictions.
+    real_keywords = {k for c in cards.values() if c["type"] == "Pilot" for k in c.get("keywords", [])}
+    for c in cards.values():
+        if "needsKeywords" in c:
+            c["needsKeywords"] = [k for k in c["needsKeywords"] if k in real_keywords]
+            if not c["needsKeywords"]:
+                del c["needsKeywords"]
+
     # 8. playtest cards + rulings (data/playtest.json): kept apart from the official data and only
     #    shown on the playtest site (sample entries: on staging's playtest preview). See docs/MAINTAINING.md.
     playtest = load_playtest(cards)

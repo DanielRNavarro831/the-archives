@@ -77,6 +77,19 @@
   const ERRATA = byId(DB.errata);
   const SOURCES = byId(DB.meta.sources);
 
+  // ---------- keywords ----------
+  // Keywords (Droid, Mandalorian, Light Side, ...) are shown exactly as YASB tags them; nothing is inferred.
+  // needsKeywords = keywords an upgrade's restriction asks for.
+  const kwSlug = (k) => k.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  const KEYWORDS = [...new Set(DB.cards.flatMap((c) => [...(c.keywords || []), ...(c.needsKeywords || [])]))].sort();
+  const KEYWORD_CARDS = Object.fromEntries(KEYWORDS.map((k) => {
+    const mention = new RegExp(`(?:friendly |enemy |[“"])${k}\\b`);      // "friendly Droid ship", "“Dark Side” upgrades"
+    const has = DB.cards.filter((c) => (c.keywords || []).includes(k));
+    const needs = DB.cards.filter((c) => (c.needsKeywords || []).includes(k));
+    return [k, { has, needs, mentions: DB.cards.filter((c) => !has.includes(c) && !needs.includes(c)
+      && mention.test(`${c.text || ""} ${c.shipAbility ? c.shipAbility.text || "" : ""}`)) }];
+  }));
+
   // rule titles usable for "see X" links (glossary first so it wins)
   const RULE_BY_TITLE = {};
   [...DB.rules].reverse().forEach((r) => { RULE_BY_TITLE[r.title.toLowerCase()] = r.id; });
@@ -555,10 +568,10 @@
               ${(c.assignedBy || []).filter((i) => CARDS[i]).length ? `<dt>Assigned by</dt><dd>${c.assignedBy.filter((i) => CARDS[i]).map((i) => `<a href="#/card/${i}">${esc(CARDS[i].name)}</a> <span class="muted">(${esc(cardTypeLine(CARDS[i]).replace(/^(Upgrade|Pilot) — /, ""))})</span>`).join(", ")}</dd>` : ""}
               ${(c.makes || []).filter((i) => CARDS[i]).length ? `<dt>Creates</dt><dd>${c.makes.filter((i) => CARDS[i]).map((i) => `<a href="#/card/${i}">${esc(CARDS[i].name)}</a> <span class="muted">(remote)</span>`).join(", ")}</dd>` : ""}
               ${(c.madeBy || []).filter((i) => CARDS[i]).length ? `<dt>Created by</dt><dd>${c.madeBy.filter((i) => CARDS[i]).map((i) => `<a href="#/card/${i}">${esc(CARDS[i].name)}</a> <span class="muted">(${esc(cardTypeLine(CARDS[i]).replace(/^Upgrade — /, ""))})</span>`).join(", ")}</dd>` : ""}
-              ${shipOnly(c) || c.restriction ? `<dt>Restriction</dt><dd>${esc([shipOnly(c), c.restriction].filter(Boolean).join(", "))}</dd>` : ""}
+              ${shipOnly(c) || c.restriction ? `<dt>Restriction</dt><dd>${restrictionHtml(c)}</dd>` : ""}
               ${c.type === "Upgrade" && c.loadout && (LOADOUT_PILOTS[c.yasbKey] || []).length
                 ? `<dt>Comes with</dt><dd>${LOADOUT_PILOTS[c.yasbKey].map((p) => `<a href="#/card/${p.id}">${esc(p.name)}</a> <span class="muted">(${esc(p.ship || "")})</span>`).join(", ")}</dd>` : ""}
-              ${c.keywords ? `<dt>Keywords</dt><dd>${[].concat(c.keywords).map(esc).join(", ")}</dd>` : ""}
+              ${c.keywords ? `<dt>Keywords</dt><dd>${c.keywords.map((k) => keywordLink(k)).join(", ")}</dd>` : ""}
               ${c.solitary ? `<dt>Rule</dt><dd>Solitary</dd>` : ""}${c.standardized ? `<dt>Rule</dt><dd>Standardized</dd>` : ""}
               ${c.damageType ? `<dt>Trait</dt><dd>${esc(c.damageType)} · ${esc(c.quantity)} in the deck</dd>` : ""}
               ${c.base_size ? `<dt>Base</dt><dd>${esc(c.base_size)}</dd>` : ""}
@@ -588,6 +601,55 @@
       </div>`;
   }
 
+  const keywordLink = (k) => `<a href="#/keyword/${kwSlug(k)}">${esc(k)}</a>`;
+  /** The Restriction line, with any keyword in it linked to that keyword's page. */
+  function restrictionHtml(c) {
+    let html = esc([shipOnly(c), c.restriction].filter(Boolean).join(", "));
+    (c.needsKeywords || []).forEach((k) => { html = html.replace(esc(k), keywordLink(k)); });
+    return html;
+  }
+
+  const KEYWORD_NOTE = `<p class="related-note">Keywords here match how cards are tagged in <a href="https://yasb.app" target="_blank" rel="noopener">YASB</a>, so some cards may be missing one.${
+    RULES["squad-builder-keywords"] ? ` The rules cover them under <a href="#/rule/squad-builder-keywords">Builder Keywords</a>.` : ""}</p>`;
+  const countOf = (n, one) => `${n} ${one}${n === 1 ? "" : "s"}`;
+
+  function viewKeywords() {
+    setTitle("Keywords");
+    return `
+      <div class="crumbs"><a href="#/cards">Cards</a> › Keywords</div>
+      <div class="page-head"><div><h1>Keywords</h1>
+        <p class="muted">Keywords group cards together. Some upgrades can only be equipped by a ship with the right keyword.</p></div></div>
+      ${KEYWORD_NOTE}
+      <div class="cardlist">${KEYWORDS.map((k) => {
+        const { has, needs, mentions } = KEYWORD_CARDS[k];
+        const pilots = has.filter((c) => c.type === "Pilot").length;
+        return `<a class="cardrow" href="#/keyword/${kwSlug(k)}"><b>${esc(k)}</b>
+          <small>${[pilots ? countOf(pilots, "pilot") : "No pilots tagged yet", needs.length && `${countOf(needs.length, "upgrade")} ${needs.length === 1 ? "needs" : "need"} it`,
+            mentions.length && `${countOf(mentions.length, "other card")} ${mentions.length === 1 ? "mentions" : "mention"} it`].filter(Boolean).join(" · ")}</small></a>`;
+      }).join("")}</div>`;
+  }
+
+  function viewKeyword(slug) {
+    const k = KEYWORDS.find((x) => kwSlug(x) === slug);
+    if (!k) return viewNotFound(slug);
+    setTitle(`${k} keyword`);
+    const { has, needs, mentions } = KEYWORD_CARDS[k];
+    const pilots = has.filter((c) => c.type === "Pilot"), upgrades = has.filter((c) => c.type !== "Pilot");
+    const factions = [...new Set(pilots.map((c) => c.factions[0]))].sort();
+    const block = (title, list) => (list.length ? `<h2 class="section-title">${title} <span class="muted">(${list.length})</span></h2>
+      <div class="cardlist">${list.map(cardRow).join("")}</div>` : "");
+    return `
+      <div class="crumbs"><a href="#/cards">Cards</a> › <a href="#/keywords">Keywords</a> › ${esc(k)}</div>
+      <div class="page-head"><div><h1>${esc(k)}</h1><p class="muted">Keyword · ${countOf(pilots.length, "pilot")}</p></div>
+        ${copyButton("#/keyword/" + slug)}</div>
+      ${KEYWORD_NOTE}
+      ${block("Upgrades that need this keyword", needs)}
+      ${block("Upgrades with this keyword", upgrades)}
+      ${block("Cards that mention this keyword", mentions)}
+      ${pilots.length ? factions.map((f) => block(`${esc(f || "Other")} pilots`, pilots.filter((c) => c.factions[0] === f))).join("")
+                      : `<p class="empty-note">No pilots are tagged with this keyword yet.</p>`}`;
+  }
+
   function viewCards(params) {
     setTitle("Cards");
     const types = [...new Set(DB.cards.map((c) => c.type))].sort();
@@ -596,13 +658,14 @@
     const opt = (list, cur) => list.map((v) => `<option ${v === cur ? "selected" : ""}>${esc(v)}</option>`).join("");
     return `
       <div class="page-head">
-        <div><h1>Cards</h1><p class="muted">Every pilot, upgrade, ship ability, condition and damage card.</p></div>
+        <div><h1>Cards</h1><p class="muted">Every pilot, upgrade, ship ability, condition and damage card. You can also <a href="#/keywords">browse by keyword</a>.</p></div>
       </div>
       <div class="filters" id="card-filters">
         <input class="filter-input" id="f-text" type="search" placeholder="Filter by name or ship…" value="${esc(params.get("q") || "")}" aria-label="Filter cards">
         <select id="f-type" aria-label="Card type"><option value="">All types</option>${opt(types, params.get("type"))}</select>
         <select id="f-slot" aria-label="Upgrade slot"><option value="">All slots</option>${opt(slots, params.get("slot"))}</select>
         <select id="f-faction" aria-label="Faction"><option value="">All factions</option>${opt(factions, params.get("faction"))}</select>
+        <select id="f-keyword" aria-label="Keyword"><option value="">All keywords</option>${opt(KEYWORDS, params.get("keyword"))}</select>
         <select id="f-has" aria-label="Has"><option value="">All cards</option>
           <option value="any" ${params.get("has") === "any" ? "selected" : ""}>Has rulings or errata</option>
           <option value="rulings" ${params.get("has") === "rulings" ? "selected" : ""}>Has rulings</option>
@@ -615,14 +678,14 @@
   }
 
   function wireCards() {
-    const els = ["f-text", "f-type", "f-slot", "f-faction", "f-has"].map((i) => document.getElementById(i));
+    const els = ["f-text", "f-type", "f-slot", "f-faction", "f-keyword", "f-has"].map((i) => document.getElementById(i));
     const run = () => {
-      const [t, type, slot, faction, has] = els.map((e) => e.value);
+      const [t, type, slot, faction, keyword, has] = els.map((e) => e.value);
       const q = norm(t);
       const list = DB.cards.filter((c) =>
         (!q || norm(c.name + " " + (c.ship || "") + " " + (c.slot || []).join(" ")).includes(q)) &&
         (!type || c.type === type) && (!slot || (c.slot || []).includes(slot)) &&
-        (!faction || c.factions.includes(faction)) &&
+        (!faction || c.factions.includes(faction)) && (!keyword || (c.keywords || []).includes(keyword)) &&
         (!has || (has === "any" ? c.rulings.length + c.errata.length : has === "rulings" ? c.rulings.length
           : has === "banned" ? activeBans(c).length : has === "playtest" ? c.playtest : c.errata.length)));
       const box = document.getElementById("card-results");
@@ -642,7 +705,7 @@
       more();
       document.getElementById("f-count").textContent = `${list.length} card${list.length === 1 ? "" : "s"}`;
       const p = new URLSearchParams();
-      [["q", t], ["type", type], ["slot", slot], ["faction", faction], ["has", has]].forEach(([k, v]) => v && p.set(k, v));
+      [["q", t], ["type", type], ["slot", slot], ["faction", faction], ["keyword", keyword], ["has", has]].forEach(([k, v]) => v && p.set(k, v));
       history.replaceState(null, "", "#/cards" + (p.toString() ? "?" + p : ""));
     };
     els.forEach((e) => e.addEventListener("input", run));
@@ -837,6 +900,8 @@
     const items = [];
     DB.cards.forEach((c) => items.push({ kind: "card", id: c.id, title: c.name, sub: cardTypeLine(c),
       head: norm(c.name), alt: (c.aliases || []).map(norm), body: norm(cardTypeLine(c) + " " + c.factions.join(" ")) }));
+    KEYWORDS.forEach((k) => items.push({ kind: "keyword", id: kwSlug(k), title: k,
+      sub: `Keyword · ${countOf(KEYWORD_CARDS[k].has.filter((c) => c.type === "Pilot").length, "pilot")}`, head: norm(k), body: "keyword" }));
     DB.rules.forEach((r) => items.push({ kind: "rule", id: r.id, title: r.title, sub: `${outdated(r) ? "OUTDATED · " : ""}${r.section} · ${sourceLabel(r)}`,
       head: norm(r.title), body: norm(plainIcons(r.blocks.map((b) => b.t || b.cap || "").join(" "))) }));
     DB.rulings.forEach((r) => items.push({ kind: "ruling", id: r.id, title: plainIcons(r.q),
@@ -882,8 +947,8 @@
       return viewCard(exact[0].it.id);
     }
     const terms = norm(q).split(/\s+/).filter((t) => t.length > 1);
-    const groups = [["card", "Cards"], ["ruling", "Rulings"], ["errata", "Errata"], ["rule", "Rules"]];
-    const href = (it) => it.kind === "card" ? `#/card/${it.id}` : it.kind === "rule" ? `#/rule/${it.id}`
+    const groups = [["keyword", "Keywords"], ["card", "Cards"], ["ruling", "Rulings"], ["errata", "Errata"], ["rule", "Rules"]];
+    const href = (it) => it.kind === "keyword" ? `#/keyword/${it.id}` : it.kind === "card" ? `#/card/${it.id}` : it.kind === "rule" ? `#/rule/${it.id}`
       : it.kind === "ruling" ? `#/ruling/${it.id}` : `#/errata-entry/${it.id}`;
     return `
       <div class="page-head"><div><h1>Results for “${esc(q)}”</h1>
@@ -1311,6 +1376,8 @@
       case undefined: html = viewHome(); break;
       case "card": html = viewCard(decodeURIComponent(parts[1] || "")); break;
       case "cards": html = viewCards(params); after = wireCards; break;
+      case "keywords": html = viewKeywords(); break;
+      case "keyword": html = viewKeyword(decodeURIComponent(parts[1] || "")); break;
       case "rules": html = viewRules(); break;
       case "rule": html = viewRule(decodeURIComponent(parts[1] || "")); break;
       case "faq": html = viewFaq(); break;
@@ -1339,7 +1406,7 @@
         return;
       }
     }
-    document.querySelectorAll(".nav a").forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#/" + (parts[0] || "")));
+    document.querySelectorAll(".nav a").forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#/" + (/^keywords?$/.test(parts[0]) ? "cards" : parts[0] || "")));
     const top = document.getElementById("topsearch-input");
     if (parts[0] === "search") top.value = params.get("q") || ""; else if (document.activeElement !== top) top.value = "";
     window.scrollTo(0, 0);

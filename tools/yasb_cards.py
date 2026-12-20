@@ -102,6 +102,25 @@ def ship_changes(u):
     return out or None
 
 
+# YASB tags the Nimbus-class V-wing "TIE" only so it can take TIE upgrades: every other TIE is
+# recognized by its ship name, so a "TIE" keyword list would hold nothing but V-wings.
+SKIP_SHIP_KEYWORDS = {"TIE"}
+
+
+def keyword_list(*lists):
+    """Keywords exactly as YASB tags them (on the pilot, and on its ship), without repeats."""
+    out = []
+    for kws in lists:
+        out += [k for k in kws or [] if k not in out]
+    return out or None
+
+
+def required_keywords(r):
+    """Every ["Keyword", ...] restriction. build_data keeps only real keywords (not ship types or ship abilities)."""
+    return keyword_list(*([str(v) for v in item[1:]] for item in r or []
+                          if isinstance(item, list) and item and item[0] == "Keyword"))
+
+
 def restriction_text(r):
     if not r:
         return None
@@ -197,7 +216,8 @@ def yasb_cards(d):
             "charge": p.get("charge"), "force": p.get("force"),
             # Force recurs 1 per round unless YASB says otherwise (forcerecurring: 0)
             "forceRecurring": p.get("forcerecurring", 1) if p.get("force") else None,
-            "recurring": p.get("recurring"), "keywords": p.get("keyword"), "engagement": p.get("engagement"),
+            "recurring": p.get("recurring"), "engagement": p.get("engagement"),
+            "keywords": keyword_list(p.get("keyword"), [k for k in ship.get("keyword") or [] if k not in SKIP_SHIP_KEYWORDS]),
             "stats": stat_block(merged), "actions": action_list(merged.get("actions")),
             "dial": ship.get("maneuvers"), "shipAbility": None, "standardUpgrades": p.get("upgrades"),
             "base_size": ship.get("base"),
@@ -228,6 +248,7 @@ def yasb_cards(d):
             "charge": u.get("charge"), "force": u.get("force"), "recurring": u.get("recurring"),
             "forceRecurring": u.get("forcerecurring", 1) if u.get("force") else None,
             "restriction": restriction_text(u.get("restrictions")),
+            "keywords": keyword_list(u.get("keyword")), "needsKeywords": required_keywords(u.get("restrictions")),
             # actions added to the ship's action bar; two-sided cards already show each side's actions in their text
             "actions": (None if re.search(r"\*\*(Closed|Open|Attached|Detached):\*\*\s*\{", text or "")
                         else action_list(u.get("addActions")) or None),
