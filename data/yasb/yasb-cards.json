@@ -1,6 +1,6 @@
 {
  "source": "YASB (https://yasb.app) — github.com/raithos/xwing, MIT License",
- "commit": "5ddc2426ec6abe6801d7a14b2d6b5b09ab3fd456",
+ "commit": "4337b3f5eb23cbba919660b2206dd8dc6f66528b",
  "importedAt": "2026-12-20",
  "ships": {
   "T-65 X-wing": {
@@ -6460,7 +6460,7 @@
    "hull": 6,
    "shields": 4,
    "base": "Large",
-   "chassis": "Explosion with Wings",
+   "chassis": "Powered Up",
    "actions": [
     "Focus",
     "Lock",
@@ -14287,7 +14287,7 @@
    "skill": 2,
    "ship": "TIE/vn Silencer",
    "points": 13,
-   "loadout": 12,
+   "loadout": 13,
    "slots": [
     "Tech",
     "Torpedo",
@@ -18639,8 +18639,8 @@
    "faction": "Scum and Villainy",
    "ship": "Rogue-class Starfighter",
    "skill": 5,
-   "points": 13,
-   "loadout": 17,
+   "points": 11,
+   "loadout": 13,
    "keyword": [
     "Bounty Hunter"
    ],
@@ -18757,8 +18757,8 @@
    "ship": "Rogue-class Starfighter",
    "skill": 5,
    "charge": 1,
-   "points": 12,
-   "loadout": 13,
+   "points": 13,
+   "loadout": 17,
    "keyword": [
     "Bounty Hunter"
    ],
@@ -21627,9 +21627,9 @@
    "recurring": 1,
    "points": 14,
    "loadout": 14,
-   "chassis": "Powered Up",
    "keyword": [
-    "Bad Batch"
+    "Bad Batch",
+    "Clone"
    ],
    "slots": [
     "Crew",
@@ -21774,7 +21774,7 @@
    "xwsaddon": "specialoperatives",
    "faction": "First Order",
    "ship": "First Order TIE/rb Heavy",
-   "skill": 1,
+   "skill": 2,
    "points": 9,
    "loadout": 10,
    "chassis": "Automated Cannons",
@@ -21880,9 +21880,9 @@
    "recurring": 1,
    "points": 14,
    "loadout": 16,
-   "chassis": "Powered Up",
    "keyword": [
-    "Bad Batch"
+    "Bad Batch",
+    "Clone"
    ],
    "slots": [
     "Crew",
@@ -21904,9 +21904,9 @@
    "recurring": 1,
    "points": 15,
    "loadout": 16,
-   "chassis": "Powered Up",
    "keyword": [
-    "Bad Batch"
+    "Bad Batch",
+    "Clone"
    ],
    "slots": [
     "Crew",
@@ -21926,9 +21926,9 @@
    "skill": 2,
    "points": 13,
    "loadout": 13,
-   "chassis": "Powered Up",
    "keyword": [
-    "Bad Batch"
+    "Bad Batch",
+    "Clone"
    ],
    "slots": [
     "Crew",
@@ -21939,7 +21939,7 @@
    ]
   },
   {
-   "name": "General Grievous",
+   "name": "General Grievous (Sheathipede)",
    "id": 758,
    "xwsaddon": "specialoperatives",
    "unique": true,
@@ -25644,7 +25644,10 @@
    "name": "Maneuver-Assist MGK-300",
    "id": 329,
    "slot": "Configuration",
-   "ship": "TIE/rb Heavy",
+   "ship": [
+    "TIE/rb Heavy",
+    "First Order TIE/rb Heavy"
+   ],
    "points": 0,
    "addActions": [
     "Calculate",
@@ -25970,7 +25973,10 @@
    "name": "Target-Assist MGK-300",
    "id": 356,
    "slot": "Configuration",
-   "ship": "TIE/rb Heavy",
+   "ship": [
+    "TIE/rb Heavy",
+    "First Order TIE/rb Heavy"
+   ],
    "points": 2,
    "addActions": [
     "Calculate",
@@ -30243,7 +30249,7 @@
    },
    "General Grievous": {
     "display_name": "General Grievous",
-    "text": "While you defend or perform an attack, if there is a friendly Droid ship at range 0-1 of the defender, that ship may suffer 1 %HIT%. If it does, you may add 1 %HIT% or 1 %EVADE% result."
+    "text": "While you perform a primary attack, if you are not in the defender's firing arc, you may reroll up to 2 attack dice."
    },
    "Genesis Red": {
     "display_name": "Genesis Red",
@@ -31897,7 +31903,7 @@
    },
    "\"Disruptor\"": {
     "display_name": "“Disruptor”",
-    "text": "During the System Phase, you may spend 3 %CHARGE%. While all your %CHARGE% are inactive, ships at range 0-1 of you cannot be coordinated or gain jam tokens, and ships may not acquire new locks on them."
+    "text": "During the System Phase, you may spend 3 %CHARGE%. While all your %CHARGE% are inactive, ships at range 0-1 of you cannot be coordinated or gain jam tokens, and ships cannot acquire locks on them."
    },
    "Iota Squadron Pilot": {
     "display_name": "Iota Squadron Pilot",
@@ -31930,6 +31936,10 @@
    "Wrecker": {
     "display_name": "Wrecker",
     "text": "While you defend or perform an attack, if the attack range is 1, the attacker may gain 1 strain token to change 1 of their %HIT% results to a %CRIT% result."
+   },
+   "General Grievous (Sheathipede)": {
+    "display_name": "General Grievous",
+    "text": "While you defend or perform an attack, if there is a friendly Droid ship at range 0-1 of the defender, that ship may suffer 1 %HIT%. If it does, you may add 1 %HIT% or 1 %EVADE% result."
    },
    "Kalani": {
     "display_name": "Kalani",
@@ -34614,7 +34624,7 @@
    },
    "Power Diverted": {
     "display_name": "Power Diverted",
-    "text": "<strong>Turrets:</strong> %LINEBREAK% While you have exactly 1 disarm token, you can still perform primary attacks at range 1. %LINEBREAK% After you gain a disarm token, you may flip this card. %LINEBREAK% <strong>Ordinance:</strong> %LINEBREAK% While you have exactly 1 disarm token, you can still perform %MISSILE% and %TORPEDO% attacks against enemies you have locked. If you do, you can only modify your dice by spending your lock. %LINEBREAK% After you gain a disarm token, you may flip this card."
+    "text": "<strong>Turrets:</strong> %LINEBREAK% While you have exactly 1 disarm token, you can still perform primary attacks at range 1. %LINEBREAK% After you gain a disarm token, you may flip this card. %LINEBREAK% <strong>Ordinance:</strong> %LINEBREAK% While you have exactly 1 disarm token, you can still perform %MISSILE% and %TORPEDO% attacks against enemies you have locked. If you do, during the Modify Dice step, you can only modify your dice by spending your lock. %LINEBREAK% After you gain a disarm token, you may flip this card."
    },
    "Defense-Assist MGK-300": {
     "display_name": "Defense-Assist MGK-300",
@@ -34622,7 +34632,7 @@
    },
    "Crosshair": {
     "display_name": "Crosshair",
-    "text": "While you perform a primary attack against a ship you have locked, you may spend 2 %CHARGE%. While you perform a primary attack, if all your %CHARGE% are inactive, before the Neutralize Results step, you may gain 1 strain token to cancel 1 %EVADE% result."
+    "text": "While you perform a primary attack against a ship you have locked, before rolling dice, you may spend 2 %CHARGE%. %LINEBREAK% While you perform a primary attack, if all your %CHARGE% are inactive, before the Neutralize Results step, you may gain 1 strain token to cancel 1 %EVADE% result."
    },
    "Echo": {
     "display_name": "Echo",

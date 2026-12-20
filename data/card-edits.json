@@ -1,12 +1,6 @@
 {
  "_readme": "Card corrections on top of YASB's data, where it differs from the printed card or an XWA document. card id -> why (the source) and set (the fields to replace, as they appear in site/data/archives.js). A ship ability's text also changes on its pilots. build_data.py warns when an entry no longer changes anything, e.g. after YASB fixes the card: then delete that field. Keywords have their own file, keyword-edits.json.",
  "cards": {
-  "general-grievous-belbullab-22-starfighter": {
-   "why": "YASB uses one name for both General Grievous pilots, so this card got the new one's text",
-   "set": {
-    "text": "While you perform a primary attack, if you are not in the defender's firing arc, you may reroll up to 2 attack dice."
-   }
-  },
   "bo-keevil-resistance-racer": {
    "why": "Printed card (Special Operatives Reinforcements Pack)",
    "set": {
@@ -122,7 +116,6 @@
   "iota-squadron-pilot-first-order-tie-rb-heavy": {
    "why": "Printed card (Special Operatives Reinforcements Pack)",
    "set": {
-    "initiative": 2,
     "flavor": "Led by both General Hux and Supreme Leader Kylo Ren, Iota Squadron participated in the conquest of Corellia by the First Order."
    }
   },
@@ -144,24 +137,6 @@
    "why": "Printed card (Special Operatives Reinforcements Pack)",
    "set": {
     "restriction": "Squad including Bad Batch"
-   }
-  },
-  "maneuver-assist-mgk-300-configuration": {
-   "why": "Printed card (Special Operatives Reinforcements Pack)",
-   "set": {
-    "restrictedShip": [
-     "TIE/rb Heavy",
-     "First Order TIE/rb Heavy"
-    ]
-   }
-  },
-  "target-assist-mgk-300-configuration": {
-   "why": "Printed card (Special Operatives Reinforcements Pack)",
-   "set": {
-    "restrictedShip": [
-     "TIE/rb Heavy",
-     "First Order TIE/rb Heavy"
-    ]
    }
   }
  }

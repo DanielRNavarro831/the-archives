@@ -305,6 +305,10 @@ def yasb_cards(d):
     return cards
 
 
+# YASB renamed these after we published them; they keep the short id so links still work
+KEEP_SHORT_ID = {"General Grievous (Sheathipede)"}
+
+
 def assign_ids(ycards):
     """Cards sharing a name+ship/slot get distinct ids: the plain printing keeps the
     short id, variants get a suffix from their YASB name, e.g. iden-versio-tie-in-interceptor-boy."""
@@ -313,7 +317,7 @@ def assign_ids(ycards):
         groups.setdefault(c["base"], []).append(c)
     for base, cs in groups.items():
         used = set()
-        plain = [c for c in cs if not paren(c["yasbKey"])]
+        plain = [c for c in cs if not paren(c["yasbKey"]) or c["yasbKey"] in KEEP_SHORT_ID]
         if len(plain) == 1:
             plain[0]["id"] = base
             used.add(base)

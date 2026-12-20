@@ -1897,7 +1897,7 @@ exportObj.basicCardData = ->
             hull: 6
             shields: 4
             base: "Large"
-            chassis: "Explosion with Wings"
+            chassis: "Powered Up"
             actions: [
                 "Focus"
                 "Lock"
@@ -8956,7 +8956,7 @@ exportObj.basicCardData = ->
             skill: 2
             ship: "TIE/vn Silencer"
             points: 13
-            loadout: 12
+            loadout: 13
             slots: [
                 "Tech"
                 "Torpedo"
@@ -13079,8 +13079,8 @@ exportObj.basicCardData = ->
             faction: "Scum and Villainy"
             ship: "Rogue-class Starfighter"
             skill: 5
-            points: 13
-            loadout: 17
+            points: 11
+            loadout: 13
             keyword: ["Bounty Hunter"]
             slots: [
                 "Talent"
@@ -13189,8 +13189,8 @@ exportObj.basicCardData = ->
             ship: "Rogue-class Starfighter"
             skill: 5
             charge: 1
-            points: 12
-            loadout: 13
+            points: 13
+            loadout: 17
             keyword: ["Bounty Hunter"]
             slots: [
                 "Talent"
@@ -15917,8 +15917,7 @@ exportObj.basicCardData = ->
             recurring: 1
             points: 14
             loadout: 14
-            chassis: "Powered Up"
-            keyword: ["Bad Batch"]
+            keyword: ["Bad Batch", "Clone"]
             slots: [
                 "Crew"
                 "Crew"
@@ -16062,7 +16061,7 @@ exportObj.basicCardData = ->
             xwsaddon: "specialoperatives"
             faction: "First Order"
             ship: "First Order TIE/rb Heavy"
-            skill: 1
+            skill: 2
             points: 9
             loadout: 10
             chassis: "Automated Cannons"
@@ -16168,8 +16167,7 @@ exportObj.basicCardData = ->
             recurring: 1
             points: 14
             loadout: 16
-            chassis: "Powered Up"
-            keyword: ["Bad Batch"]
+            keyword: ["Bad Batch", "Clone"]
             slots: [
                 "Crew"
                 "Crew"
@@ -16190,8 +16188,7 @@ exportObj.basicCardData = ->
             recurring: 1
             points: 15
             loadout: 16
-            chassis: "Powered Up"
-            keyword: ["Bad Batch"]
+            keyword: ["Bad Batch", "Clone"]
             slots: [
                 "Crew"
                 "Crew"
@@ -16210,8 +16207,7 @@ exportObj.basicCardData = ->
             skill: 2
             points: 13
             loadout: 13
-            chassis: "Powered Up"
-            keyword: ["Bad Batch"]
+            keyword: ["Bad Batch", "Clone"]
             slots: [
                 "Crew"
                 "Crew"
@@ -16221,7 +16217,7 @@ exportObj.basicCardData = ->
             ]
         }
         {
-            name: "General Grievous"
+            name: "General Grievous (Sheathipede)"
             id: 758
             xwsaddon: "specialoperatives"
             unique: true
@@ -19554,7 +19550,7 @@ exportObj.basicCardData = ->
             name: "Maneuver-Assist MGK-300"
             id: 329
             slot: "Configuration"
-            ship: "TIE/rb Heavy"
+            ship: ["TIE/rb Heavy","First Order TIE/rb Heavy"]
             points: 0
             modifier_func: (stats) ->
                 stats.actions.push 'Calculate'
@@ -19822,7 +19818,7 @@ exportObj.basicCardData = ->
             name: "Target-Assist MGK-300"
             id: 356
             slot: "Configuration"
-            ship: "TIE/rb Heavy"
+            ship: ["TIE/rb Heavy","First Order TIE/rb Heavy"]
             points: 2
             modifier_func: (stats) ->
                 stats.actions.push 'Calculate'

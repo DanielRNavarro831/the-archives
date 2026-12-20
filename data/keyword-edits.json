@@ -2,10 +2,6 @@
  "_readme": "Keyword corrections on top of YASB's tags, from the XWA points document (50P 2.2, December 20, 2026; https://www.xwing.life/points). card id -> keywords to add or remove. build_data.py warns when an entry no longer changes anything, e.g. after YASB fixes the tag: then delete it.",
  "source": "50P 2.2",
  "cards": {
-  "hunter-omicron-class-attack-shuttle": {"add": ["Clone"]},
-  "omega-omicron-class-attack-shuttle": {"add": ["Clone"]},
-  "tech-omicron-class-attack-shuttle": {"add": ["Clone"]},
-  "wrecker-omicron-class-attack-shuttle": {"add": ["Clone"]},
   "leebo-yt-2400-light-freighter-ylf-sl": {"add": ["Droid"]},
   "fenn-rau-fang-fighter-aad": {"add": ["Mandalorian"]},
   "boba-fett-firespray-class-patrol-craft-aad": {"add": ["Bounty Hunter"]},
