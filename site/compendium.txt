@@ -1439,8 +1439,7 @@ CONTENTS
 ========================================================================
 §54  ENVIRONMENT CARDS
 ========================================================================
-[Rules Reference v1.4.6, p. 12 — Glossary]
-54.1  See Appendix: Environment Cards.
+54.1  [Not currently used: environment cards are casual-play content from the Atomic Mass Games era and are not part of XWA's current rules. The number is kept so later sections keep theirs.]
 
 ========================================================================
 §55  EVADE
@@ -3104,65 +3103,42 @@ CONTENTS
 ========================================================================
 §196  APPENDIX: ENVIRONMENT CARDS
 ========================================================================
-[Rules Reference v1.4.6, p. 49 — Appendix: Environment Cards]
-196.1  Environment cards are cards containing special rules that simulate environmental conditions of the battlefield, such as ion clouds, unexploded munitions, or meteor showers. Each card offer players a way to quickly add a new combination of obstacles and special rules to their games.
-196.2  Environment cards are meant for casual play, and are an excellent option to add a twist to home games, local events, and even Epic Battles scenarios.
+196.1  [Not currently used: environment cards are casual-play content from the Atomic Mass Games era and are not part of XWA's current rules. The number is kept so later sections keep theirs.]
 
 ========================================================================
 §197  ANATOMY OF AN ENVIRONMENT CARD
 ========================================================================
-[Rules Reference v1.4.6, p. 49 — Appendix: Environment Cards]
-197.1  Each environment card lists a set of components to be gathered during Setup, as well as rules for their use.
-197.2  [FIGURE — see the site or the PDF, p. 49]
+197.1  [Not currently used: environment cards are casual-play content from the Atomic Mass Games era and are not part of XWA's current rules. The number is kept so later sections keep theirs.]
 
 ========================================================================
 §198  CHOOSING TO USE ENVIRONMENT CARDS
 ========================================================================
-[Rules Reference v1.4.6, p. 49 — Appendix: Environment Cards]
-198.1  To play a scenario using Environment cards, both players should first agree to use them.
+198.1  [Not currently used: environment cards are casual-play content from the Atomic Mass Games era and are not part of XWA's current rules. The number is kept so later sections keep theirs.]
 
 ========================================================================
 §199  USING ENVIRONMENT CARDS
 ========================================================================
-[Rules Reference v1.4.6, p. 49 — Appendix: Environment Cards]
-199.1  During the Gather Forces step of Setup, shuffle the Environment cards and randomly deal one.
-199.2  Each environment card has additional rules while placing obstacles, and many have additional special rules during play. For instance, some introduce devices into the play area, or add new rules to existing obstacles, or even cause objects to move during play.
+199.1  [Not currently used: environment cards are casual-play content from the Atomic Mass Games era and are not part of XWA's current rules. The number is kept so later sections keep theirs.]
 
 ========================================================================
 §200  VICTORY COUNTERS
 ========================================================================
-[Rules Reference v1.4.6, p. 49 — Appendix: Environment Cards]
-200.1  [FIGURE — see the site or the PDF, p. 49]
-200.2  Some scenarios have victory counters that are used as markers in the play area, used to track progress, or scored for completing goals during play. These are represented in text with the [Victory Counter] icon.
-200.3  Environment cards use victory counters only as markers, and not for scoring. Each environment card that uses victory counters explains their use in that scenario.
+200.1  [Not currently used: environment cards are casual-play content from the Atomic Mass Games era and are not part of XWA's current rules. The number is kept so later sections keep theirs.]
 
 ========================================================================
 §201  WHERE TO FIND ENVIRONMENT CARDS
 ========================================================================
-[Rules Reference v1.4.6, p. 49 — Appendix: Environment Cards]
-201.1  Environment cards can be found in several products. A full list of environment cards and locations follows:
+201.1  [Not currently used: environment cards are casual-play content from the Atomic Mass Games era and are not part of XWA's current rules. The number is kept so later sections keep theirs.]
 
 ========================================================================
 §202  NEVER TELL ME THE ODDS OBSTACLES PACK
 ========================================================================
-[Rules Reference v1.4.6, p. 49 — Appendix: Environment Cards]
-202.1  • Asteroid Shower (9 Obstacles)
-202.2  • Clouzon-36 Deposits (6 Obstacles)
-202.3  • Comet Tail (8 Obstacles)
-202.4  • Ion Clouds (6 Obstacles)
-202.5  • Mynock Infestation (6 Obstacles)
-202.6  • Recent Wreckage (9 Obstacles)
+202.1  [Not currently used: environment cards are casual-play content from the Atomic Mass Games era and are not part of XWA's current rules. The number is kept so later sections keep theirs.]
 
 ========================================================================
 §203  FULLY LOADED OBSTACLES PACK
 ========================================================================
-[Rules Reference v1.4.6, p. 49 — Appendix: Environment Cards]
-203.1  • Continuous Bombardment (6 Obstacles, 8 Devices)
-203.2  • Countdown (5 Obstacles, 1 Device)
-203.3  • Minefield (4 Obstacles, 4 Devices)
-203.4  • Munitions Cache (6 Obstacles, 7 Scenario Upgrades)
-203.5  • Pinpoint Bombardment (6 Obstacles, 6 Scenario Upgrades)
-203.6  • Unexploded Ordnance (5 Obstacles, 4 Devices)
+203.1  [Not currently used: environment cards are casual-play content from the Atomic Mass Games era and are not part of XWA's current rules. The number is kept so later sections keep theirs.]
 
 ========================================================================
 §204  OTHER RULINGS

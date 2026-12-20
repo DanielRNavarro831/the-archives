@@ -224,6 +224,9 @@ under **Compendium**, and `site/compendium.txt` is the same thing as plain text.
 - Old web addresses in the official text (Atomic Mass Games) are replaced on the site with
   `data/rule-text-edits.json`. The build warns when an entry's text is no longer in the rules.
 - Numbers can shift when a new Rules Reference adds entries, so cite them with the edition.
+- To take rules off the site without shifting numbers, list their ids in `data/sources.json` "removedRules"
+  (with a `note`). Their rule pages and search results go away; their Compendium sections stay, showing only the
+  note. Environment cards (§54, §196–203) were removed this way on December 20, 2026; delete the ids to bring them back.
 
 **Using it with an AI assistant without made-up rulings:** give it `compendium.txt` and ask
 it to answer *only* with § numbers, then look those numbers up on the site ("Go to §" box,

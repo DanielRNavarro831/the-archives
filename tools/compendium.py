@@ -92,8 +92,9 @@ def build(rules, rulings, errata, sources, cards):
     errata_sec = {"n": len(sections) + 1, "title": "Errata", "group": "Errata", "rule": None, "items": []}
     sections.append(errata_sec)
 
+    removed = {r["id"]: r["removed"] for r in rules if r.get("removed")}
     topics = [(sec, term_patterns(sec["title"])) for sec in sections[:len(intro) + len(gloss)]
-              if sec["title"] not in INTRO]
+              if sec["title"] not in INTRO and sec["rule"] not in removed]
 
     def topic_for(r):
         if r["id"] in moves:
@@ -121,6 +122,10 @@ def build(rules, rulings, errata, sources, cards):
 
     # ---- items: rule paragraphs first, then the rulings placed in that topic
     for sec in sections:
+        if sec["rule"] in removed:           # taken off the site: keep the number, say why
+            sec["items"].append({"kind": "removed", "ref": "removed:" + sec["rule"], "text": removed[sec["rule"]]})
+            sec["rule"] = None
+            continue
         if not sec["rule"]:
             continue
         rule = next(r for r in rules if r["id"] == sec["rule"])
@@ -198,6 +203,8 @@ def write_text(sections, rules, rulings, errata, src_by_id, cards, edition):
                                + (f' Caption: {plain(b["cap"])}' if b.get("cap") else ""))
                 else:
                     out.append(f'{s["n"]}.{it["p"]}  ' + plain(b["t"]))
+            elif it["kind"] == "removed":
+                out.append(f'{s["n"]}.{it["p"]}  [{it["text"]}]')
             elif it["kind"] == "ruling":
                 r = RU[it["ref"]]
                 names = [cards[i]["name"] for i in r.get("cards", []) if i in cards]

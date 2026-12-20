@@ -749,6 +749,15 @@ def main():
             b["t"] = b["t"].replace(ed["find"], ed["replace"]).strip()
     for r in rules:                                 # a paragraph replaced with nothing goes away
         r["blocks"] = [b for b in r["blocks"] if b["k"] == "fig" or b["t"]]
+    # rules taken off the site (data/sources.json "removedRules"); their Compendium numbers stay reserved
+    removed_cfg = sources.get("removedRules") or {}
+    removed_ids = set(removed_cfg.get("rules", []))
+    for rid in removed_ids - {r["id"] for r in rules}:
+        print(f"WARNING: removedRules names unknown rule {rid}")
+    removed_rules = [dict(r, removed=removed_cfg.get("note", "No longer used.")) for r in rules if r["id"] in removed_ids]
+    rules = [r for r in rules if r["id"] not in removed_ids]
+    if removed_rules:
+        print(f"Removed rules: {len(removed_rules)} (Compendium numbers kept)")
     for e in errata:
         if (e["category"] in epic.get("errataCategories", [])
                 or any(n.lstrip("•") in epic.get("errataNames", []) for n in e["names"])):
@@ -1012,7 +1021,7 @@ def main():
     pair_conditions(cards, rulings, cur)
 
     # 7. the numbered Compendium (also writes site/compendium.txt)
-    comp = compendium.build([r for r in rules if not r.get("epic")], [r for r in rulings if not r.get("epic")],
+    comp = compendium.build([r for r in rules if not r.get("epic")] + removed_rules, [r for r in rulings if not r.get("epic")],
                             [e for e in errata if not e.get("epic")], sources["documents"], cards)
     (ROOT / "data" / "compendium-report.json").write_text(json.dumps(comp["placement"], ensure_ascii=False, indent=1),
                                                           encoding="utf-8")

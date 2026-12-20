@@ -981,6 +981,7 @@
     const num = `<a class="pnum" id="p${it.p}" href="#/s/${sec.n}.${it.p}" title="Link to §${sec.n}.${it.p}">${sec.n}.${it.p}</a>`;
     if (it.kind === "rule") return `<div class="cpara">${num}<div class="ctext">${blockHtml(RULES[it.ref].blocks[it.block])}</div></div>`;
     if (it.kind === "ruling") return `<div class="cpara">${num}<div class="ctext">${rulingHtml(RULINGS[it.ref], { noRef: true })}</div></div>`;
+    if (it.kind === "removed") return `<div class="cpara">${num}<div class="ctext"><p class="muted">${esc(it.text)}</p></div></div>`;
     if (it.kind === "erratum") return `<div class="cpara">${num}<div class="ctext">${errataHtml(ERRATA[it.ref])}</div></div>`;
     return "";
   }

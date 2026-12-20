@@ -133,7 +133,9 @@ module.exports = function dataChecks() {
   A.rulings.forEach((r) => { need(r.id, "card", card, r.cards); r.cards.forEach((id) => byId[id] && !byId[id].rulings.includes(r.id) && broken.push(`${r.id} names ${id}, but that card doesn't show it`)); });
   A.errata.forEach((e) => need(e.id, "card", card, e.cards));
   Object.values(A.meta.cardRedirects || {}).forEach((id) => need("redirect", "card", card, [id]));
+  const removedRules = new Set(((json("data", "sources.json").removedRules || {}).rules || []).map((id) => `removed:${id}`));
   A.compendium.sections.forEach((s) => s.items.forEach((i) => {
+    if (i.kind === "removed") return removedRules.has(i.ref) || broken.push(`Compendium ${s.n}.${i.p}: placeholder for a rule that isn't in removedRules (${i.ref})`);
     const set = i.kind === "ruling" ? ruling : i.kind === "erratum" ? errata : rule;
     need(`Compendium ${s.n}.${i.p || ""}`, i.kind, set, [i.ref]);
   }));

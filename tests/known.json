@@ -4,6 +4,8 @@
   "figures/rr-p30-1.webp": "Ordnance icon from the errata pages: not shown anywhere yet",
   "figures/rr-p33-1.webp": "Corrected CR90 dial from the errata pages: not shown anywhere yet",
   "figures/rr-p33-2.webp": "Corrected CR90 maneuver chart from the errata pages: not shown anywhere yet",
-  "figures/rr-p48-1.webp": "Huge ship hardpoint arc example: not placed in a rule yet"
+  "figures/rr-p48-1.webp": "Huge ship hardpoint arc example: not placed in a rule yet",
+  "figures/rr-p49-1.webp": "Environment card diagram: its rule is in data/sources.json removedRules until XWA's new Rules Reference Guide decides",
+  "figures/rr-p49-2.webp": "Environment card diagram: its rule is in data/sources.json removedRules until XWA's new Rules Reference Guide decides"
  }
 }

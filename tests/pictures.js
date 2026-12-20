@@ -7,6 +7,8 @@ const path = require("path");
 const { ROOT, SITE, sha, archives, glyphs, Report, serve, launch } = require("./lib");
 
 const LOCK = path.join(ROOT, "tests", "approved-pictures.json");
+// pictures tests/known.json says are unused on purpose (e.g. their rule is removed for now) stay locked while unused
+const KNOWN_UNUSED = JSON.parse(fs.readFileSync(path.join(ROOT, "tests", "known.json"), "utf8")).unusedFigures || {};
 const SHEETS = path.join(ROOT, "build", "picture-sheets");
 const shipKey = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
 
@@ -89,7 +91,7 @@ module.exports = async function pictureChecks({ approve }) {
   const todo = {};
   for (const kind of Object.keys(now)) {
     const was = locked[kind] || {}, text = JSON.stringify;
-    const fresh = Object.keys(now[kind]).filter((n) => !(n in was)), gone = Object.keys(was).filter((n) => !(n in now[kind]));
+    const fresh = Object.keys(now[kind]).filter((n) => !(n in was)), gone = Object.keys(was).filter((n) => !(n in now[kind]) && !KNOWN_UNUSED[`figures/${n}`]);
     const changed = Object.keys(now[kind]).filter((n) => n in was && text(was[n]) !== text(now[kind][n]));
     todo[kind] = [...changed, ...fresh];
     R.check(`The ${kind} are the approved ones`, [...changed.map((n) => `changed: ${n}`), ...fresh.map((n) => `not approved yet: ${n}`), ...gone.map((n) => `gone: ${n}`)], `${Object.keys(now[kind]).length}`);
