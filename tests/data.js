@@ -58,6 +58,8 @@ module.exports = function dataChecks() {
   R.check("No two cards share an address", ids.filter((x, i) => ids.indexOf(x) !== i));
 
   // ---- values
+  const kwEdits = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "keyword-edits.json"), "utf8")).cards;
+  const kwWant = (c, list) => { const e = kwEdits[c.id] || {}; return [...new Set([...list.filter((k) => !(e.remove || []).includes(k)), ...(e.add || [])])]; };
   const diff = {};
   const cmp = (what, c, want, got) => { diff[what] = diff[what] || []; if (!same(nil(want), nil(got))) diff[what].push(`${c.id}: YASB ${show(want)}, site ${show(got)}`); };
   for (const [y, c, type, text] of pairs) {
@@ -74,13 +76,13 @@ module.exports = function dataChecks() {
       cmp("Pilot maneuver dials", c, s.maneuvers, c.dial);
       cmp("Pilot base sizes", c, s.base, c.base_size);
       cmp("Pilot ship abilities", c, (y.chassis || s.chassis) ? words((T.chassis_translations[y.chassis || s.chassis] || {}).text) : null, c.shipAbility ? words(c.shipAbility.text) : null);
-      cmp("Keywords", c, [...new Set([...(y.keyword || []), ...(Y.ships[y.ship].keyword || []).filter((k) => k !== "TIE")])], c.keywords);
+      cmp("Keywords", c, kwWant(c, [...(y.keyword || []), ...(Y.ships[y.ship].keyword || []).filter((k) => k !== "TIE")]), c.keywords);
     } else {
       const slots = [y.slot, ...(y.also_occupies_upgrades || []).filter((s) => s !== y.slot)].map((s) => SLOT[s] || s);
       cmp("Upgrade slots and factions", c, [slots, [].concat(y.faction || [])], [c.slot, c.factions]);
       cmp("Upgrade ship restrictions", c, y.ship, c.restrictedShip);
       cmp("Upgrade other restrictions are shown", c, !!(y.restrictions && y.restrictions.length) || null, !!c.restriction || null);
-      cmp("Keywords", c, y.keyword, c.keywords);
+      cmp("Keywords", c, kwWant(c, y.keyword || []), c.keywords);
     }
   }
   for (const [k, v] of Object.entries(diff)) R.check(`${k}: same as YASB`, v);

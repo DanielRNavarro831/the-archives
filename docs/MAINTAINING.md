@@ -85,7 +85,9 @@ inside the `tools` folder.
 
 The Keywords pages (`#/keywords`), the links on card pages and the keyword filter use YASB's tags exactly
 as they are: `keyword` on a pilot, its ship or an upgrade becomes the card's `keywords`, and an upgrade's
-keyword restriction becomes `needsKeywords`. Nothing is guessed. The "TIE" tag is left out: YASB puts it
+keyword restriction becomes `needsKeywords`. Nothing is guessed. Where the XWA points document
+disagrees, `data/keyword-edits.json` adds or removes keywords by card id; the build warns when YASB's tags for
+one of those cards change. The "TIE" tag is left out: YASB puts it
 only on the Nimbus-class V-wing and recognizes other TIEs by ship name. Playtest cards can carry
 `keywords` and `needsKeywords` directly in their file.
 

@@ -742,7 +742,9 @@ def main():
         if not hits:
             print(f"WARNING: rule-text-edits.json: \"{ed['find']}\" not found in rule {ed['rule']}")
         for b in hits:
-            b["t"] = b["t"].replace(ed["find"], ed["replace"])
+            b["t"] = b["t"].replace(ed["find"], ed["replace"]).strip()
+    for r in rules:                                 # a paragraph replaced with nothing goes away
+        r["blocks"] = [b for b in r["blocks"] if b["k"] == "fig" or b["t"]]
     for e in errata:
         if (e["category"] in epic.get("errataCategories", [])
                 or any(n.lstrip("•") in epic.get("errataNames", []) for n in e["names"])):
@@ -1011,6 +1013,20 @@ def main():
     (ROOT / "data" / "compendium-report.json").write_text(json.dumps(comp["placement"], ensure_ascii=False, indent=1),
                                                           encoding="utf-8")
     print(f"Compendium: {len(comp['sections'])} sections, {len(comp['refs'])} numbered paragraphs")
+
+    # 7a. keyword corrections from the XWA points document (data/keyword-edits.json)
+    kw_path = ROOT / "data" / "keyword-edits.json"
+    for cid, ed in (json.loads(kw_path.read_text(encoding="utf-8"))["cards"] if kw_path.exists() else {}).items():
+        if cid not in cards:
+            print(f"WARNING: keyword-edits.json names unknown card {cid}")
+            continue
+        old = cards[cid].get("keywords") or []
+        new = [k for k in old if k not in ed.get("remove", [])] + [k for k in ed.get("add", []) if k not in old]
+        if set(ed.get("add", [])) & set(old) or set(ed.get("remove", [])) - set(old):
+            print(f"WARNING: keyword-edits.json: YASB's tags for {cid} changed, check its entry")
+        cards[cid].pop("keywords", None)
+        if new:
+            cards[cid]["keywords"] = new
 
     # 7b. keywords: an upgrade's needsKeywords keeps only real keywords (ones a pilot is tagged with),
     #     not the ship types and ship abilities that YASB also lists as "Keyword" restrictions.

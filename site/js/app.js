@@ -610,7 +610,7 @@
     return html;
   }
 
-  const KEYWORD_NOTE = `<p class="related-note">Keywords here match how cards are tagged in <a href="https://yasb.app" target="_blank" rel="noopener">YASB</a>, so some cards may be missing one.${
+  const KEYWORD_NOTE = `<p class="related-note">Pilot keywords match the <a href="https://www.xwing.life/points" target="_blank" rel="noopener">XWA points document</a>. Ship names listed there as keywords, such as TIE or X-wing, aren't shown here.${
     RULES["squad-builder-keywords"] ? ` The rules cover them under <a href="#/rule/squad-builder-keywords">Builder Keywords</a>.` : ""}</p>`;
   const countOf = (n, one) => `${n} ${one}${n === 1 ? "" : "s"}`;
 
