@@ -1,6 +1,16 @@
 {
  "_readme": "Outdated references in the official rules text, such as Atomic Mass Games web addresses, replaced on the site only (the PDFs keep their own wording). rule = id from the rule's link (#/rule/<id>); find = the exact text to replace; replace = the new text. build_data.py warns when the text isn't found, e.g. after a new Rules Reference fixes it: then delete the entry.",
  "edits": [
-  {"rule": "errata-and-conflicts", "find": "www.atomicmassgames.com/xwing-documents", "replace": "https://www.xwing.life/rules"}
+  {"rule": "errata-and-conflicts", "find": "www.atomicmassgames.com/xwing-documents", "replace": "https://www.xwing.life/rules"},
+  {"rule": "game-mode", "find": "www.atomicmassgames.com/xwing-documents", "replace": "https://www.xwing.life/points"},
+  {"rule": "squad-points", "find": "www.atomicmassgames. com/xwing-documents", "replace": "https://www.xwing.life/points"},
+  {"rule": "loadout-value", "find": "www.atomicmassgames. com/xwing-documents", "replace": "https://www.xwing.life/points"},
+  {"rule": "squad-builder-keywords", "find": "www. atomicmassgames.com/xwing-documents", "replace": "https://www.xwing.life/points"},
+  {"rule": "upgrades", "find": "www.atomicmassgames.com/xwing-documents", "replace": "https://www.xwing.life/points"},
+  {"rule": "loadout-points", "find": "www. atomicmassgames.com/xwing-documents", "replace": "https://www.xwing.life/points"},
+  {"rule": "rulebook-squad-building", "find": "atomicmassgames.com/xwing-documents", "replace": "https://www.xwing.life/points"},
+  {"rule": "scenarios", "find": "atomicmassgames.com/xwing-documents", "replace": "https://www.xwing.life/rules"},
+  {"rule": "rulebook-mission-points", "find": "atomicmassgames.com/xwing-documents", "replace": "https://www.xwing.life/rules"},
+  {"rule": "setup", "find": "or use a game mat, such as the Fantasy Flight Games Starfield Game Mat.", "replace": "or use a 3 ft x 3 ft game mat."}
  ]
 }
