@@ -403,6 +403,15 @@ Editing only `data/playtest-private.json` doesn't need a staging push: just run 
 Pages set to "GitHub Actions" and the custom domain `playtest.xwingarchives.com` (Enforce HTTPS on),
 and at Porkbun a `CNAME` record `playtest` → `danielrnavarro831.github.io`.
 
+## New Rulings from XWA (home page)
+
+The home page's **New Rulings from XWA** section lists rulings and rules that are new to the game or change how a mechanic
+works, newest first. Fill it in `data/new-rulings.json`: each entry names a `ruling` or a `rule` id, a `kind` (`new` or
+`changed`), `since` (the document or date), and optionally a `note` and `previously`. Forum and Discord answers only go there
+when they are completely new or change how something used to work. Entries with `stagingTest: true` only show on staging
+(the playtest build drops them). `newRulingsOn` in `data/sources.json` says where the section shows: `"staging"`, `"live"`
+or `null`. The playtest site shows **New Playtest Rulings** instead, from a `newRulings` list in the playtest data.
+
 ## Judge Quiz
 
 `#/quiz` asks **Yes / No** questions in rounds of 10, each right answer worth 10 points. After a round the player continues with 10 new
