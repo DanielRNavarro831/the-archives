@@ -24,6 +24,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      # The staging copy (the-archives-staging) must never be listed by search engines.
+      - if: github.repository != 'DanielRNavarro831/the-archives'
+        run: |
+          printf 'User-agent: *\nDisallow: /\n' > site/robots.txt
+          rm -f site/sitemap.xml
+          sed -i 's|<meta name="description"|<meta name="robots" content="noindex, nofollow">\n  &|' site/index.html
+          grep -q 'noindex' site/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

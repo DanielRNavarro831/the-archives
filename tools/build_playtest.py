@@ -144,6 +144,10 @@ def build(pw):
     html = html.replace("<body>", '<body class="pt-locked">', 1)
     (OUT / "index.html").write_text(html, encoding="utf-8")
     (OUT / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
+    (OUT / "sitemap.xml").unlink(missing_ok=True)
+    html = (OUT / "index.html").read_text(encoding="utf-8")
+    html = html.replace('<meta name="description"', '<meta name="robots" content="noindex, nofollow">\n  <meta name="description"', 1)
+    (OUT / "index.html").write_text(html, encoding="utf-8")
 
     # nothing from the playtest file may appear unencrypted anywhere in the build
     # (a playtest card's name may already be public, e.g. a new Anakin Skywalker card; only flag names that aren't)
