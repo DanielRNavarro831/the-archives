@@ -486,5 +486,6 @@
    "answer": "No",
    "q": "Colonel Jendon uses his pilot ability, then coordinates a friendly ship. Can he use ST-321 to lock an enemy ship that is beyond range 3 of the coordinated ship?"
   }
- ]
+ ],
+ "discord-5": [{"answer": "No", "q": "Magva Yarro, equipped with Squad Leader, performs a coordinate action. Afterwards, can she perform a scenario action, such as claiming an objective?"}]
 }
