@@ -293,6 +293,7 @@
         </form>
         <p class="examples">Popular: ${topCards.slice(0, 5).map((c) => `<a href="#/card/${c.id}">${esc(c.name)}</a>`).join(" · ")}</p>
       </section>
+      ${newRulingsHtml()}
       <div class="tiles">
         <a class="tile" href="#/cards"><b>${DB.cards.length}</b><span>cards: pilots, upgrades &amp; more</span></a>
         <a class="tile" href="#/faq"><b>${DB.rulings.length}</b><span>official rulings (FAQ)</span></a>
@@ -303,6 +304,33 @@
       ${rulingHtml(featured)}
       <h2 class="section-title">Most-ruled cards</h2>
       <div class="cardlist">${topCards.map(cardRow).join("")}</div>`;
+  }
+
+  /** "New Rulings from XWA" (data/new-rulings.json): rulings and rules that are new to the game or change how a
+      mechanic works. Shown where DB.meta.newRulingsOn says ('staging' or 'live'); test entries only on staging.
+      The playtest site shows its own list, "New Playtest Rulings", from the playtest file. */
+  function newRulingsHtml() {
+    const list = PT_HOST ? ((DB.playtest && DB.playtest.newRulings) || [])
+      : (STAGING || DB.meta.newRulingsOn === "live") && DB.meta.newRulingsOn ? (DB.newRulings || []) : [];
+    const items = list.filter((e) => (!e.stagingTest || STAGING) && (e.ruling ? RULINGS[e.ruling] : RULES[e.rule]));
+    if (!items.length) return "";
+    const entry = (e) => {
+      const head = `<p class="nr-head"><span class="nr-tag ${e.kind}">${e.kind === "new" ? "New" : "Changed"}</span>
+        ${e.since ? `<span class="nr-since">${esc(e.since)}</span>` : ""}</p>
+        ${e.note ? `<p class="nr-note">${fmt(e.note)}</p>` : ""}
+        ${e.previously ? `<p class="nr-prev"><b>Previously:</b> ${fmt(e.previously)}</p>` : ""}`;
+      if (e.ruling) return `<div class="nr-item">${head}${rulingHtml(RULINGS[e.ruling])}</div>`;
+      const r = RULES[e.rule];
+      return `<div class="nr-item">${head}<article class="ruling nr-rule">
+        <p class="kicker">Rule · ${esc(r.section || "")}</p>
+        <h3><a href="#/rule/${esc(r.id)}">${esc(r.title)}</a></h3>
+        <p><a href="#/rule/${esc(r.id)}">Read the current rule</a></p></article></div>`;
+    };
+    return `<section class="new-rulings" aria-labelledby="nr-title">
+      <h2 class="section-title" id="nr-title">${PT_HOST ? "New Playtest Rulings" : "New Rulings from XWA"}</h2>
+      <p class="muted nr-intro">${PT_HOST ? "Playtest rulings that are new or change how something worked before." :
+        "Rulings and rules that are new to the game or change how a mechanic used to work. Newest first."}</p>
+      ${items.map(entry).join("")}</section>`;
   }
 
   /** Bans that apply here (entries marked stagingTest only show on the staging site). */

@@ -1,0 +1,20 @@
+{
+ "_readme": "The home page's 'New Rulings from XWA' section: rulings and rules that are new to the game or change how a mechanic works (not every new forum or Discord answer: only ones that are completely new or change how something used to work). Newest first. Each entry names either 'ruling' (a ruling id, from #/ruling/<id>) or 'rule' (a rule id, from #/rule/<id>). kind: 'new' or 'changed'. since: the document or date it arrived with, shown next to the tag. note (optional): one or two sentences on what changed, shown above the ruling. previously (optional): how it used to work. stagingTest: true shows the entry ONLY on staging; use it for trying things out. Where the section shows is set by newRulingsOn in data/sources.json.",
+ "entries": [
+  {
+   "rule": "slam",
+   "kind": "changed",
+   "since": "Rules Reference (test)",
+   "note": "TEST ENTRY for the staging site only. A changed rule will show here with a short note on what is different.",
+   "previously": "TEST ENTRY: the old wording of the rule would show here.",
+   "stagingTest": true
+  },
+  {
+   "ruling": "rr-46",
+   "kind": "new",
+   "since": "Rules Reference (test)",
+   "note": "TEST ENTRY for the staging site only. This ruling is not actually new.",
+   "stagingTest": true
+  }
+ ]
+}

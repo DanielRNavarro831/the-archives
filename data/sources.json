@@ -3,6 +3,8 @@
  "documentsPage": "https://www.xwing.life/rules",
  "hideEpic": true,
  "epicToggle": "staging",
+ "_newRulingsOn": "Where the home page's 'New Rulings from XWA' section (data/new-rulings.json) shows: 'staging' (staging only), 'live' (both sites), or null (nowhere). The playtest site shows its own 'New Playtest Rulings' list.",
+ "newRulingsOn": "staging",
  "quizLive": true,
  "leaderboardUrl": "https://script.google.com/macros/s/AKfycbyKa8BW9-ZE5W9svAlrATxpfKa_Jt0ttVp_2kKlMGMprrqs6EOmlO_QrsO4XH586uWW/exec",
  "quizSkip": ["rr-6"],

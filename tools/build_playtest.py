@@ -96,6 +96,9 @@ def strip_test_entries(d):
         if (r.get("deprecated") or {}).get("stagingTest"):
             del r["deprecated"]
             n += 1
+    keep = [e for e in d.get("newRulings", []) if not e.get("stagingTest")]
+    n += len(d.get("newRulings", [])) - len(keep)
+    d["newRulings"] = keep
     left = json.dumps(d).count('"stagingTest"')
     if left:
         sys.exit(f"Found {left} other test entries (stagingTest) the playtest build doesn't know how to remove.")

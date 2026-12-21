@@ -550,3 +550,16 @@ h1 .epic-tag, h2 .epic-tag { font-size: .62rem; }
 .bg-archives body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
   background: linear-gradient(color-mix(in srgb, var(--bg) var(--bg-dim), transparent) 0 0), url("../img/archives-bg.webp") center / cover; }
 .bg-archives main, .bg-archives footer { background: color-mix(in srgb, var(--bg) var(--main-dim), transparent); }
+
+/* home page: New Rulings from XWA */
+.new-rulings { margin: 30px 0 8px; padding: 4px 18px 10px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; background: var(--panel); }
+.new-rulings .section-title { margin-top: 18px; }
+.nr-intro { margin: -4px 0 14px; font-size: .92rem; }
+.nr-item { margin: 0 0 18px; }
+.nr-head { display: flex; gap: 10px; align-items: baseline; margin: 0 0 6px; }
+.nr-tag { color: #fff; font-family: var(--font-head); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; padding: 2px 8px; border-radius: 4px; }
+.nr-tag.new { background: #1d6fb8; }
+.nr-tag.changed { background: #b8641d; }
+.nr-since { font-size: .85rem; color: var(--muted); }
+.nr-note, .nr-prev { margin: 0 0 8px; font-size: .92rem; }
+.nr-rule h3 { margin: 4px 0 6px; }
